@@ -1,5 +1,52 @@
 [
   {
+    "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+    "title": "Allstate’s tech outage enters second week as some systems come back online",
+    "description": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-11-30T23:27:25+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261130/p49#a261130p49",
+    "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
+    "description": "@anthropicai:\nAnthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences  —  Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryp...",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-11-30T23:24:48+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+    "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+    "description": "Apple is escalating its legal battle against OpenAI, filing a proposed amended complaint on Monday. \n\n\n\nIn the filing, Apple alleges that Tang Tan, OpenAI’s hardware chief, used Migration Assistant to copy tens of thousands of confidential files and his entire Apple work email account to a personal MacBook Air shortly before he left the company in 2024.\n\n\n\nApple says court-ordered discovery helped its forensic expert identify several hundred confidential files that Tan accessed after he left.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-11-30T23:20:11+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-openai.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
+    "title": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more",
+    "description": "Update November 30, 2026: Amazon has now delivering a rare all-time low on the new Black Apple Watch Ultra 4 with the all-new Translucent Black Ocean Band at $150 off. \n\n\n\n\n\n\n\nThe 2026 main event Amazon Cyber Monday sale is now in full swing, and with just 24 hours left on the biggest deal event of the year, we are taking a closer look at the all-time low Apple Watch deals. Not only do we have Apple Watch Series 12 sitting at the lowest prices ever at $100 off list, the even more affordable Apple Watch SE 3 is down at just $179 and we are now catching the first deals of the season on the latest Black Titanium Apple Watch Ultra 4 at $150 off(lowest price ever). \n\n\n\nThese deals land on the heels of the wild $400 price drop on M5 MacBook Air, 2026 AirPods Max 2 at $150 off, and MacBook Neo at $599 ($100 off). \n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-11-30T23:18:00+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
     "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
     "description": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with",
@@ -1279,7 +1326,6 @@
     "title": "The hardest part of building with AI starts after production",
     "description": "On 30 November 2026, OpenAI switched off Agent Builder, the visual canvas thousands of teams had used to assemble AI agents by dragging boxes together. The company’s Evals product went with it. Builders who had wired real workflows into that canvas woke up to find the canvas gone and their logic needing a new home.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-11-30T19:30:57+00:00",
@@ -1374,7 +1420,6 @@
     "title": "Major Motorola Razr Flex 'live images' leak might have me feeling thankful",
     "description": "This alleged \"live images\" leak might be our best look at Motorola's upcoming wide foldable: the Razr Flex.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-11-30T19:17:13+00:00",
@@ -2090,8 +2135,7 @@
     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
     "description": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-11-30T17:22:08+00:00",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
@@ -2318,51 +2362,5 @@
     "pub_date": "2026-11-30T16:55:01+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/UZKfg3gKaLYu3iuhoiG5S8-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/life/cyber-monday-best-target-deals-2026",
-    "title": "Shop 71+ Cyber Monday deals at Target: Last chance to score Apple, Bose, Ninja, and Garmin on sale",
-    "description": "Black Friday savings end tonight. We found 65+ deals to enjoy at Target on Apple, Bose, Garmin, Ninja, and more.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T16:54:07+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03CUuzZAFVdypPy5OCu63hf/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/corsair-vengeance-32gb-ddr5-memory-kit-with-rgb-lighting-is-one-of-the-cheapest-we-could-find-over-cyber-monday-its-gbp408-as-ram-prices-continue-to-surge",
-    "title": "Corsair Vengeance 32GB DDR5 memory kit with RGB lighting is one of the cheapest we could find over Cyber Monday — it's £408 as RAM prices continue to surge",
-    "description": "This Corsair Vengeance 32GB memory kit is the cheapest DDR5 RAM with RGB lighting that we've seen over Cyber Monday, with AMD EXPO and Intel XMP 3.0 support.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T16:53:23+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/NptfCpqWFLHCYYozAmRzJN-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/i-found-the-best-cyber-monday-deal-on-a-windows-laptop/",
-    "title": "Dell XPS 13 just dropped to $499, and it’s the best Cyber Monday deal on a Windows laptop I can find",
-    "description": "RAMageddon has made affordable Windows laptops harder to find, but Best Buy's latest deal brings Dell's premium XPS 13 down to just $499.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T16:50:29+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Best-Friday-Dell-XPS-13-deal.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261130/p31#a261130p31",
-    "title": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security (Foster Wong/Bloomberg)",
-    "description": "Foster Wong / Bloomberg:\nChina plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security  —  China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T16:50:04+00:00",
-    "image_url": "http://www.techmeme.com/261130/i31.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
