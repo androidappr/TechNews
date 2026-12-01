@@ -1,5 +1,78 @@
 [
   {
+    "link": "https://www.digitaltrends.com/home-theater/youtubes-made-for-kids-vids-are-serving-pain-and-injury-content-to-children-but-miss-out-on-empathy-and-humanity/",
+    "title": "YouTube’s “made for kids” videos are serving pain and injury content to children, but miss out on empathy and humanity",
+    "description": "Researchers watched 32 hours of popular 'Made for Kids' videos and found pain-related moments often, but kindness rarely.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T21:14:55+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/YouTube-Made-for-Kids-section.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+    "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+    "description": "Xerox is making new QR code stickers for the affected devices in the UK.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-01T21:10:04+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261201/p47#a261201p47",
+    "title": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)",
+    "description": "Mark Sullivan / Fast Company:\nAWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview  —  With AWS Greenlight, Amazon is betting that mathematical proofs can give businesses the confidence to entrust AI agents with critical tasks.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T21:10:00+00:00",
+    "image_url": "http://www.techmeme.com/261201/i47.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Crypto & Web3",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-01T21:07:43+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+    "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+    "description": "While it might seem too weird for the recent run of tremors to be a coincidence, the faults that shifted are too far apart to be related.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-01T21:05:19+00:00",
+    "image_url": "https://media.wired.com/photos/6b0dcdc3af8baa2bb35af394/master/pass/Everything-to-Know-About-Earthquakes-That-Shook-California-Alaska-Mexico-2307096930.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
+    "title": "3 unexpected devices you can run off a 10,000mAh power bank",
+    "description": "Power banks can keep a lot of devices charged that you might not even think about at first, so it's wise to keep one handy.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T21:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/4-unexpected-devices-you-can-run-off-a-10000mah-power-bank/l-intro-1795631945.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261201/p46#a261201p46",
     "title": "Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)",
     "description": "J.D. Capelouto / Semafor:\nKernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation  —  AI startup Kernel, which makes cloud-based browsers for AI agents to navigate websites and complete tasks, has secured $60 million …",
@@ -200,7 +273,6 @@
     "title": "Secretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated (Magdalena Del Valle/Bloomberg)",
     "description": "Magdalena Del Valle / Bloomberg:\nSecretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated  —  The possibility that high-end chips from Nvidia Corp. were diverted to China is a national security concern that should be investigated …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T20:00:56+00:00",
@@ -1292,8 +1364,7 @@
     "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
     "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-01T17:15:52+00:00",
     "image_url": null,
@@ -2204,7 +2275,6 @@
     "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups",
       "Gadgets & Hardware",
       "Government & Policy"
@@ -2242,7 +2312,6 @@
     "title": "Valve cancels Steam Next Fest, and it seems a tide of AI slop is the culprit",
     "description": "Steam has been having trouble keeping up with new game submissions for quite some time now. Developers have been forced to wait longer than usual for approval, and some have even missed their planned release dates. Valve tried fixing the issue last month by introducing stricter submission requirements. Apparently, things have gotten so bad that",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-01T15:06:16+00:00",
@@ -2307,81 +2376,5 @@
     "pub_date": "2026-12-01T15:00:00+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities/",
-    "title": "Meta's Threads app is going all-in on communities",
-    "description": "Now anyone can nominate their weirdly specific niche interest to have its own space on the service.",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-01T15:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/metas-threads-app-is-going-all-in-on-communities/l-intro-1796084410.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit",
-    "title": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
-    "description": "Nvidia and SpaceX have designed a version of Nvidia’s Vera Rubin AI computer to run in orbit. Nvidia announced Kyber Galaxy on Tuesday at its GTC conference in Washington, DC. It is part of a new platform called NVIDIA Space Computing. The hardware is meant for data centres in orbit that run AI work from",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups",
-      "Gadgets & Hardware",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-01T14:58:55+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/satellite-orbiting-earth-north-america-night-lights.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/cyber-monday-still-live-tcl-q3cr-qled-tv-deal",
-    "title": "Missed Cyber Monday? This $99 TCL TV deal is still live and waiting for you.",
-    "description": "The TCL 40-inch Q3CR QLED 4K Roku TV is still on sale for just $99 post Cyber Monday at Best Buy. That's $200 in savings.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T14:55:57+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00kQUyIO3Hs8qebr6u3D0Ew/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-    "description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless,",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups",
-      "Gadgets & Hardware",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-01T14:55:32+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted/",
-    "title": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
-    "description": "iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T14:53:29+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techradar.com/ai-platforms-assistants/im-already-down-25-percent-in-seven-minutes-chatgpt-plus-users-are-discovering-just-how-quickly-they-can-burn-through-their-new-usage-limits",
-    "title": "ChatGPT Plus users are discovering just how quickly they can burn through their new usage limits",
-    "description": "OpenAI has merged standard ChatGPT usage and Codex coding limits into a single bucket, and users are considering cancelling their subscriptions.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-01T14:49:42+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/xL9yM6GWypvsR4aQQ4rutD-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
