@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.cnet.com/tech/amazon-music-delivered-2026-released/",
+    "title": "Amazon Music Delivered 2026 Adds Video Messages to Its Spotify Wrapped Competitor",
+    "description": "Amazon’s annual roundup continues the music festival theme of previous wraps.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T05:05:00+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/en_UK_2026Delivered_PR-Carousel-04_1600x900_PaulMcCartney.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://mashable.com/life/amazon-music-delivered-2026-festival-lineup",
+    "title": "Amazon Music Delivered 2026 paints a different picture of the year in music",
+    "description": "Country music dominated the global charts, Taylor Swift ruled Alexa, and our listening habits were increasingly dictated by our moods.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T05:05:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02q5ez8sYt8v7BWFwmXa13b/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/hurdle-hints-answers-december-1-2026",
+    "title": "Hurdle hints and answers for December 1, 2026",
+    "description": "Hints and answers to today's Hurdle all in one place.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T05:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04gpi5alzHxKkN79gRP0yME/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
     "title": "The best last-minute deals to grab before Cyber Monday ends",
     "description": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however, as the hours drag on and we approach midnight, more items — including AirPods Pro 3, Azul,",
@@ -369,8 +405,7 @@
     "title": "Siri AI Gets Beefed Up as Apple Partners With Major News Sources",
     "description": "As a revamped voice assistant, Siri AI will provide news from some of the biggest outlets in the world.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-01T01:09:09+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/98b1ebde-eb55-4804-9716-1e2eef4600bf.jpg",
@@ -577,7 +612,6 @@
     "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives (Cryptography Incident Review Group)",
     "description": "Cryptography Incident Review Group:\nThe Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives  —  By the Cryptography Incident Review Group (cirg.org)  —  On November 16th, Anthropic shared with several of us a collection …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T00:15:03+00:00",
@@ -832,7 +866,6 @@
     "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
     "description": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Gaming"
     ],
@@ -845,8 +878,7 @@
     "title": "Anthropic says its AI hasn’t broken current encryption standards",
     "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-11-30T23:06:28+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
@@ -2262,39 +2294,5 @@
     "pub_date": "2026-11-30T19:11:24+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/ksjtG4TER8cdDRtnWZE42X-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/anthropic-ai-model-18-year-old-firmware-flaw-edk-ii",
-    "title": "An unreleased Anthropic model found an 18-year-old flaw in server firmware",
-    "description": "Anthropic says an unreleased internal model found CVE-2026-97631, a critical flaw in EDK II firmware code dating to 2008, and wrote a patch. Google’s AI found it independently. The fix is merged, but Anthropic expects updates to take months to reach machines. An unreleased Anthropic AI model found a critical, 18-year-old flaw in the firmware",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-11-30T19:11:02+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/anthropic-wordmark-3d-render-purple-glass.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261130/p40#a261130p40",
-    "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)",
-    "description": "OpenAI:\nOpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards  —  Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T19:10:03+00:00",
-    "image_url": "http://www.techmeme.com/261130/i40.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/home-and-office/how-to-get-free-dunkin-coffee/",
-    "title": "Dunkin’ is giving away 1 million free coffees – how to get yours",
-    "description": "Need a pick-me-up after the holiday? Dunkin’ is giving away 1 million free coffees today via social media.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T19:07:21+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2300241207.jpg",
-    "source_name": "ZDNET.COM"
   }
 ]
