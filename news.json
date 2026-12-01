@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.techmeme.com/261201/p6#a261201p6",
+    "title": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom (Daniel Thomas/Financial Times)",
+    "description": "Daniel Thomas / Financial Times:\nThe MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom  —  MSCI metals and mining index has fallen by more than a quarter since peaking in August  —  Almost half a trillion dollars …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T08:50:28+00:00",
+    "image_url": "http://www.techmeme.com/261201/i6.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
     "description": "Anthropic has published a theoretical attack on the encryption meant to survive quantum computers, ending days of rumour and speculation about what the AI company had found. In four research papers released late on Monday, it described a quantum algorithm that targets the mathematics behind ML-KEM and ML-DSA, the post-quantum standards the US finalised in",
@@ -8,7 +20,7 @@
       "Breaking News"
     ],
     "pub_date": "2026-12-01T08:34:18+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
+    "image_url": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.avif",
     "source_name": "THENEXTWEB.COM"
   },
   {
@@ -49,8 +61,8 @@
   },
   {
     "link": "https://www.techmeme.com/261201/p5#a261201p5",
-    "title": "London-based Aries Global, which acquires enterprise software companies and enhances them with AI, raised $500M from General Catalyst (Yazhou Sun/Bloomberg)",
-    "description": "Yazhou Sun / Bloomberg:\nLondon-based Aries Global, which acquires enterprise software companies and enhances them with AI, raised $500M from General Catalyst  —  Aries Global, a business that buys up enterprise software firms and enhances them with artificial intelligence technology, has raised $500 million …",
+    "title": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst (Yazhou Sun/Bloomberg)",
+    "description": "Yazhou Sun / Bloomberg:\nLondon-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst  —  Aries Global, a business that buys up enterprise software firms and enhances them with artificial intelligence technology …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -194,7 +206,6 @@
     "title": "The best last-minute deals to grab for Cyber Monday",
     "description": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday is drawing to a",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-01T06:00:00+00:00",
@@ -460,8 +471,8 @@
   },
   {
     "link": "https://www.techmeme.com/261130/p57#a261130p57",
-    "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
-    "description": "Thomas Seal / Bloomberg:\nCanada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools  —  Canada took down a government web service and warned others could follow as it tackled a cybersecurity breach that the country …",
+    "title": "Canada takes a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
+    "description": "Thomas Seal / Bloomberg:\nCanada takes a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools  —  Canada took down a government web service and warned others could follow as it tackled a cybersecurity breach that the country …",
     "categories": [
       "Tech News"
     ],
@@ -563,7 +574,6 @@
     "title": "Cyber Monday is over, but these 65 deals live on at Amazon",
     "description": "Cyber Monday may have finished, but there are still some big deals to grab at Amazon while you can. Here are 65 TechRadar-recommended gadgets to pick up.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T02:54:13+00:00",
@@ -575,7 +585,6 @@
     "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
     "description": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-01T02:46:53+00:00",
@@ -587,7 +596,6 @@
     "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]",
     "description": "Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below.\n\n\n\nGoogle Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T02:46:27+00:00",
@@ -976,8 +984,8 @@
   },
   {
     "link": "https://www.techmeme.com/261130/p51#a261130p51",
-    "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives (Cryptography Incident Review Group)",
-    "description": "Cryptography Incident Review Group:\nThe Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives  —  By the Cryptography Incident Review Group (cirg.org)  —  On November 16th, Anthropic shared with several of us a collection …",
+    "title": "The Cryptography Incident Review Group says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives (Cryptography Incident Review Group)",
+    "description": "Cryptography Incident Review Group:\nThe Cryptography Incident Review Group says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives  —  By the Cryptography Incident Review Group (cirg.org)  —  On November 16th, Anthropic shared with several of us a collection …",
     "categories": [
       "Tech News"
     ],
@@ -2256,16 +2264,5 @@
     "pub_date": "2026-11-30T20:19:13+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/AdMf66gtG4AUGBE7zKdsYj-1920-80.png",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261130/p42#a261130p42",
-    "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models (Grok)",
-    "description": "Grok:\nSpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models  —  SpaceXSI's and Cursor's coding products come together under the Grok Build brand.  —  Get Grok Build Read changelog",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T20:15:03+00:00",
-    "image_url": "http://www.techmeme.com/261130/i42.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
