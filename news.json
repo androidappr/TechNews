@@ -1,5 +1,53 @@
 [
   {
+    "link": "https://www.techmeme.com/261130/p52#a261130p52",
+    "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\" (The Information)",
+    "description": "The Information:\nInternal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could “melt the internet”  —  OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company's AI …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:30:09+00:00",
+    "image_url": "http://www.techmeme.com/261130/i52.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+    "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
+    "description": "Between holiday travel, gifts, and the rising cost of almost everything, expenses can quickly add up this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the best Cyber Monday deals we’ve seen… as long as you act fast. Below, we’ve rounded up a",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-01T00:24:30+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/hoto.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
+    "title": "OpenAI’s dots are everything Siri AI should (and could) be",
+    "description": "9to5Mac is brought to you by Memoket: Memoket Gem is a 0.4 oz AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. 20-hour battery. Available now from memoket.ai and Amazon. Save 10% with code 9to5MemoBF. \n\n\n\n\n\n\n\nI am in awe of how useful OpenAI’s dot can be, though I am conflicted about its messaging app-like interface. Either way, dot represents everything Siri AI could have been, and everything I still hope it will become.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:18:04+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/openai-dots.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261130/p51#a261130p51",
+    "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards, urges alternatives (Cryptography Incident Review Group)",
+    "description": "Cryptography Incident Review Group:\nThe Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards, urges alternatives  —  By the Cryptography Incident Review Group (cirg.org)  —  On November 16th, Anthropic shared with several of us a collection …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:15:03+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
     "title": "The best deals and discounts to grab before Cyber Monday ends",
     "description": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however, as the hours drag on and we approach midnight, more items — including AirPods Pro 3 and",
@@ -10,6 +58,17 @@
     "pub_date": "2026-12-01T00:14:35+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/",
+    "title": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
+    "description": "Grab the carry-ons, toiletry bags, and packing cubes WIRED writers and editors bring on their own trips.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:13:12+00:00",
+    "image_url": "https://media.wired.com/photos/6893588e2d5fc658cf0c25e4/master/pass/Packing%20Cubes-2024_00-Lede.jpg",
+    "source_name": "WIRED.COM"
   },
   {
     "link": "https://www.techradar.com/pro/asrock-unveils-a-mini-pc-for-factories-and-industrial-robots-and-its-panther-lake-powered-machine-even-comes-with-two-robot-arms",
@@ -221,7 +280,7 @@
   },
   {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-    "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
     "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including",
     "categories": [
       "AI & Machine Learning",
@@ -1166,7 +1225,6 @@
     "title": "On ChatGPTs 4th bday, OpenAI calls for AI limits",
     "description": "OpenAI proposed two principles to limit superintelligence, hours after Anthropic's CEO called for AI speed limits. Here's what they are.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-11-30T20:30:24+00:00",
@@ -1899,10 +1957,9 @@
   },
   {
     "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
-    "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-    "description": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
+    "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+    "description": "Some of the best prices have already disappeared. Here are the discounts on WIRED-tested Apple gear you can still grab.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-11-30T18:30:00+00:00",
@@ -1914,7 +1971,6 @@
     "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
     "description": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Government & Policy"
     ],
@@ -2290,64 +2346,5 @@
     "pub_date": "2026-11-30T17:21:28+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268738_Apple_Watch_Series_12_AKrales_0245.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
-    "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
-    "description": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature film, and it's packed with Star Wars staples including some old fashioned spaceship action. Perhaps",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T17:19:12+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/KIT-FF-000541-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2331057/apple-music-replay-26-is-here-along-with-all-time-listening-stats/",
-    "title": "Apple Music Replay '26 is here, along with your all-time listening stats",
-    "description": "Apple Podcasts Replay is available for the first time as well.",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-11-30T17:16:55+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/apple-music-replay-26-is-here-along-with-your-all-time-listening-stats/l-intro-1796058891.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/tv-shows/watch-family-guy-the-peter-clause",
-    "title": "How to watch Family Guy: The Peter Clause online from anywhere – stream the Christmas special now",
-    "description": "Our guide explains how to watch Family Guy: The Peter Clause online and stream the special episode from anywhere in the world.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T17:15:05+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/CfhYDURVsQJtU6GusHuDr3-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261130/p32#a261130p32",
-    "title": "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend (@openrouter)",
-    "description": "@openrouter:\nOpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend  —  Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/...",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T17:15:01+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2327925/how-nasa-communicates-voyager-1-light-day-away/",
-    "title": "How NASA still talks to Voyager 1 even though it's one light-day away",
-    "description": "A radio message to Voyager 1 takes more than 24 hours to arrive. Here's how NASA stays connected with a spacecraft that is nearly 50 years old.",
-    "categories": [
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-11-30T17:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-nasa-still-talks-to-voyager-1-even-though-its-one-light-day-away/l-intro-1795557739.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
