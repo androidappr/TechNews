@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-01T23:25:16+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261201/p54#a261201p54",
+    "title": "MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours (Janet H. Cho/Barron's Online)",
+    "description": "Janet H. Cho / Barron's Online:\nMongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours  —  Choose Barron's as a preferred source of financial news  —  Key Points  —  Document database company MongoDB reported robust …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T23:20:01+00:00",
+    "image_url": "http://www.techmeme.com/261201/i54.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
     "title": "Tariffs and taxes push battery prices up, but maybe not for long",
     "description": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
@@ -1128,7 +1152,6 @@
     "title": "How Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)",
     "description": "Chris Stokel-Walker / Fast Company:\nHow Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later  —  The AI findings that gave the world's cryptographers conniptions and stoked a multiday cycle of panic were dumped into a Slack channel …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T19:20:02+00:00",
@@ -1140,7 +1163,6 @@
     "title": "Wrapped 2026: the annual app recaps are back again",
     "description": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own.",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-01T19:17:51+00:00",
@@ -1153,7 +1175,6 @@
     "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-01T19:17:08+00:00",
@@ -1825,6 +1846,7 @@
     "title": "What is Smart Stack on your Apple Watch and how should you use it?",
     "description": "With the right setup, it can be truly helpful and convenient.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T17:45:00+00:00",
@@ -1968,7 +1990,6 @@
     "title": "Valve cancels Next Fest as there are too many PC games flooding onto Steam",
     "description": "'This is a brutal move for Q1 / Q2 devs publishing': Valve cancels Steam Next Fest after an AI-driven flood of games — leaving some indie developers in a tricky spot.",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-01T17:25:17+00:00",
@@ -2334,28 +2355,5 @@
     "pub_date": "2026-12-01T16:39:14+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/mb39pdSoNuKXQdswLXF5HN-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/steam-next-fest-canceled-ai-games",
-    "title": "Valve cancels February Steam Next Fest amid tidal wave of AI-generated games",
-    "description": "Valve had to cancel an upcoming games showcase, perhaps not coincidentally after Steam became flooded with AI games.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T16:38:52+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00GIjF41fuevFo0l9KqrbLG/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/cyber-week-extended-sales-retailers",
-    "title": "Which stores are hosting extended sales for Cyber Week? Walmart, Home Depot, REI, and more.",
-    "description": "Missed Black Friday and Cyber Monday? Here are 10 stores with extended Cyber Week sales, including Walmart, Home Depot, Best Buy, and more.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T16:37:24+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02jmfIwrXDwn1mKAAF5lXyK/hero-image.webp",
-    "source_name": "MASHABLE.COM"
   }
 ]
