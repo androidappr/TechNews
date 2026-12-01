@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
+    "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+    "description": "Anthropic has published a theoretical attack on the encryption meant to survive quantum computers, ending days of rumour and speculation about what the AI company had found. In four research papers released late on Monday, it described a quantum algorithm that targets the mathematics behind ML-KEM and ML-DSA, the post-quantum standards the US finalised in",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-01T08:34:18+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
     "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
     "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
@@ -22,6 +34,18 @@
     "pub_date": "2026-12-01T08:19:11+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/newtwen-founders-milo-francesco.avif",
     "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/google-authenticator-bug",
+    "title": "Is Google Authenticator on iOS crashing for you? Theres a fix.",
+    "description": "Google Authenticator version 5.2.2. on iOS is buggy, and you should skip this update.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T08:13:19+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06NixXm5bgh2uFfnDbBOY0c/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.techmeme.com/261201/p5#a261201p5",
@@ -563,6 +587,7 @@
     "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]",
     "description": "Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below.\n\n\n\nGoogle Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T02:46:27+00:00",
@@ -574,7 +599,6 @@
     "title": "Cyber Monday Apple deals end soon — AirPods Max 2 for $399, Apple Watches from $299, and more",
     "description": "From AirPods Max 2 at their lowest-ever price to excellent discounts on Apple Watches, iPads, and Macs, I've rounded up the best Apple deals still up for grabs in the final hours of Cyber Monday.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T02:44:40+00:00",
@@ -2243,29 +2267,5 @@
     "pub_date": "2026-11-30T20:15:03+00:00",
     "image_url": "http://www.techmeme.com/261130/i42.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-    "categories": [
-      "AI & Machine Learning",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-11-30T20:13:36+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/gianmarco-soresi-interview-stand-up",
-    "title": "Gianmarco Soresi on stand-up, Dropout, and AI",
-    "description": "The stand-up comedian dives into his thoughts on comedy, social media, AI, Broadway, Maria Bamford, and much, much more.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-11-30T20:12:40+00:00",
-    "image_url": "https://cdn.ex.co/transformations-account/production/a0be6317-e085-43f9-8cb5-7b125d25af4b/7672f8d6-ce7f-47e8-8df6-b33cac782411/master.m3u8",
-    "source_name": "MASHABLE.COM"
   }
 ]
