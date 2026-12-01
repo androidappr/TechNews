@@ -1,5 +1,54 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+    "title": "Anthropic just released the first Claude app for Apple Watch",
+    "description": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch. The latest version of Claude’s iPhone app is the first to add support for watchOS.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T19:22:05+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261201/p42#a261201p42",
+    "title": "How Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)",
+    "description": "Chris Stokel-Walker / Fast Company:\nHow Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later  —  The AI findings that gave the world's cryptographers conniptions and stoked a multi-day cycle of panic were dumped into a Slack channel …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T19:20:02+00:00",
+    "image_url": "http://www.techmeme.com/261201/i42.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+    "title": "Wrapped 2026: the annual app recaps are back again",
+    "description": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own.",
+    "categories": [
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-01T19:17:51+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-01T19:17:08+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261201/p41#a261201p41",
     "title": "Trump praises Jensen Huang's testimony, says \"he'll be questioned for a few days\" and \"assuming everything's OK\" he should be allowed to \"get back to business\" (Bloomberg)",
     "description": "Bloomberg:\nTrump praises Jensen Huang's testimony, says “he'll be questioned for a few days” and “assuming everything's OK” he should be allowed to “get back to business”  —  President Donald Trump praised Jensen Huang's closed-door testimony to House lawmakers …",
@@ -9,6 +58,17 @@
     "pub_date": "2026-12-01T19:15:07+00:00",
     "image_url": "http://www.techmeme.com/261201/i41.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ambi-ai-conversation-memory-speaker-recognition",
+    "title": "Ambi wants to help you pick up where a conversation left off",
+    "description": "You remember that someone on the call promised to send you a prototype. The trouble is, two weeks have passed, three people were on that call, and you’re now talking to one of them. Do you ask how the prototype is coming along and hope you’ve got the right person? That awkward calculation is what",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T19:12:58+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/ambi-app-memory-screen-people-profiles.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://www.techradar.com/pro/we-tested-over-50-3d-printers-these-are-my-3-favorite-resin-3d-printers-for-models-miniatures-cosplay-and-prototyping-and-theyre-all-on-sale-at-anycubic-elegoo-and-creality",
@@ -46,6 +106,18 @@
     "pub_date": "2026-12-01T19:08:38+00:00",
     "image_url": "https://www.engadget.com/img/gallery/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/l-intro-1796152081.jpg",
     "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/services-and-software/disney-plus-hulu-plus-live-tv-unified-app/",
+    "title": "Disney Plus Adds Hulu Plus Live TV Access and Premium Add-On Channels",
+    "description": "Subscribers will also be able to purchase Starz and Paramount Plus with Showtime in the app.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T19:06:48+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/disney-plus-hulu-live-tv.png",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://www.techradar.com/pro/security/runescape-developer-jagex-reveals-data-breach-tells-users-to-change-their-passwords-immediately",
@@ -1630,7 +1702,6 @@
     "title": "Whos really giving your AI agent orders?",
     "description": "Hidden text can steer an AI agent without you noticing. Here's how it works, and three habits that keep you in charge of what your AI does.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T15:18:33+00:00",
@@ -1642,7 +1713,6 @@
     "title": "Canada may take some public services offline following AI-powered hacks on government departments",
     "description": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Government & Policy"
     ],
@@ -1655,8 +1725,7 @@
     "title": "More people are using ChatGPT and Gemini for mental health. Research finds it linked to greater depressive and anxiety symptoms",
     "description": "New research links AI chatbot use for mental health support among young adults to greater depressive and anxiety symptoms, while revealing an unexpected association with seeking help from friends and family.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-01T15:17:07+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/chat-bot.jpg?resize=440%2C292&ssl=1",
@@ -2318,76 +2387,5 @@
     "pub_date": "2026-12-01T14:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/035uc68VuT6DYLWHsyYgPG0/hero-image.png",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/how-to-watch/football/ukraine-vs-england-free-2027-womens-world-cup-play-off",
-    "title": "How to watch Ukraine vs England: FREE live streams, TV channels and kick-off time for 2027 Women's World Cup play-off first leg",
-    "description": "All the ways to watch Ukraine vs England live streams online and from anywhere for free, in the 2027 Women's World Cup play-offs.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T14:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/utBh4S7Xm39cpWEboREfh-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-01T14:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/iqunix-ev63-ghost-in-the-shell-review/",
-    "title": "IQUNIX EV63 Ghost in the Shell review: A beautiful cyberpunk-styled mini keyboard with a big competitive edge",
-    "description": "The IQUNIX EV63 Ghost in the Shell Edition combines striking anime-inspired artwork, a heavyweight aluminum body, and exceptionally responsive magnetic switches, although its premium price and compact layout bring compromises.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T13:59:44+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/IQUNIX-EV63-Ghost-in-the-Shell-Edition-Review.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/01/heres-everything-new-apple-tv-has-coming-in-december-2/",
-    "title": "Here’s everything new Apple TV has coming in December",
-    "description": "Apple TV is about to bring back a beloved comedy from Ted Lasso and Shrinking’s creator, plus a new holiday special, documentary event series, and more. Here’s everything new coming to Apple TV in December.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T13:59:14+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-tv-logo-trees-christmas-snow.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261201/p22#a261201p22",
-    "title": "Prepared remarks: Jensen Huang says Nvidia complied with all US export controls and \"Megaspeed did not divert chips to China, to the best of my knowledge\" (Punchbowl News)",
-    "description": "Punchbowl News:\nPrepared remarks: Jensen Huang says Nvidia complied with all US export controls and “Megaspeed did not divert chips to China, to the best of my knowledge”  —  1 Statement of Jensen Huang Chairman Mast, Ranking Member Meeks, Chairman Moolenaar, Ranking Member Khanna …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T13:58:43+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/antseed-5-7m-peer-to-peer-ai-inference-network",
-    "title": "Antseed raises $5.7M as peer-to-peer AI network passes one trillion tokens",
-    "description": "Antseed, a startup building an open, peer-to-peer network for buying and selling AI inference. It has brought its total funding to $5.7 million. The figure includes the Antseed Foundation’s $2.4 million token round, announced in October. The backing is led by 1confirmation and Spark Capital, which Antseed notes was an early investor in Anthropic. Collider,",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T13:55:11+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/developer-two-monitors-code-editor-mac-mini.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
