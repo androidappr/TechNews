@@ -1,5 +1,54 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+    "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+    "description": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+    "categories": [
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-01T23:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+    "title": "Congress passed a giant infrastructure bill",
+    "description": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but",
+    "categories": [
+      "Breaking News",
+      "Government & Policy",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-01T22:59:01+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+    "title": "Jensen Huang’s congressional gauntlet is just getting started",
+    "description": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-01T22:53:54+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+    "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+    "description": "The FAA head flagged a tech issue without committing to a better process.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-01T22:51:08+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
     "link": "https://mashable.com/tech/portal-2-source-code-leak-half-life-episode-3",
     "title": "Portal 2 source code leaked, including code from canceled Half-Life 2: Episode 3",
     "description": "'Portal 2's source code has leaked online, including code reused from the canceled 'Half-Life 2: Episode 3.'",
@@ -1171,19 +1220,6 @@
     "source_name": "GIZMODO.COM"
   },
   {
-    "link": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
-    "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
-    "description": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or dictation. The feature has been exclusive to the Pixel 11 lineup, but through an update to",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-01T19:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android1.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://www.digitaltrends.com/phones/google-sign-language-translation-samsung-motorola/",
     "title": "More Android phones can now turn sign language into text by looking at you through the camera",
     "description": "With the launch of the Pixel 11 series of smartphones earlier this year, Google also released a new feature that looks at you through the camera and converts sign language gestures into text. So far, the sign-to-text translation feature has been exclusive to the Pixel 11 series. Now, Google is finally expanding it to smartphones",
@@ -1221,12 +1257,24 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
+    "link": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
+    "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+    "description": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or dictation. The feature has been exclusive to the Pixel 11 lineup, but through an update to",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-01T19:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android1.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
     "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
     "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-01T18:59:25+00:00",
@@ -1249,7 +1297,6 @@
     "title": "Sources: OpenAI is on track to burn $45B in cash this year, up ~80% from projections, and $40B in 2027; it expects $35B in 2026 revenue, up 16% from projections (The Information)",
     "description": "The Information:\nSources: OpenAI is on track to burn $45B in cash this year, up ~80% from projections, and $40B in 2027; it expects $35B in 2026 revenue, up 16% from projections  —  OpenAI's spending accelerated sharply in the second half of 2026, putting the AI company on track to burn $45 billion in cash …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T18:55:02+00:00",
@@ -1273,7 +1320,6 @@
     "title": "UK startup Satelyx wants testing tech in space to feel more like building with a Raspberry Pi",
     "description": "Imagine you’ve developed a satellite sensor. It works in the lab, and a potential customer wants to know how it performs in orbit. It’s a reasonable question. But if answering it means finding a spacecraft, booking a launch and running a mission, you’ve effectively taken on a second business just to prove the first one",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T18:54:22+00:00",
@@ -1301,7 +1347,6 @@
     "description": "OpenAI has told its researchers to stop using its AI on maths that could break encryption, The Information reported. Its chief research officer, Mark Chen, warned that a breakthrough could “melt the internet”. Chen told staff on 12 November that the company needed to “tread carefully”. The Information reported the instruction on Monday, in a",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-01T18:46:13+00:00",
@@ -2067,7 +2112,6 @@
     "title": "Breville Spiral Luxe review: A pricey pour-over machine that needs fine-tuning",
     "description": "The Spiral Luxe automates the pour-over process, but we expect more attention to detail from a $600 device.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T17:00:00+00:00",
@@ -2079,7 +2123,6 @@
     "title": "Family Link is the latest app Google has bolted a chatbot to",
     "description": "Ask Family Link is billed as a more conversational way to adjust parental controls on the fly.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T17:00:00+00:00",
@@ -2091,8 +2134,7 @@
     "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
     "description": "Open-weight AI that advances science may land better in a rough PR environment for Big Tech.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-01T17:00:00+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1405769154.jpg",
@@ -2318,49 +2360,5 @@
     "pub_date": "2026-12-01T16:25:18+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/amazon-logo-sign-building-facade-blue-sky.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/01/disney-and-hulus-app-merger-starts-rolling-out-today/",
-    "title": "Disney+ and Hulu’s app merger starts rolling out today",
-    "description": "Disney is completing the merger of the Disney+ and Hulu apps into a single app for subscribers. Here’s what you need to know.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T16:22:54+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/disney-plus-hulu-app-icons.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/ai-mobile-data-traffic-is-rising-hugely-but-its-still-not-putting-too-much-strain-on-networks-ericsson-claims",
-    "title": "AI mobile data traffic is rising hugely — but it's still not putting too much strain on networks, Ericsson claims",
-    "description": "Network operators are going to have to prepare for a rise in uploads as AI-related traffic shifts patterns and demands low-latency connections.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T16:19:56+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/5ofQLEFKAe5wry8vLHrPGe-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/vpn/vpn-privacy-security/twice-the-privacy-half-the-roadblocks-windscribe-launches-a-new-open-source-tool-to-bypass-vpn-blocks",
-    "title": "Twice the privacy, half the roadblocks: Windscribe launches a new open-source tool to bypass VPN blocks",
-    "description": "Windscribe has released Hydra, a lightweight open-source Linux tool that routes encrypted WireGuard and AmneziaWG traffic through your own server to evade IP-based VPN blocks.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T16:17:37+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/8AH8FnX3WpcrsYEzQ3qPLR-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/gta-6-dev-says-rockstar-needed-players-to-believe-in-jason-and-lucias-physical-relationship-which-required-us-to-create-animation-performances-that-found-a-realistic-balance-between-player-agency-and-partner-response",
-    "title": "GTA 6 dev says Rockstar needed players to believe in Jason and Lucia’s physical relationship, which ‘required us to create animation performances that found a realistic balance between player agency and partner response’",
-    "description": "Rockstar Games wanted Jason and Lucia's physical relationship to appear believable in Grand Theft Auto 6, so its animation performances had to feel \"natural.\"",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-01T16:16:14+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/GjahrH2RxEdch6VVzyTXXS-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
