@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
+    "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
+    "description": "Large swaths of Southern California are under flash flood warnings as a powerful storm brings heavy rains and gusty winds ashore starting Monday evening.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-01T00:35:13+00:00",
+    "image_url": "https://media.wired.com/photos/6b0dc8e190321b60e773bbb8/master/pass/Heavy-Rain-LA-Fire-Burn-Scars-Are-Recipe-for-Mudslide-Disaster-Science-2305531739.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261130/p52#a261130p52",
     "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\" (The Information)",
     "description": "The Information:\nInternal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could “melt the internet”  —  OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company's AI …",
@@ -10,6 +22,29 @@
     "pub_date": "2026-12-01T00:30:09+00:00",
     "image_url": "http://www.techmeme.com/261130/i52.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
+    "title": "8 Useful Chrome 157 Features For Googlebook You Should Know About",
+    "description": "Google is playing catch-up, releasing some features that should've been in Googlebook OS from day one.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:30:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/8-useful-chrome-157-features-for-googlebook-you-should-know-about/l-intro-1795627315.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://mashable.com/life/best-cyber-monday-sex-toy-deals-2026",
+    "title": "For Cyber Week, some of my favorite sex toys are up to 80% off",
+    "description": "Shop the best Cyber Monday sex toy deals, with up to 80% off at Le Wand, and Bellesa, plus sales at Lovehoney, Babeland, and more.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:29:42+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02AkckUnVdToywk0J5Ldg3A/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
@@ -46,6 +81,18 @@
     "pub_date": "2026-12-01T00:15:03+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/best-cyber-monday-open-earbuds-deals-2026",
+    "title": "The 3 best Cyber Monday open earbuds deals, chosen by an audio expert",
+    "description": "Mashable's headphones and earbuds expert put together a list of the 13 best open earbuds deals from Bose, CMF, Shokz, and more still live.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T00:14:36+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/01cDpqgdJWra51NOv8Qykda/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
@@ -227,7 +274,7 @@
       "Tech News"
     ],
     "pub_date": "2026-11-30T23:24:48+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
+    "image_url": "http://www.techmeme.com/261130/i49.jpg",
     "source_name": "TECHMEME.COM"
   },
   {
@@ -1213,7 +1260,6 @@
     "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-11-30T20:32:52+00:00",
@@ -2300,51 +2346,5 @@
     "pub_date": "2026-11-30T17:28:29+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2293904159.jpg",
     "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-    "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-    "description": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-11-30T17:28:24+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/rival-security-10m-seed-pay-per-success-ai-agents",
-    "title": "Rival raises $10M for security AI agents that only charge when they succeed",
-    "description": "Rival Security has come out of stealth with a $10M seed round led by CRV. Its AI agents investigate vulnerabilities, check alerts and propose fixes, and customers pay only for runs that succeed. The launch follows an FBI warning about ARTEX, an AI tool attackers use to break into networks. Rival Security, a startup that",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-11-30T17:24:03+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/rival-security-founders-kaplan-horev.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-    "description": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-11-30T17:22:08+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
-    "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-    "description": "If you missed the slew of Apple deals available for Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help offset some of the unfortunate price hikes from earlier this year and even extend",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-11-30T17:21:28+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268738_Apple_Watch_Series_12_AKrales_0245.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
