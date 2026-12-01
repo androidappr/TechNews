@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "title": "Google reportedly plans to ‘fundamentally shift’ Google Search with AI",
+    "description": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-01T20:45:10+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "description": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-01T20:42:45+00:00",
+    "image_url": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
+    "title": "Apple prepares to expand App Store subscriptions to groups and organizations",
+    "description": "As announced during this year’s WWDC, Apple will soon let developers offer subscriptions to groups of up to 100 people through the App Store, as well as volume subscriptions for businesses and educational institutions. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T20:39:45+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/app-store-group.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.androidcentral.com/apps-software/android-os/androids-december-2026-drop-is-rolling-out-now-",
     "title": "Android's December Drop is rolling out now—this is everything from 'tap to share' to Family Link",
     "description": "Android's December Drop is here. This is everything you need to know about which Android 17 phones are set to receive \"tap to share,\" Family Group, and more.",
@@ -10,6 +46,18 @@
     "pub_date": "2026-12-01T20:21:11+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/Zk457uhw2LicZ9Z2ZXBKEm-1920-80.jpg",
     "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://mashable.com/travel/best-cyber-monday-travel-deals-2026",
+    "title": "The 39 best Travel Tuesday travel deals: Save 50% on flights, hotels, cruises, and theme parks",
+    "description": "Shop Cyber Monday and Travel Tuesday travel deals on hotels, flights, cruises, and theme parks. Check booking deadlines, travel dates, and restrictions.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-01T20:18:52+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/048LEzDkEGFodjFe5bYjxQm/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
@@ -325,7 +373,7 @@
   {
     "link": "https://www.techmeme.com/261201/p42#a261201p42",
     "title": "How Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)",
-    "description": "Chris Stokel-Walker / Fast Company:\nHow Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later  —  The AI findings that gave the world's cryptographers conniptions and stoked a multi-day cycle of panic were dumped into a Slack channel …",
+    "description": "Chris Stokel-Walker / Fast Company:\nHow Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later  —  The AI findings that gave the world's cryptographers conniptions and stoked a multiday cycle of panic were dumped into a Slack channel …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -609,6 +657,7 @@
     "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
     "description": "The carry-ons, compression cubes, and travel adapters WIRED writers and editors use for their own trips are on sale.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T18:45:02+00:00",
@@ -1490,7 +1539,6 @@
     "title": "This Safari extension fixes the wasted space issue with the iPhone Duo",
     "description": "Browsing the web on the iPhone Duo's outer display is far from optimal, but this extension means that you don't have to wait for Apple to fix it.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-01T16:45:00+00:00",
@@ -1502,7 +1550,6 @@
     "title": "Hackers are using AI to launch so many attacks that even they can barely keep up",
     "description": "Hackers are using AI to launch so many attacks that even they can barely keep up — did we see this coming?",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T16:39:14+00:00",
@@ -2341,53 +2388,5 @@
     "pub_date": "2026-12-01T14:45:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/your-old-laptop-lcd-screen-could-be-used-as-a-raspberry-pi-display/l-intro-1795623969.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/new-report-claims-that-while-insufficient-budget-is-the-biggest-barrier-to-scaling-ai-most-bosses-say-simply-getting-more-money-isnt-the-answer",
-    "title": "New report claims that while insufficient budget is the biggest barrier to scaling AI, most bosses say simply getting more money isn't the answer",
-    "description": "Companies are spending more to deploy more AI without having the right data foundations and business use cases in place.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T14:43:38+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ysRbVdYEtZRkPXnMC76GJh-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/iphone-18-e-dynamic-island",
-    "title": "Apples iPhone 18e might get a Dynamic Island",
-    "description": "Apple's budget iPhone will probably look a lot more similar to the other iPhones, at least from the front.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T14:42:52+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05uEQ4GNkzvSiEgB6bYp7GC/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
-    "title": "Jensen Huang tells US lawmakers he didn't share sensitive information with Alice Huang",
-    "description": "NVIDIA CEO Jensen Huang arrived Tuesday on Capitol Hill to testify before two House Committees.",
-    "categories": [
-      "Breaking News",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-01T14:42:08+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/l-intro-1796136033.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/",
-    "title": "Google’s new ‘Favorites’ lets you control your Search, News, and Discover sources",
-    "description": "Any website you tag as a favorite will appear across all Google AI search features as well as in Top Stories and your Discover feed.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-01T14:39:28+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-AI-search-results-favorites.jpg",
-    "source_name": "ZDNET.COM"
   }
 ]
