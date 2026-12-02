@@ -1,5 +1,91 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "description": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T19:29:16+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/02/grok-bot-joins-chatgpt-and-claude-in-targeting-small-business-owners/",
+    "title": "Grok Bot joins ChatGPT and Claude in targeting small business owners",
+    "description": "Grok Bot is expanding its small business toolkit with connections to apps that handle everything from bookkeeping and payroll to online orders and advertising. \n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T19:28:11+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/tablets/amazon-brings-voice-search-and-smartphone-like-navigation-to-kindle-scribe/",
+    "title": "Amazon brings voice search and smartphone-like navigation to Kindle Scribe",
+    "description": "Amazon is borrowing some familiar navigation tricks from smartphones and bringing them to its Kindle Scribe. The company has announced a new software update that makes switching between books, notebooks, and documents easier, alongside a few improvements to the writing experience. There’s also voice search, which lets users find information in their handwritten notes without",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T19:21:37+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Kindle-Scribe-Hero.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "description": "Google's voice models are finally getting the Gemini 4 treatment.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T19:21:36+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-wellbeing-study-claude-users-intentional-use",
+    "title": "Anthropic says how people use Claude tracks wellbeing more than how much",
+    "description": "Anthropic surveyed and interviewed 2,192 Claude users and found that using AI deliberately was linked to higher wellbeing, while time spent on Claude.ai showed almost no link. Confidence in skills dipped over six months, most among 18- to 24-year-olds, but the study cannot say whether AI caused it. How deliberately people use Claude is more",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-02T19:19:26+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting/",
+    "title": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
+    "description": "iOS 27 adds a variety of new features and fixes for Apple Mail, including a powerful Smart Reply upgrade enabled by a new setting.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T19:19:03+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-mail-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/megaspeed-records-13-billion-nvidia-deals-alibaba-reuters",
+    "title": "Megaspeed records show $13.3bn in Nvidia hardware deals, Reuters reports",
+    "description": "Megaspeed recorded about $13.3bn in contracts for Nvidia AI hardware covered by US export controls on China, Reuters reported, citing internal documents it reviewed. They include deals with a subsidiary of Alibaba and orders from a US supplier with ownership ties to Inspur, a blacklisted Chinese server maker. Laurie Chen reported that the records cover",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-02T19:15:50+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/nvidia-headquarters-santa-clara-sign-solar-canopy.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://mashable.com/life/meta-facebook-dating-updates-ai-assistant-instagram",
     "title": "You can now connect your Instagram account to Facebook Dating",
     "description": "Meta announces updates to Facebook Dating, including Instagram integration and its AI dating assistant.",
@@ -1471,7 +1557,6 @@
     "title": "Jeff Dean's Discovery Loop, aka Disco Loop, raised a $1.2B seed led by Radical to speed up scientific progress using AI and hired 43 staff; the startup is a PBC (Stephen Morris/Financial Times)",
     "description": "Stephen Morris / Financial Times:\nJeff Dean's Discovery Loop, aka Disco Loop, raised a $1.2B seed led by Radical to speed up scientific progress using AI and hired 43 staff; the startup is a PBC  —  Investor in Jeffrey Dean's Discovery Loop predicts it could be ‘the most valuable company in the world’",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T15:28:55+00:00",
@@ -1990,6 +2075,7 @@
     "title": "The Kindle Scribe is getting gesture navigation and a task switcher",
     "description": "Amazon says the E Ink tablet will also support voice-dictated notes in 2027",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T14:00:00+00:00",
@@ -2268,87 +2354,5 @@
     "pub_date": "2026-12-02T13:00:00+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/image-5-5.png",
     "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/mobile/oura-ring-new-feature-readiness-score-update/",
-    "title": "Oura Ring Launches New Feature and Readiness Score Update",
-    "description": "The new feature is designed for anyone on a fertility journey.",
-    "categories": [
-      "Mobile & Telecom"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/ouraring.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-    "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
-    "description": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. You can check your Wrapped",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/spotify-top-global-song-2026-djo-end-of-beginning",
-    "title": "Spotifys most-streamed song of 2026 might surprise you",
-    "description": "Djo, Bad Bunny, and BTS lead Spotify's global charts in a year defined by both comebacks and rediscoveries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03NZicO0B4oW6RXLMvOiWpI/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/spotify-wrapped-party-how-to-start-join",
-    "title": "Spotify Wrapped Party turns your music taste into a multiplayer game with friends",
-    "description": "Spotify Wrapped Party is back for 2026 with new games, group superlatives, and more flexible ways to play. Here's how to start a party and invite your friends.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/040na2pwx3ptlnA4b3PiajN/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/spotify-wrapped-2026-meet-your-audio-twin",
-    "title": "Spotify Wrapped 2026 is here. Meet your Audio Twin.",
-    "description": "Spotify Wrapped is back with Audio Twins, sound statuses, and even more ways to make your 2026 listening habits everyone else's business.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/0423KuGtziE6VTHwbv15hTY/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
-    "title": "Spotify Wrapped 2026 not showing up? Try these 3 fixes",
-    "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-    "title": "Spotify Wrapped 2026: how to find it and my 5 favorite new features",
-    "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
