@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://www.cnet.com/tech/slopaganda-oxford-word-of-the-year/",
+    "title": "‘Slopaganda’ Is Oxford’s Word of the Year, and You’ll Know It When You See It",
+    "description": "Bare-chested Trump soaring with eagles, or rescuing kittens and saving the elderly? Yep, that’s slopaganda, combining “propaganda” and “AI slop.”",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T01:20:23+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/cats-ducks.png",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+    "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+    "description": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-02T01:15:44+00:00",
+    "image_url": "https://media.wired.com/photos/6b0f5a84e4220ef4d6ba756d/master/pass/Death-Valley-Much-More-Rain-Science-2016310525.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/security/cyberattacks-against-tankers-are-on-the-rise-and-the-us-thinks-iran-might-be-behind-assaults-on-oil-and-explosives-carriers",
     "title": "Cyberattacks against tankers are on the rise — and the US thinks Iran might be behind assaults on oil and explosives carriers",
     "description": "American authorities are investigating suspected cyberattacks against up to 50 commercial vessels as Iran emerges as a possible culprit, but there is no proof.",
@@ -759,7 +783,6 @@
     "title": "Cerebras stock closes up 17.29% on Tuesday after the AI chipmaker announced a multiyear deal with Nvidia to speed up agentic work within AI systems (Caleigh Keating/CNBC)",
     "description": "Caleigh Keating / CNBC:\nCerebras stock closes up 17.29% on Tuesday after the AI chipmaker announced a multiyear deal with Nvidia to speed up agentic work within AI systems  —  Cerebras Systems stock soared 17.29% on Tuesday after the artificial intelligence chipmaker announced a multiyear partnership with competitor Nvidia.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T21:30:01+00:00",
@@ -816,7 +839,6 @@
     "title": "German company sets its sights on super heavy rocket after historic launch",
     "description": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-01T21:21:33+00:00",
@@ -828,8 +850,7 @@
     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
     "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-01T21:21:29+00:00",
     "image_url": null,
@@ -840,7 +861,6 @@
     "title": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
     "description": "YouTube Recap now includes music, videos, podcasts, Shorts, and more. We break down how to find yours.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T21:19:30+00:00",
@@ -1357,6 +1377,7 @@
     "description": "Oxford University Press has named slopaganda its word of the year for 2026. It defines the word as low-quality propaganda made with generative AI and spread widely online, especially on social media. Use of the term rose 1,300% in relative frequency over the past year, Oxford said. Its language experts chose the winner after studying",
     "categories": [
       "AI & Machine Learning",
+      "Breaking News",
       "Government & Policy",
       "Social & Media"
     ],
@@ -1427,7 +1448,6 @@
     "title": "The 13 best Cyber Monday extended sale deals",
     "description": "The best deals from Cyber Monday extended sales include discounts on Sony headphones, an iPad Air, and the Ninja Creami.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T19:23:54+00:00",
@@ -1439,7 +1459,6 @@
     "title": "Anthropic just released the first Claude app for Apple Watch",
     "description": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch. The latest version of Claude’s iPhone app is the first to add support for watchOS.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T19:22:05+00:00",
@@ -1485,7 +1504,6 @@
     "title": "8 extended Cyber Monday deals at Walmart and Home Depot that actually expire tomorrow",
     "description": "Mashable's deals expert found savings on power tools, Christmas decor, tech, and more that are still live until tomorrow.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-01T19:16:03+00:00",
@@ -2291,29 +2309,5 @@
     "pub_date": "2026-12-01T17:24:18+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/ooak-cofounders-paris-rooftop.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits",
-    "title": "OpenAI brings its GPT-6 Cyber hacking model to AWS with $25M in credits",
-    "description": "OpenAI is making GPT-6 Cyber, its model for finding exploitable software flaws, available to eligible customers on Amazon Bedrock. It is funding up to $25M in AWS credits for essential-services firms and launching a joint engineering programme with AWS to help companies put AI into production. OpenAI is making GPT-6 Cyber, its model for finding",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-01T17:24:10+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/01/apple-carplay-now-supports-metas-facebook-messenger-app/",
-    "title": "Apple CarPlay now supports Meta’s Facebook Messenger app",
-    "description": "Meta’s Facebook Messenger app now works with Apple CarPlay, bringing another popular messaging service to your car’s built-in display.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T17:18:49+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/messenger.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
