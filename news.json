@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://www.techmeme.com/261202/p38#a261202p38",
+    "title": "California sues Kalshi, saying it violates state penal law by engaging in illegal sports betting and bookmaking; Kalshi estimates it has ~3M users in the state (Jonathan Stempel/Reuters)",
+    "description": "Jonathan Stempel / Reuters:\nCalifornia sues Kalshi, saying it violates state penal law by engaging in illegal sports betting and bookmaking; Kalshi estimates it has ~3M users in the state  —  California sued Kalshi on Wednesday for allegedly flouting its gambling laws, becoming the latest and largest US state to sue the prediction markets platform.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T21:30:01+00:00",
+    "image_url": "http://www.techmeme.com/261202/i38.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/nsa-calls-for-quantum-resistant-encryption/",
+    "title": "NSA wants an urgent move to post-quantum encryption, and it seems AI is the big scare",
+    "description": "Merely a few days ago, Anthropic released its research findings, claiming that its AI models had discovered mathematical weaknesses in lattice-based cryptography, the foundation of the post-quantum encryption standards that are meant to protect everything from our private messages to banking infrastructure against future quantum computers. The findings set the industry abuzz, even though experts",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T21:19:02+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/NSA-post-quantum-encryption-advisory.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://mashable.com/tech/dan-clancy-steps-down-as-twitch-ceo-after-four-years",
     "title": "Twitch CEO Dan Clancy is stepping down",
     "description": "Twitch CEO Dan Clancy is stepping down after nearly four years in the role, he announced in a blog post.",
@@ -488,6 +513,7 @@
     "title": "NSA urges a faster shift to post-quantum cryptography for national security systems, saying adversaries are already collecting encrypted data to decrypt later (David DiMolfetta/Nextgov/FCW)",
     "description": "David DiMolfetta / Nextgov/FCW:\nNSA urges a faster shift to post-quantum cryptography for national security systems, saying adversaries are already collecting encrypted data to decrypt later  —  The National Security Agency on Wednesday urged federal agencies and the companies that supply national security systems to speed …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T19:10:02+00:00",
@@ -1134,8 +1160,7 @@
     "title": "Why you might need to clean up your ChatGPT Library",
     "description": "ChatGPT's automatic file storage system is leaving some users facing unexpected storage restrictions.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-02T17:27:54+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/w8BGHFefLRPy55H7wzaYCG-1920-80.jpg",
@@ -2325,28 +2350,5 @@
     "pub_date": "2026-12-02T14:13:02+00:00",
     "image_url": "https://www.engadget.com/img/gallery/facebook-adds-messenger-support-to-carplay/l-intro-1796220485.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p20#a261202p20",
-    "title": "Sources: SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100M square feet for chip fabrication, ahead of a potential merger (The Information)",
-    "description": "The Information:\nSources: SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100M square feet for chip fabrication, ahead of a potential merger  —  Elon Musk's long-held plan to combine his two business empires, SpaceX and Tesla, into one could soon take a big step forward …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T14:10:02+00:00",
-    "image_url": "http://www.techmeme.com/261202/i20.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/jensen-huangs-denials-about-nvidia-chip-smuggling-come-back-to-haunt-him-2000847962",
-    "title": "Jensen Huang’s Denials About Nvidia Chip Smuggling Come Back to Haunt Him",
-    "description": "Huang said chip smuggling was a “complex problem” in a closed-door meeting with House lawmakers.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-02T14:06:28+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Jensen-Huang-China-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
