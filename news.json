@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://thenextweb.com/news/opami-protect-private-data-ai-benchmark-lisbon",
+    "title": "Opami says its privacy model misses 8.3% of private data, Google 59.5%",
+    "description": "Lisbon startup Opami launched Opami Protect on Wednesday, a model built to hide private data in a text before an AI reads it. On Opami’s own benchmark it hid 91.7% of the private details in full. Google Cloud DLP, OpenAI Privacy Filter and Microsoft Presidio each missed most of them, the company said. The benchmark,",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T09:39:12+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/opami-greg-stoos-founder-cover.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-claude-apple-watch-voice-app",
+    "title": "Anthropic brings Claude voice chats to the Apple Watch on all plans",
+    "description": "Anthropic has released its first Claude app for the Apple Watch, and it is built entirely around talking. The launch appeared in the company’s release notes on Monday, and the app is available on every plan, including the free tier. “You can now have voice conversations with Claude from your Apple Watch,” the company wrote",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-02T09:29:26+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/claude-chatgpt-app-icons-iphone-keyboard.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/planet-a-raises-e200m-second-fund-for-europes-deeptech-founders",
     "title": "Planet A raises €200M second fund for Europe’s deeptech founders",
     "description": "Planet A has raised a €200 million second fund to back European deeptech founders from their first cheque, the Berlin firm announced. The European Investment Fund joins as a new backer, alongside returning investors KfW Capital, Danish state fund EIFO, and retail group REWE. The new fund marks a widening of ambition. Planet A launched",
@@ -293,7 +317,6 @@
     "title": "How to hide the new macOS 27.3 menu bar indicator [U]",
     "description": "Updated for macOS 27.3 beta 3 below.\n\n\n\nmacOS 27.3 beta adds a blue menu bar indicator for apps using System & App Protection Override. Apple describes it as a transparency indicator that appears when one app is controlling another.\n\n\n\nIf you regularly use trusted automation tools and utilities, that can mean a persistent pill taking up space in your menu bar. Prefer to hide it? There’s a Terminal workaround.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T05:42:52+00:00",
@@ -357,8 +380,8 @@
   },
   {
     "link": "https://www.techmeme.com/261201/p63#a261201p63",
-    "title": "House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were \"diverted to China\", reversing years of denials (Vlad Savov/Bloomberg)",
-    "description": "Vlad Savov / Bloomberg:\nHouse Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were “diverted to China”, reversing years of denials  —  Nvidia Corp. Chief Executive Officer Jensen Huang said under oath that his company's highly prized AI chips were diverted into China …",
+    "title": "House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were \"diverted to China\", reversing years of denials (Mackenzie Hawkins/Bloomberg)",
+    "description": "Mackenzie Hawkins / Bloomberg:\nHouse Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were “diverted to China”, reversing years of denials  —  Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged under oath that his company's highly prized AI chips …",
     "categories": [
       "Tech News"
     ],
@@ -2228,28 +2251,5 @@
     "pub_date": "2026-12-01T18:43:41+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/04aX5Ws5m6bmphw4UuGPpaX/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/starbucks-bearista-glass-cold-cup-restock-how-to-buy",
-    "title": "Starbucks just restocked the Bearista Glass Cold Cup and added a passenger princess cupholder — how to buy",
-    "description": "The Starbucks viral $34.95 Bearista Glass Cold Cup returns Dec. 1 in stores and on TikTok Shop alongside a new $14.95 Bearista Cupholder accessory. Where to buy.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T18:41:56+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06LRAhMdxCXBTXL8ioZJVNr/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-    "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-    "description": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-    "categories": [
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-01T18:40:54+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
-    "source_name": "ARSTECHNICA.COM"
   }
 ]
