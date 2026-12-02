@@ -1,5 +1,42 @@
 [
   {
+    "link": "https://www.digitaltrends.com/wearables/claude-finally-has-an-apple-watch-app-and-you-just-talk-to-it/",
+    "title": "Claude’s new Apple Watch app lets you leave your phone behind (mostly)",
+    "description": "Anthropic's Claude now runs on the Apple Watch, letting you start voice chats from your wrist on any plan, free tier included.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-02T10:56:20+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-apple-watch-app-hero.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/apple-overturns-502m-optis-uk-supreme-court",
+    "title": "Apple overturns $502M UK patent payout to Optis at Supreme Court",
+    "description": "Apple has overturned an order to pay US patent owner Optis $502 million plus interest for a licence to its 4G patents, Reuters reports. The UK Supreme Court ruled on Wednesday that lower judges had calculated the sum the wrong way. The fight began in 2019, when Texas-based Optis Cellular Technology sued Apple in London",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-02T10:48:39+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/apple-logo-illuminated-store-window-night.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/apps-software/ai/google-makes-it-easier-to-follow-favorite-websites-across-search-and-ai-mode",
+    "title": "Google makes it easier to follow favorite websites across Search and AI Mode",
+    "description": "Google is unifying two separate publisher-following features, giving readers more control over their feeds.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T10:47:12+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/oBLrWVaa4QY6HgbWc48cV4-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/photography/sony-camera-verify-photography-ai-slop/",
     "title": "In the age of AI slop, Sony wants photographers to have receipts. They aren’t free",
     "description": "Sony is expanding its camera authentication technology to individual photographers, offering shareable verification reports that establish image provenance while raising uncomfortable questions about the growing cost of proving photographic authenticity.",
@@ -10,6 +47,30 @@
     "pub_date": "2026-12-02T10:45:51+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p7#a261202p7",
+    "title": "The UK Supreme Court overturns a ruling requiring Apple to pay Texas-based Optis a $502M lump sum for a 4G patent license spanning 2013 to 2027 (Sam Tobin/Reuters)",
+    "description": "Sam Tobin / Reuters:\nThe UK Supreme Court overturns a ruling requiring Apple to pay Texas-based Optis a $502M lump sum for a 4G patent license spanning 2013 to 2027  —  Apple on Wednesday overturned an order that it must pay US patent owner Optis $502 million plus interest for a patent licence …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T10:45:39+00:00",
+    "image_url": "http://www.techmeme.com/261202/i7.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+    "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+    "description": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T10:44:40+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/l-intro-1796208211.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://mashable.com/entertainment/barcelona-atletico-madrid-la-liga-2026-live-stream-for-free",
@@ -122,6 +183,7 @@
     "title": "US lawmakers: Jensen Huang said Alice Huang had \"unmonitored access to his devices in China\" on at least one occasion and he failed to answer basic questions (Bloomberg)",
     "description": "Bloomberg:\nUS lawmakers: Jensen Huang said Alice Huang had “unmonitored access to his devices in China” on at least one occasion and he failed to answer basic questions  —  Nvidia Corp. Chief Executive Officer Jensen Huang demonstrated a “willful blindness” toward national security …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T10:01:13+00:00",
@@ -318,7 +380,8 @@
     "title": "Anthropic brings Claude voice chats to the Apple Watch on all plans",
     "description": "Anthropic has released its first Claude app for the Apple Watch, and it is built entirely around talking. The launch appeared in the company’s release notes on Monday, and the app is available on every plan, including the free tier. “You can now have voice conversations with Claude from your Apple Watch,” the company wrote",
     "categories": [
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Breaking News"
     ],
     "pub_date": "2026-12-02T09:29:26+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/claude-chatgpt-app-icons-iphone-keyboard.avif",
@@ -518,7 +581,6 @@
     "title": "'My message to young people is simple: don’t retreat from AI, learn how to use it': New report claims AI fears are stopping young people getting into STEM careers",
     "description": "The government has been urged to support young people with AI literacy and practical work experience amid ongoing STEM skills shortages.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T07:00:00+00:00",
@@ -2200,61 +2262,5 @@
     "pub_date": "2026-12-01T19:30:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/heres-what-your-old-phone-can-still-do-without-a-sim-card/l-intro-1795632531.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/best-cyber-monday-extended-sale-deals-2026",
-    "title": "The 13 best Cyber Monday extended sale deals",
-    "description": "The best deals from Cyber Monday extended sales include discounts on Sony headphones, an iPad Air, and the Ninja Creami.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T19:23:54+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05xh3bRHv87BTrSKO9c0Gej/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
-    "title": "Anthropic just released the first Claude app for Apple Watch",
-    "description": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch. The latest version of Claude’s iPhone app is the first to add support for watchOS.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T19:22:05+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261201/p42#a261201p42",
-    "title": "How Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)",
-    "description": "Chris Stokel-Walker / Fast Company:\nHow Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later  —  The AI findings that gave the world's cryptographers conniptions and stoked a multiday cycle of panic were dumped into a Slack channel …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T19:20:02+00:00",
-    "image_url": "http://www.techmeme.com/261201/i42.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-    "title": "Wrapped 2026: the annual app recaps are back again",
-    "description": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own.",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-01T19:17:51+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-    "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-01T19:17:08+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
   }
 ]
