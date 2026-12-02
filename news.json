@@ -1,5 +1,638 @@
 [
   {
+    "link": "https://thenextweb.com/news/twitch-ceo-dan-clancy-steps-down",
+    "title": "Twitch CEO Dan Clancy steps down after nearly four years",
+    "description": "Dan Clancy is leaving his job as chief executive of Amazon’s Twitch, he wrote in a blog post on Wednesday. He did not name a successor or give a date. “After seven years at Twitch, including nearly four as CEO, I am moving on from my role as CEO of Twitch,” Clancy wrote. He will",
+    "categories": [
+      "Breaking News",
+      "Gaming",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-02T18:09:29+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/dan-clancy-speaking-twitchcon-2026-san-diego.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-cloud-nato-restricted-approval-spain-d32",
+    "title": "Google Cloud is cleared for NATO Restricted data, after AWS and Microsoft",
+    "description": "Spain’s National Security Office and National Cryptologic Center have approved Google Cloud to handle NATO Restricted and Unclassified data under NATO’s D32 cloud rules. Google is the last of the three big US cloud providers to win approval, after AWS in September and Microsoft in November. Google Cloud can now handle NATO Restricted data on",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T18:06:17+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/google-cloud-nato-restricted-workloads-graphic.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/attackers-spam-hugging-face-and-github-with-thousands-of-fake-game-cheat-pages-steering-users-toward-malware",
+    "title": "Attackers spam Hugging Face and GitHub with thousands of fake game-cheat pages steering users toward malware",
+    "description": "No, it's not an auto-farming script, it's an infostealer that will steal your login credentials.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T18:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/6ANmq4eB3PR27ggGYySMeC-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/phones/samsung-galaxy/get-going-galaxy-s26-one-ui-9-5-beta-2-is-rolling-out-these-are-its-patch-notes",
+    "title": "One UI 9.5 Beta 2 is rolling out on the Galaxy S26: these are its patch notes",
+    "description": "Another One UI 9.5 beta is rolling out in several regions, including the U.S., for the Galaxy S26 series. Highlights include connectivity, lock screen, and Android Auto fixes.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T18:04:07+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/doVmid2s8j2gWYt2QbtfYL-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-search-console-ai-clicks-favorites",
+    "title": "Google’s Search Console now shows clicks from AI Overviews and AI Mode",
+    "description": "Google will now show sites how many clicks they get from AI Overviews and AI Mode. Since Tuesday, Search Console reports clicks and click-through rates from Search AI features for sites worldwide. It shows them alongside impressions. The data came with a new feature called Favorites. It merges Preferred Sources in Search with Follows in",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-02T18:02:12+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/google-search-favorite-label-accuweather-result-card.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+    "title": "Want to do your own peptide research? There’s a data problem",
+    "description": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-02T18:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS538_PEPTIDES.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/narrative-30m-ai-compliance-judgment-layer-banks",
+    "title": "Narrative raises $30M for AI that learns compliance teams’ judgment",
+    "description": "Narrative, a New York startup building AI for risk and compliance teams, has emerged from stealth with $30M in total funding from Threshold Ventures, Slow Ventures, Blank and Sunflower Capital. Its software learns from a firm’s past decisions and keeps a record for regulators. Customers include Lead Bank, Rain and Happen Bank. Narrative, a New",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T17:56:15+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/narrative-30m-raised-investor-logos.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/tablets/ereaders/viwoods-launches-two-new-remarkable-writing-tablet-rivals-but-the-aipaper-pro-and-go-have-some-curious-downgrades-from-their-predecessors",
+    "title": "Viwoods launches two new reMarkable writing tablet rivals for E Ink fans",
+    "description": "Viwoods' next two writing tablets have loads of upgrades and a few big downgrades.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:56:13+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/5j8yuYUGbcKmi4vUhEuCB7-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+    "description": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:55:37+00:00",
+    "image_url": "https://www.youtube.com/embed/gF7_0QqJLl0",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p32#a261202p32",
+    "title": "Twitch CEO Dan Clancy says he plans to step down, after nearly four years in the role; he will remain CEO until a successor is named (Ash Parrish/Kotaku)",
+    "description": "Ash Parrish / Kotaku:\nTwitch CEO Dan Clancy says he plans to step down, after nearly four years in the role; he will remain CEO until a successor is named  —  After almost four years at the head of the live streaming giant, Dan Clancy is moving on  —  Dan Clancy has announced he is stepping down from his role as the CEO of Twitch.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:55:00+00:00",
+    "image_url": "http://www.techmeme.com/261202/i32.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/gemini-4-live-translate-google-voice-models",
+    "title": "Google’s Gemini 4 Live answers 3x faster, Live Translate halves the wait",
+    "description": "Google has released Gemini 4 Live, a voice model it says answers more than three times faster than Gemini 3.8 Live. A second model, Gemini 4 Live Translate, nearly halves the wait before a spoken translation begins. It covers more than 70 languages, Google said in a blog post on Wednesday. Both models are rolling",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-02T17:53:04+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/gemini-glasses-wearer-start-translation-candlelit-dinner.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+    "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+    "description": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T17:52:13+00:00",
+    "image_url": "https://media.wired.com/photos/6ae930d7e1fce5fdf7878b30/master/pass/Security_Leak%20Shows%20ICE%20Hired%20Dirty%20Cops_v1.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p31#a261202p31",
+    "title": "Email: Flock plans to lay off ~28% of its staff, potentially impacting 350+ employees, and consolidates its drone team into its broader tech products team (Dan Primack/Axios)",
+    "description": "Dan Primack / Axios:\nEmail: Flock plans to lay off ~28% of its staff, potentially impacting 350+ employees, and consolidates its drone team into its broader tech products team  —  Flock Safety on Wednesday informed employees that it plans to lay off around 28% of its staff.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:50:20+00:00",
+    "image_url": "http://www.techmeme.com/261202/i31.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
+    "title": "Your Android’s best security feature just got a big update – how to get it",
+    "description": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here’s what’s new.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-02T17:49:05+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Advanced-Protection-on-Android.jpg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+    "title": "Twitch’s CEO is stepping down",
+    "description": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:47:21+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2295095539.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-17b-georgia-data-centre-columbia-county",
+    "title": "Google will spend $17B on a data centre campus in Georgia",
+    "description": "Google will invest $17B in a new data centre campus in Columbia County, Georgia, creating 450 permanent jobs. It is raising its Georgia energy-assistance funding to $15M and giving $1M to electrician apprenticeship centres. The project is financed so that the company, not the county, carries the bonds and pays for utility upgrades. Google will",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T17:45:50+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/google-logo-neon-sign-office-wall-sydney.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/lego-icons-dune-shai-hulud-sandworm-of-arrakis-price-release-date-preorder",
+    "title": "First Dunes sandworms came for popcorn buckets. Now theyre coming for Lego.",
+    "description": "A 1,837-piece 'Dune' sandworm Lego set launches on Jan. 1. Priced at $149.99, it's now available for preorder.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:43:47+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/036L0PsNKM2Ldt84v9EkRwH/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+    "title": "OpenAI expects to burn $45bn in cash this year, The Information reports",
+    "description": "OpenAI expects to burn $45bn in cash this year. That is about 80% more than it had forecast, The Information reported on Tuesday. Phoebe Liu, Jemima McEvoy and Valida Pau cited people familiar with the company’s financials. The ChatGPT maker’s spending sped up in the second half of 2026, according to the report. OpenAI expects",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-02T17:43:21+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/sam-altman-keynote-openai-devday-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+    "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+    "description": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows",
+    "categories": [
+      "Breaking News",
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-02T17:42:27+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mastodon-5-update.png?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+    "title": "Your Pixel Watch can unlock itself and turn prompts into widgets now – here’s how",
+    "description": "A new Wear OS 7.1 update brings two exciting features to recent Pixel Watch models. Here’s how they work.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:38:56+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05563_64dcdc.jpg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/tablets/kindle/december-gifts-amazons-kindle-scribe-an-update-multitasking-and-note-taking-gets-refined",
+    "title": "December gifts Amazon's Kindle Scribe an update—multitasking and note-taking gets refined",
+    "description": "Fancy some note-taking? Amazon's Kindle Scribe gets a huge update in December, adding the multitasking \"Task Switcher\" and \"auto-refine\" for users.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:36:58+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/dM4gjKUngqyNT9tATn7RAM-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/tech/iphone-duo-outsell-samsung-galaxy/",
+    "title": "The iPhone Duo is outselling better foldables from Samsung – but why?",
+    "description": "Reports say Apple’s first foldable is on pace to beat Galaxy Z Fold 8, despite issues.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:35:50+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC01129.jpeg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/cloudflare-varlock-secrets-ai-coding-agents",
+    "title": "Cloudflare buys Varlock to keep AI coding agents away from secrets",
+    "description": "Cloudflare has acquired Varlock, an open-source tool for managing API keys and app settings, for undisclosed terms. Varlock stays MIT-licensed, and the team will work on Cloudflare Secrets Store instead of a hosted Varlock service. Cloudflare pitches it as a way to let AI coding agents work with apps without exposing secrets. Cloudflare has bought",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-02T17:33:20+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/varlock-cloudflare-logos.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/evs-outsell-gasoline-cars-in-new-eu-milestone-but-byd-discounts-and-government-incentives-could-be-skewing-the-figures",
+    "title": "EVs outsell gas cars in Europe for the first time over a full year",
+    "description": "Europe's EV revolution is finally here, but there's a big question over what's driving it.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:31:47+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Qri5goZb35Qu4xqEc4W9A4-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-felicity-online-from-anywhere",
+    "title": "How to watch Felicity online from anywhere",
+    "description": "Here's how to watch Felicity online from anywhere in the world, just in time for the Holidays",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:30:05+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/JR8XUiMJcV2UgZKs4cUAC3-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/football/watch-barcelona-vs-atletico-madrid-la-liga-2026-27-free",
+    "title": "How to watch Barcelona vs Atletico Madrid: FREE live streams, TV channels & kick-off time for La Liga 2026/27 fixture",
+    "description": "All the ways to watch Barcelona vs Atletico Madrid for free from anywhere, with Lamine Lamal and Julian Alvarez set to light up the La Liga game at Camp Nou.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:30:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/pcxHMd8NHAdj5ULPkbrz8U-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+    "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+    "description": "AISI expected its test to hold \"for a lot longer.\"",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T17:28:50+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt-users-are-discovering-an-unwelcome-side-effect-of-its-new-file-storage-system-and-you-might-need-to-do-some-housekeeping",
+    "title": "Why you might need to clean up your ChatGPT Library",
+    "description": "ChatGPT's automatic file storage system is leaving some users facing unexpected storage restrictions.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T17:27:54+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/w8BGHFefLRPy55H7wzaYCG-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
+    "title": "Lutnick will face senators under oath on Nvidia on 17 December",
+    "description": "Commerce Secretary Howard Lutnick will answer senators’ questions about Nvidia under oath on 17 December, the Senate Banking Committee said on Wednesday. He will sit for a sworn, transcribed interview. Chair Tim Scott had invited him to a public hearing on 10 December. The interview will take place behind closed doors, Luke Fountain reported for",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-02T17:25:42+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/howard-lutnick-speaking-roundtable-usda-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p30#a261202p30",
+    "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
+    "description": "Google:\nGoogle launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half  —  Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:25:01+00:00",
+    "image_url": "http://www.techmeme.com/261202/i30.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/2027-independent-spirit-awards",
+    "title": "2027 Film Independent Spirit Awards nominees are out. Did your favorite indie movie make the list?",
+    "description": "\"Obsession,\" \"Club Kid,\" and more are up for awards this season.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:23:44+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/031tiJfUtP9bWPBGHUOQSlO/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-2-sony-inzone-h9-gaming-headset-deal",
+    "title": "Explore Grand Theft Auto VI in private with $40 off the Sony Inzone H9 gaming headset",
+    "description": "As of Dec. 2, save $40 on the Sony Inzone H9 gaming headset at Amazon.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:19:39+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04xUmRV2fUaJX0WKWM7CXx2/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/real-sociedad-real-madrid-la-liga-2026-live-stream-for-free",
+    "title": "How to watch Real Sociedad vs. Real Madrid online for free",
+    "description": "How to watch La Liga for free. Live stream Real Sociedad vs. Real Madrid in La Liga for free from anywhere in the world.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:17:04+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04KEL51gLfLRDyfbYWbHaeP/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/sleeper-accounts-fraud-lies-in-wait-au10tix",
+    "title": "Sleeper accounts: fraud that lies in wait",
+    "description": "Fraudsters are opening accounts today that they won’t touch for years. AU10TIX VP of Product Nadav Atar explains why a single identity check at signup can’t protect a platform from fraud that’s built to wait. In September 2026, Karen Boyer, SVP of Financial Crimes at M&T Bank, described a fraud that had been hiding in",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:16:25+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/vault-safe-deposit-boxes-glowing-red-circuit-boards.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-2-prime-member-shutterfly-benefit",
+    "title": "Prime members: Order Christmas cards from Shutterfly and get 45% off",
+    "description": "Amazon Prime members can order Christmas cards from Shutterfly and get 45% off with free shipping.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:15:58+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05hmFD6s81OkgSoFxUqdJLO/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-2-macbook-neo-deal",
+    "title": "Apples most affordable laptop is back in stock and $100 off",
+    "description": "The Apple 2026 MacBook Neo (256GB) is back in stock and $100 off at Amazon. Buy Mashable's top budget MacBook for $599.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:12:51+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/059WfwE73sqJimOUi3cAqCE/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/ios-27-3-beta-3-brings-3-new-features-to-iphones",
+    "title": "iOS 27.3 beta 3 brings 3 new features to iPhones and other Apple devices",
+    "description": "iPhone Duo and HomePod mini 2 are getting new features with the iOS 27.3 beta 3 update.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:07:19+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/07fEDnJiLUdQdiRYyjVwjUX/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dunkin-play-doh-limited-edition-holiday-collection-how-to-buy",
+    "title": "Dunkin’ and Play-Doh are dropping a limited-edition holiday collection: How to buy",
+    "description": "Dunkin' and Hasbro's limited-edition Play-Doh collection drops Dec. 7, featuring a Play-Doh Munchkins Bucket, 22-ounce tumblers, and more.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:06:56+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/013danbdOMZKGF7Im4lqtuz/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p29#a261202p29",
+    "title": "The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (Luke Fountain/CNBC)",
+    "description": "Luke Fountain / CNBC:\nThe US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17  —  Commerce Secretary Howard Lutnick has agreed to appear under oath before the Senate Banking Committee on Dec. 17, the committee said Wednesday.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:05:29+00:00",
+    "image_url": "http://www.techmeme.com/261202/i29.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+    "title": "How new materials can beat copper for internal chip wiring",
+    "description": "Wiring connections between transistors is a major bottleneck on chip performance.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-02T17:05:18+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+    "description": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:04:56+00:00",
+    "image_url": null,
+    "source_name": "SCIENCE.NASA.GOV"
+  },
+  {
+    "link": "https://mashable.com/life/dec-2-free-christmas-lego-poinsettia-deal",
+    "title": "Free Christmas Lego Poinsettias sets are up for grabs: How to claim yours",
+    "description": "Lego is giving away free Christmas Lego Poinsettias sets for anyone who spends $150 between Dec. 2 and Dec. 8. Here's the details.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:02:53+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02K1r7CFnW7a0gOWOP2wUW7/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-02T17:02:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p28#a261202p28",
+    "title": "Sources: Chinese companies consider clustering US export-compliant Nvidia desktop GPUs like the RTX Pro 5500 for AI training, as a fallback amid US export rules (Qianer Liu/The Information)",
+    "description": "Qianer Liu / The Information:\nSources: Chinese companies consider clustering US export-compliant Nvidia desktop GPUs like the RTX Pro 5500 for AI training, as a fallback amid US export rules  —  Chinese AI companies including ByteDance have recently found they can train AI models on Nvidia chips made for desktop computers …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:00:15+00:00",
+    "image_url": "http://www.techmeme.com/261202/i28.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+    "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+    "description": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware",
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-02T17:00:02+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
+    "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
+    "description": "ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-02T17:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b0d843e3811f756b3926f51/master/pass/113026-Energy%20Department.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/football/newcastle-vs-man-utd-premier-league-2026-27",
+    "title": "How to watch Newcastle vs Man Utd: Free Live Streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+    "description": "How you can watch Newcastle vs Man Utd in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/TqYCNqbmdKRWozKbmTZHZm-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/skylrk-justin-bieber-earbuds-speakers-target-launch",
+    "title": "Justin Bieber officially launches SKYLRK Audio to be available in Target stores nationwide",
+    "description": "Wired earbuds, Bluetooth speakers, and charging accessories are all a part of the SKYLRK Audio launch, announced Dec. 2 after months of teasing.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T17:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04Qf24DAWYgicpQ2AiV4uVy/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-2-logitech-g-pro-x2-superstrike-wireless-gaming-mouse-deal",
+    "title": "Level up your PC setup with $30 off the Logitech G Pro X2 Superstrike gaming mouse",
+    "description": "As of Dec. 2, save $20 on the Logitech G Pro X2 Superstrike gaming mouse at Amazon.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T16:55:29+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/00uVsQ7DJrQT2rFvpMEJpTt/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "description": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-02T16:55:23+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+    "title": "We just crossed an ominous global warming threshold",
+    "description": "The average world temperature was 2 degrees Celsius above the preindustrial era this past month.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-02T16:54:28+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/we-just-crossed-an-ominous-global-warming-threshold/l-intro-1796230338.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "description": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-02T16:53:30+00:00",
+    "image_url": "https://media.wired.com/photos/6b103afb386974474b215cab/master/pass/120226-EU%20Deepfake%20Porn.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-2-santa-lego-minifigure-deal",
+    "title": "The 10-inch Lego Santa build is on sale at Amazon for under $48",
+    "description": "The Lego Up-Scaled Santa Minifigure is on sale at Amazon for $47.99, down from the list price of $59.99. That's a 20% discount.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T16:52:20+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05q7vvLIGFM5deKHVKuO9II/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/minisforums-ms-a2-mini-workstation-pc-is-a-compact-powerhouse-with-a-16-core-amd-ryzen-9-processor-support-for-up-to-96gb-ddr5-ram-and-a-usd600-discount-at-newegg",
     "title": "Minisforum's MS-A2 mini workstation PC is a compact powerhouse with a 16-core AMD Ryzen 9 processor, support for up to 96GB DDR5 RAM — and a $600 discount at Newegg",
     "description": "The Minisforum MS-A2 mini workstation PC packs 32 processing threads into a compact chassis, and you can now save $600.",
@@ -34,18 +667,6 @@
     "source_name": "MASHABLE.COM"
   },
   {
-    "link": "https://www.techradar.com/entertainment/football/liverpool-vs-sunderland-premier-league-2026-27",
-    "title": "How to watch Liverpool vs Sunderland: Live Streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-    "description": "How you can watch Liverpool vs Sunderland in the Premier League online from anywhere in the world with TV channels, kick-off time included.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T16:40:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/VjLaMED9A6AEwGFGn3bsCb-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://gizmodo.com/china-tested-something-new-in-orbit-and-the-pentagon-says-its-a-weapon-2000847981",
     "title": "China Tested Something New in Orbit—and the Pentagon Says It’s a Weapon",
     "description": "The race to control the ultimate high ground is heating up.",
@@ -68,17 +689,6 @@
     "pub_date": "2026-12-02T16:35:34+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-store-austin-john-ternus-deidre-duo-launch.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/football/man-city-vs-leeds-premier-league-2026-27",
-    "title": "How to watch Man City vs Leeds: Free Streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-    "description": "How you can watch Man City vs Leeds in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T16:35:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/JojhHUdjfqZTkRLW9P7GSQ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://mashable.com/entertainment/gta-grand-theft-auto-6-infinite-money-glitch-patch-removed",
@@ -151,8 +761,8 @@
   },
   {
     "link": "https://www.techmeme.com/261202/p27#a261202p27",
-    "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from recommendations (Jess Weatherbed/The Verge)",
-    "description": "Jess Weatherbed / The Verge:\nMeta expands AI labeling requirements to include AI-generated photorealistic images and bans “unlabeled realistic AI content” from recommendations  —  But can Meta detect unlabeled AI fakery well enough to actually remove it from your feed?  ﻿",
+    "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from appearing in recommendations (Jess Weatherbed/The Verge)",
+    "description": "Jess Weatherbed / The Verge:\nMeta expands AI labeling requirements to include AI-generated photorealistic images and bans “unlabeled realistic AI content” from appearing in recommendations  —  But can Meta detect unlabeled AI fakery well enough to actually remove it from your feed?  ﻿",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -295,6 +905,19 @@
     "source_name": "THEVERGE.COM"
   },
   {
+    "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+    "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+    "description": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-02T16:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/brc/the-tech-enthusiast-who-has-everything-could-still-use-more-storage/",
     "title": "The Tech Enthusiast Who Has Everything Still Needs More Storage",
     "description": "Someone with a phone, tablet, gaming handheld, and a collection of other gadgets might not need another device. What they could use is more storage. From keeping everyday files close to backing up phone photos and making room for high-resolution video or game downloads, these SanDisk storage options offer a useful addition to the tech they already own.",
@@ -320,7 +943,7 @@
   },
   {
     "link": "https://www.techradar.com/health-fitness/fitness-apps/stravas-year-in-sports-says-strength-training-is-up-50-percent-and-after-seeing-its-workout-builder-sync-up-with-my-garmin-watch-i-can-see-why",
-    "title": "Strava’s Year in Sports says strength training is up 52% — higher than cycling",
+    "title": "Strava’s Year in Sports says strength training is up 50% — higher than cycling",
     "description": "‘Now our third most popular sport type, strength training has become more central to how people move’: Strava’s Year in Sports says strength has overtaken cycling.",
     "categories": [
       "Tech News"
@@ -454,8 +1077,8 @@
   },
   {
     "link": "https://www.techmeme.com/261202/p25#a261202p25",
-    "title": "Jensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington DC; he was absent on its first day as he testified on Capitol Hill (Kif Leswing/CNBC)",
-    "description": "Kif Leswing / CNBC:\nJensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington DC; he was absent on its first day as he testified on Capitol Hill  —  Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington D.C. on Wednesday.",
+    "title": "Jensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington DC; he had been absent on GTC's first day as he testified on Capitol Hill (Kif Leswing/CNBC)",
+    "description": "Kif Leswing / CNBC:\nJensen Huang makes a surprise appearance at Nvidia's GTC conference in Washington DC; he had been absent on GTC's first day as he testified on Capitol Hill  —  Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC conference in Washington D.C. on Wednesday.",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -489,8 +1112,8 @@
   },
   {
     "link": "https://www.techmeme.com/261202/p24#a261202p24",
-    "title": "Jeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures to accelerate scientific progress using AI and hired 43 staff; the startup is a PBC (Stephen Morris/Financial Times)",
-    "description": "Stephen Morris / Financial Times:\nJeff Dean's Discovery Loop raised a $1.2B seed led by Radical Ventures to accelerate scientific progress using AI and hired 43 staff; the startup is a PBC  —  Investor in Jeffrey Dean's Discovery Loop predicts it could be ‘the most valuable company in the world’",
+    "title": "Jeff Dean's Discovery Loop, aka Disco Loop, raised a $1.2B seed led by Radical to speed up scientific progress using AI and hired 43 staff; the startup is a PBC (Stephen Morris/Financial Times)",
+    "description": "Stephen Morris / Financial Times:\nJeff Dean's Discovery Loop, aka Disco Loop, raised a $1.2B seed led by Radical to speed up scientific progress using AI and hired 43 staff; the startup is a PBC  —  Investor in Jeffrey Dean's Discovery Loop predicts it could be ‘the most valuable company in the world’",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -622,18 +1245,6 @@
     "pub_date": "2026-12-02T15:00:21+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/Annihilation-ms-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/football/real-sociedad-vs-real-madrid-free-la-liga-2026-27",
-    "title": "How to watch Real Sociedad vs Real Madrid: FREE live streams, TV channels & kick-off time for La Liga 2026/27 fixture",
-    "description": "We'll show you how to watch Real Sociedad vs Real Madrid live streams from anywhere in the world as the Basques host José Mourinho's Blancos in La Liga 2026/27.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T15:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/jkHUn4SUBSNR5giPn3mnDW-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
@@ -927,10 +1538,9 @@
   },
   {
     "link": "https://www.techmeme.com/261202/p20#a261202p20",
-    "title": "Sources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026 (The Information)",
-    "description": "The Information:\nSources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026  —  Elon Musk's long-held plan to combine his two business empires, SpaceX and Tesla, into one could soon take a big step forward …",
+    "title": "Sources: SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100M square feet for chip fabrication, ahead of a potential merger (The Information)",
+    "description": "The Information:\nSources: SpaceX and Tesla are operating Terafab as an Austin-based joint venture targeting 100M square feet for chip fabrication, ahead of a potential merger  —  Elon Musk's long-held plan to combine his two business empires, SpaceX and Tesla, into one could soon take a big step forward …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T14:10:02+00:00",
@@ -978,7 +1588,6 @@
     "title": "Prepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027 (Maria Curi/Axios)",
     "description": "Maria Curi / Axios:\nPrepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027  —  Sen. Bernie Sanders (I-Vt.) will declare AI a national emergency on the Senate floor Wednesday and call for immediate action …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T14:01:43+00:00",
@@ -990,7 +1599,6 @@
     "title": "Professor says West Point fired him for challenging climate science censorship",
     "description": "His lawsuit claims the academy censored climate science and violated his speech rights.",
     "categories": [
-      "Breaking News",
       "Government & Policy"
     ],
     "pub_date": "2026-12-02T14:01:21+00:00",
@@ -1027,7 +1635,6 @@
     "title": "The Kindle Scribe will clean up your handwriting with a new update",
     "description": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today. The Scribe's redesigned navigation experience adds a new",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-02T14:00:00+00:00",
@@ -1084,7 +1691,6 @@
     "title": "New study shows signs of reduced restlessness in people with dementia, all thanks to gaming",
     "description": "Digital games on a touch-responsive table may not restore memory, but a new George Mason University study shows they can ease physical restlessness and spark meaningful social connection for people living with dementia",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-02T13:46:31+00:00",
@@ -1118,7 +1724,7 @@
   {
     "link": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
     "title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
-    "description": "Following the launch of Apple Music Replay on Tuesday, Spotify today officially launched Spotify Wrapped 2026. As always, Spotify Wrapped allows you to view your top songs, artists, albums, and more for the year in an easily shareable format.\n\n\n\nThis year, Spotify has also debuted a bunch of new features for Wrapped, including Sound Status, Listening Place, Audio Twin, Time Machine, and more.\n\n\n\n more…",
+    "description": "Following the launch of Apple Music Replay on Monday, Spotify today officially launched Spotify Wrapped 2026. As always, Spotify Wrapped allows you to view your top songs, artists, albums, and more for the year in an easily shareable format.\n\n\n\nThis year, Spotify has also debuted a bunch of new features for Wrapped, including Sound Status, Listening Place, Audio Twin, Time Machine, and more.\n\n\n\n more…",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -1165,7 +1771,6 @@
     "title": "Scientists are using AI to make alcohol-free beer and wine that don’t taste like a slurry. The bet is working (sort of)",
     "description": "AI-guided blends of glycerol, black pepper's heat molecule and vitamin B3 can make alcohol-free drinks taste fuller and warmer.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T13:21:02+00:00",
@@ -1212,8 +1817,7 @@
     "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
     "description": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-02T13:01:50+00:00",
     "image_url": null,
@@ -1293,18 +1897,6 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-    "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
-    "description": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. You can check your Wrapped",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T13:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
     "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
     "description": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
@@ -1332,12 +1924,23 @@
     "title": "Oura Ring Launches New Feature and Readiness Score Update",
     "description": "The new feature is designed for anyone on a fertility journey.",
     "categories": [
-      "Breaking News",
       "Mobile & Telecom"
     ],
     "pub_date": "2026-12-02T13:00:00+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/ouraring.jpg",
     "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+    "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+    "description": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. You can check your Wrapped",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T13:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://mashable.com/life/spotify-top-global-song-2026-djo-end-of-beginning",
@@ -1414,7 +2017,6 @@
     "title": "[EXCLUSIVE] Motorola is done being the perennial budget choice. Now, it wants your iPhone money.",
     "description": "APAC Marketing Head Shivam Ranjan explains how the Signature 27 fits into that ambition, along with the company's camera, AI and software strategy.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-02T12:55:53+00:00",
@@ -1575,7 +2177,8 @@
     "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
     "description": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search",
     "categories": [
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Breaking News"
     ],
     "pub_date": "2026-12-02T12:27:57+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0,0,100,100",
@@ -1597,6 +2200,7 @@
     "title": "Google is cracking down on AI scams with its latest Android security upgrade, which includes a big bonus for Pixel owners",
     "description": "Google is rolling out new features to protect users from scams.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T12:25:01+00:00",
@@ -1742,588 +2346,5 @@
     "pub_date": "2026-12-02T11:33:00+00:00",
     "image_url": "https://media.wired.com/photos/6b0f78e68abd1fceb9f0dba9/master/pass/Review--Ember-Mug-3.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/best-tv-deals-still-live-after-cyber-monday",
-    "title": "3 Cyber Week TV deals that match Black Friday: Save up to 50% on LG, Hisense, and TCL",
-    "description": "Three standout TV deals are still live on Amazon after Cyber Monday — including the 42-inch LG C6 OLED, 75-inch Hisense U7 Mini-LED, and 75-inch TCL QM8L.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:31:33+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06T15NrL71T2xzclsxkLurW/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p9#a261202p9",
-    "title": "The Clay Mathematics Institute, which promised $1M to anyone who solved the Riemann hypothesis, says it is debating whether to award it to Anthropic's Alpöge (Joe Tidy/BBC)",
-    "description": "Joe Tidy / BBC:\nThe Clay Mathematics Institute, which promised $1M to anyone who solved the Riemann hypothesis, says it is debating whether to award it to Anthropic's Alpöge  —  The organisers of one of maths' most prestigious awards are unsure whether to give a $1m prize to a mathematician who heavily used AI …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:30:38+00:00",
-    "image_url": "http://www.techmeme.com/261202/i9.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/the-best-movies-to-see-in-theaters-right-now/",
-    "title": "The Best Movies to See in Theaters Right Now",
-    "description": "Catch all these movies on the big screen before Doctor Doom ruins everyone’s holiday.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b0dcf2823cacc4bf1ca7190/master/pass/Best-Movies-To-See-in-Theaters-Now-Culture-MCDSPMA_SP139.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
-    "title": "9 Great Video Games You Might Have Missed This Year",
-    "description": "There’s more to life than GTA VI. Check out these overlooked gems released in 2026.",
-    "categories": [
-      "Breaking News",
-      "Gaming"
-    ],
-    "pub_date": "2026-12-02T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b0dd2fa34aae2ecf3e0ffd6/master/pass/Best-Missed-Games-Culture-04_Cairn_Misosoup.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
-    "title": "The 15 Best Books on Kindle+ Right Now",
-    "description": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b0f053cb2dea59f7d9bac67/master/pass/Best-Books-on-Kindle-Culture-1241076429.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/headphones/our-favorite-open-back-headphone-maker-just-added-to-its-budget-line-well-depending-on-how-you-define-budget-with-a-rare-mid-range-set-of-on-ears",
-    "title": "The Grado Signature 350 audiophile headphones fill an important niche in the brand's line-up",
-    "description": "Grado wants to make sure it's covered every budget when it comes to inimitable open-back headphones",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:30:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/cnzxBKF6USXtUZxYqCnCV8-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/life/ulta-big-holiday-beauty-sale",
-    "title": "Ultas Big Holiday Beauty Sale is underway: Get up to 40% off with new deals dropping every week",
-    "description": "Shop Ulta Beauty's Big Holiday Beauty Sale through Dec. 24 for up to 40% off top brands, including deals on the Oura Ring 5 Gold, and Live Tinted.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:26:18+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03P4vX8nPcQ3bpZjlkCO1EG/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/krillion-game-one-in-a-krillion-dec-2-2026",
-    "title": "Krillion questions today and One in a Krillion answers for Dec. 2, 2026",
-    "description": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:24:48+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02MzcU0KHAmGzahPsm46lVq/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-google-pixel-watch-5-cyber-week-deal",
-    "title": "Gift the Pixel Watch 5 for the holidays this year — save over $100 at Amazon post-Cyber Monday",
-    "description": "As of Dec. 2, Google's obsidian Pixel Watch 5 (45mm) smartwatch is on sale for $326 at Amazon. That's 24% off its list price and its lowest price yet at the retailer.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:17:45+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01HkPQziLMYJdJyLK2um3W1/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/cool-tech/san-francisco-startup-tacit-turns-silent-speech-into-text-via-radio-signals/",
-    "title": "Silence speaks louder than words; new technology turns silent speech into text via radio signals",
-    "description": "San Francisco startup Tacit unveils its Founder Edition silent speech headphones, using remote radio sensing to turn silently mouthed words into text, voice, or commands without speaking aloud.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-02T11:13:03+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Tacit-1-1.jpeg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/apps-software/meta/threads-communities-new-ways-to-find-and-bring-people-together-roll-out",
-    "title": "Threads goes all in on communities: new ways to find and bring people together roll out",
-    "description": "Almost like it was made for the holidays, Threads is going all in on communities, adding community nominations, members-only replies, and a fresh experience for new users.",
-    "categories": [
-      "Breaking News",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-02T11:11:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/GUFK9o74dcEshJD8rJSedQ-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-roku-streaming-stick-deal",
-    "title": "The Roku Streaming Stick 4K Plus is on sale at Amazon — get $25.99 off on Cyber Week",
-    "description": "Find the best streaming stick deal. Save 43% on the Roku Streaming Stick 4K Plus at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:10:52+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04EA1ItoWJmVdvSiYlgbCHv/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-beats-solo-4-deal",
-    "title": "$99 Beats are back for Christmas gifting — score Solo 4 headphones for $100.95 off right now",
-    "description": "Get the best deal on headphones. Save 50% on the Beats Solo 4 at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:08:50+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01JywsyfDbOlo2MP0SQIlA9/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p8#a261202p8",
-    "title": "Sources: LA-based Chaos Industries, which makes autonomous drones to intercept other unmanned aircraft, is raising $750M at an $8.25B post-money valuation (The Information)",
-    "description": "The Information:\nSources: LA-based Chaos Industries, which makes autonomous drones to intercept other unmanned aircraft, is raising $750M at an $8.25B post-money valuation  —  Chaos Industries, a startup making networks of radar systems and autonomous drones that can intercept unmanned aircraft …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:05:04+00:00",
-    "image_url": "http://www.techmeme.com/261202/i8.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-2-oura-ring-5-cyber-week-deal",
-    "title": "The Oura Ring 5 is still at its Black Friday price — save $100 on this stylish fitness tracker",
-    "description": "Get the best fitness tracker deal. Save 25% on the Oura Ring 5 at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:03:40+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03JIBNHTuVQhm0DnENYXkV4/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/star-wars-starfighter-sets-a-lucasfilm-trailer-record-but-its-no-spider-man-2000847799",
-    "title": "‘Star Wars: Starfighter’ Sets a Lucasfilm Trailer Record, But It’s No ‘Spider-Man’",
-    "description": "Shawn Levy's standalone movie starring Ryan Gosling finally dropped its first teaser this week.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:00:45+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Starfighter_Boxing-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-    "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-02T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/tech/proton-pass-basic-free-password-manager-for-small-business/",
-    "title": "Proton’s new free password manager lets small businesses share logins – easily and securely",
-    "description": "The new Pass Basic app is built for teams of 30 or fewer members, and promises to make secure password sharing as easy as sending a Slack message – for free.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T11:00:00+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Proton.jpg",
-    "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/rayman-legends-retold-review",
-    "title": "Rayman Legends Retold review: a platforming great with a mixed makeover",
-    "description": "Rayman Legends Retold offers more of Ubisoft's brilliant platformer, with a visual makeover that has its strengths and weaknesses.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-02T11:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/7htXadCDVJXrUs5qbKD37R-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/vpn/vpn-services/privacy-protection-cant-afford-to-stand-still-ipvanish-expands-post-quantum-protections-and-unveils-new-linux-app",
-    "title": "'Privacy protection can't afford to stand still' — IPVanish expands post-quantum protections and unveils new Linux app",
-    "description": "Linux users and encryption geeks rejoice: IPVanish joins the lineup of top VPNs offering post-quantum cryptography and Linux support to its application suite.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:57:20+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/uRjGLuUVadcWwMQTmRQuZF-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-sony-bravia-5-tv-cyber-week-deal",
-    "title": "Amazon has slashed $500 off Sonys 75-inch Bravia 5 Mini LED 4K TV — save $501.99 before Christmas",
-    "description": "As of Dec. 2, the Sony 75-inch Bravia 5 Mini LED 4K TV is marked down to $1,498 at Amazon, saving you 25% off its list price of $1,999.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:56:25+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07M8TNB1rpTsj5PskYbPAj6/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/wearables/claude-finally-has-an-apple-watch-app-and-you-just-talk-to-it/",
-    "title": "Claude’s new Apple Watch app lets you leave your phone behind (mostly)",
-    "description": "Anthropic's Claude now runs on the Apple Watch, letting you start voice chats from your wrist on any plan, free tier included.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-02T10:56:20+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-apple-watch-app-hero.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/jimmy-kimmel-trump-biden-nvidia-scandal",
-    "title": "Jimmy Kimmel responds to Trump blaming Biden for Nvidia scandal",
-    "description": "Jimmy Kimmel has responded to Trump attempting to blame the Biden administration for the Nvidia scandal.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:50:32+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/videos/03KVzgv2AXpIoShSQ8BhJwH/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/apple-overturns-502m-optis-uk-supreme-court",
-    "title": "Apple overturns $502M UK patent payout to Optis at Supreme Court",
-    "description": "Apple has overturned an order to pay US patent owner Optis $502 million plus interest for a licence to its 4G patents, Reuters reports. The UK Supreme Court ruled on Wednesday that lower judges had calculated the sum the wrong way. The fight began in 2019, when Texas-based Optis Cellular Technology sued Apple in London",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-02T10:48:39+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/apple-logo-illuminated-store-window-night.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/apps-software/ai/google-makes-it-easier-to-follow-favorite-websites-across-search-and-ai-mode",
-    "title": "Google makes it easier to follow favorite websites across Search and AI Mode",
-    "description": "Google is unifying two separate publisher-following features, giving readers more control over their feeds.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-02T10:47:12+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/oBLrWVaa4QY6HgbWc48cV4-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/photography/sony-camera-verify-photography-ai-slop/",
-    "title": "In the age of AI slop, Sony wants photographers to have receipts. They aren’t free",
-    "description": "Sony is expanding its camera authentication technology to individual photographers, offering shareable verification reports that establish image provenance while raising uncomfortable questions about the growing cost of proving photographic authenticity.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-02T10:45:51+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Camera-Verify-scaled.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p7#a261202p7",
-    "title": "The UK Supreme Court overturns a ruling requiring Apple to pay Texas-based Optis a $502M lump sum for a 4G patent license spanning 2013 to 2027 (Sam Tobin/Reuters)",
-    "description": "Sam Tobin / Reuters:\nThe UK Supreme Court overturns a ruling requiring Apple to pay Texas-based Optis a $502M lump sum for a 4G patent license spanning 2013 to 2027  —  Apple on Wednesday overturned an order that it must pay US patent owner Optis $502 million plus interest for a patent licence …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:45:39+00:00",
-    "image_url": "http://www.techmeme.com/261202/i7.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-    "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
-    "description": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-02T10:44:40+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/l-intro-1796208211.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/barcelona-atletico-madrid-la-liga-2026-live-stream-for-free",
-    "title": "How to watch Barcelona vs. Atlético Madrid online for free",
-    "description": "How to watch La Liga for free. Live stream Barcelona vs. Atlético Madrid in La Liga for free from anywhere in the world.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:41:54+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/018iPqFHCc9W3F32zqkditC/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/i-couldnt-find-anything-remotely-similar-for-under-gbp500-this-mini-pc-has-a-ryzen-7-h-255-radeon-780m-graphics-16gb-of-memory-and-a-512gb-ssd-all-for-gbp458-99",
-    "title": "I couldn't find remotely similar mini PC for under £500 — this Windows 11 machine has a Ryzen 7 H 255, Radeon 780M graphics, 16GB of memory and a 512GB SSD for £459",
-    "description": "For a mini PC under £500, I couldn't find anything like this Acemagician S3A Windows 11 Pro Ryzen 7 mini PC with 16GB RAM for work, study, and play.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:40:01+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/3Yf7j53UpF3AXfEtugQQvH-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/real-sociedad-real-madrid-la-liga-2026-live-stream-for-free",
-    "title": "How to watch Real Sociedad vs. Real Madrid online for free",
-    "description": "How to watch La Liga for free. Live stream Real Sociedad vs. Real Madrid in La Liga for free from anywhere in the world.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:36:03+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04KEL51gLfLRDyfbYWbHaeP/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-shark-flexstyle-air-multi-styler-deal",
-    "title": "Our favorite Dyson dupe is 43% off at Amazon — grab the Shark FlexStyle for $199",
-    "description": "Snag the Shark FlexStyle Air Multi-Styler and Hair Drying System (HD430) for $199 at Amazon — down from $349.99 (43% off) for a limited time.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:18:28+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00qAjwp2i2hAnIiYyehveAI/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips",
-    "title": "China’s tech giants reportedly shift Nvidia budgets to domestic chips",
-    "description": "Tencent, Alibaba, and ByteDance are preparing to move part of their 2027 Nvidia budgets to Chinese chipmakers, according to a Reuters report that cites four people familiar with their plans. The change of course follows new US rules, which have cut off a key route to Nvidia’s most advanced hardware. Tencent, for example, had planned",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-02T10:15:05+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/circuit-board-processor-chip-macro.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/free-apple-iphone-duo-cyber-week-deal-2026",
-    "title": "T-Mobile Cyber Week Deal: How to get the Apple iPhone Duo for free",
-    "description": "How to get the Apple iPhone Duo for free on Cyber Week. The Apple iPhone 18 Pro is free with T-Mobile (no trade-in required).",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:14:48+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03VXXGfSD91TdtX9stpsrzm/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/decoding-ai-search-how-reviews-influence-brand-visibility",
-    "title": "Decoding AI search: How reviews influence brand visibility",
-    "description": "AI search favors experiences over brand claims; find out why customer reviews boost brand visibility.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:10:05+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/TaxPLZc75WiicpmgZNzWzL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/zelda-switch-2-restock-tracker-where-to-buy",
-    "title": "Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Dec. 2)",
-    "description": "Looking for the Zelda 40th Anniversary Switch 2? Here is today's live stock update across Target, Best Buy, Walmart, and more retailers.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:09:46+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04dgnSjlhFHeU0FWM8HkQRG/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p6#a261202p6",
-    "title": "US lawmakers: Jensen Huang said Alice Huang had \"unmonitored access to his devices in China\" on at least one occasion and he failed to answer basic questions (Bloomberg)",
-    "description": "Bloomberg:\nUS lawmakers: Jensen Huang said Alice Huang had “unmonitored access to his devices in China” on at least one occasion and he failed to answer basic questions  —  Nvidia Corp. Chief Executive Officer Jensen Huang demonstrated a “willful blindness” toward national security …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:01:13+00:00",
-    "image_url": "http://www.techmeme.com/261202/i6.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-nintendo-switch-2-new-record-voucher-code-deal",
-    "title": "Nintendo Switch 2 Cyber Week deal: The Switch 2 is now only $459 with voucher code ($40 off)",
-    "description": "The Nintendo Switch 2 is on sale for $459 at Woot with a voucher code. That's better than Black Friday and Cyber Monday.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:00:43+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00Wm43fNnpVLzwuSe6W56ss/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/fujifilm-x-t6-price-release-date-2000847691",
-    "title": "After 4 Years, Fujifilm’s X-T6 Is Official—and It’s Glorious",
-    "description": "The highly anticipated mirrorless camera has tons of improvements that might justify the higher price tag.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-02T10:00:07+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Fujifilm-X-T6-hands-on-19-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-    "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-    "description": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixels that are simultaneously sensitive to green, red, and blue light isn't a new idea - high-end digital cinema cameras like the Blackmagic URSA Cine 12K",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-02T10:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/fujifilm1.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/gta-grand-theft-auto-6-ultimate-edition-what-you-get-worth-it",
-    "title": "GTA 6 Ultimate Edition: What you get, when you get it, and is it worth $100?",
-    "description": "For gamers who didn't pay $100 for the 'Grand Theft Auto VI' Ultimate Edition, we're answering a simple question: Is it worth it?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03ZldUs1Yvf2bL7bKdp6D1g/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-free-google-pixel-11-deal",
-    "title": "T-Mobile is giving away the Google Pixel 11 for free with no trade-in required — how to claim",
-    "description": "Find out how to get the Google Pixel 11 with no trade-in required",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01q58n1YOfPN293QxpDWGgm/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-getsolved-ai-unlimited-plan-lifetime-subscription",
-    "title": "Cyber Monday brings lifetime access to 20+ AI writing tools down to $80",
-    "description": "Get a lifetime Getsolved AI Unlimited Plan for $79.99, with writing, editing, AI detection and fact-checking tools.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05VqCEkp5kP5yh54o9OsEkG/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-2-audifab-all-in-one-audio-converter-lifetime-subscription-windows",
-    "title": "Cyber Monday pricing extended: Get AudiFab’s lifetime audio converter for $69.99",
-    "description": "Get a lifetime AudiFab All-in-One Audio Converter subscription for Windows for $69.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07t76OEJeXLQYRvkFLQGMad/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/social-media/meta-is-slowly-dismantling-facebook-one-standalone-app-at-a-time/",
-    "title": "Meta is slowly dismantling Facebook, one standalone app at a time",
-    "description": "Meta's upcoming IRL app joins Forum and Seller in bringing familiar Facebook features to dedicated platforms, raising questions about the future of the company's flagship social network and its all-in-one approach.",
-    "categories": [
-      "Social & Media",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-02T09:59:47+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Four-Phones-One-Connected-City.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/britains-ai-growth-is-blocked-by-guesswork-based-grid-pricing-not-capacity",
-    "title": "Britain’s AI growth is blocked by guesswork-based grid pricing, not capacity",
-    "description": "Britain’s data center queue is a pricing problem, not a power shortage. The good news? It's fixable.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T09:51:39+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/h8PtKoPckFsFwU8xPtXRhk-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/james-acaster-craig-simons-comedy-special-watch-online",
-    "title": "Watch James Acasters new comedy special for free online",
-    "description": "James Acaster's new comedy special, \"Craig Simons is James Acaster,\" is available for free now on YouTube. Watch.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T09:49:45+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/videos/04phfvi4Ek9a9oCymeuix0E/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/amazon-lila-sciences-100m-ai-labs-materials",
-    "title": "Amazon to spend up to $100M on Lila’s AI-run labs to find new materials",
-    "description": "Amazon will spend up to $100 million on laboratories where AI and robots search for new materials, under a programme it launched on Tuesday at its re:Invent conference. The programme, called Amazon Discovery Labs, starts with four problems the company wants solved. It is looking for lower-energy cooling for data centres and lower-carbon fuels for",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-02T09:47:28+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/gloved-hands-material-sample-plates-lab.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/burger-king-peanuts-holiday-menu-free-collectibles-how-to-claim",
-    "title": "Burger King has launched a Peanuts holiday menu: How to claim Snoopy beanies, loaded tots, and collectible toys",
-    "description": "Burger King has launched a Peanuts holiday menu on Dec. 1. It comes packed in a Snoopy Doghouse Box with wearable knit beanies — here’s the full menu.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T09:47:12+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00gTJfEs1wlbvCDr75XGJMe/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/mcdonalds-home-alone-meal-free-collectible-how-to-claim",
-    "title": "McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim collectible socks and pizza-flavored fries",
-    "description": "McDonald’s x ‘Home Alone’ collab launches nationwide starting Dec. 1. How to get collectible socks and pizza-flavored fries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T09:46:54+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/022eyE9KHZAxjpAQUmgpip5/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-1-stuff-your-kindle-free-books",
-    "title": "Stuff Your Kindle Day is back: How to download 100s of free thriller, mystery, and horror books",
-    "description": "Stuff Your Kindle Day takes place on Dec. 1-2. Thrills, Suspense, and Dark Tales is hosted by Book Below and features mysteries, thrillers, suspense, and horror for free.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T09:46:42+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03wCLUkYdzftuyDP6wH2Zcf/hero-image.webp",
-    "source_name": "MASHABLE.COM"
   }
 ]
