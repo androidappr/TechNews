@@ -1,5 +1,88 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-02T14:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+    "title": "The Kindle Scribe will clean up your handwriting with a new update",
+    "description": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over the air update will start rolling out today. The Scribe's redesigned navigation experience adds",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-02T14:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/windows/windows-11-is-rumored-to-get-a-fresh-coat-of-paint-for-the-desktop-and-big-search-overhaul-is-now-imminent",
+    "title": "Windows 11 could get a desktop revamp, and search overhaul is imminent",
+    "description": "'Streamlined' search revamp is coming next week, and a new look for the desktop is rumored for 2027.",
+    "categories": [
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-02T13:57:32+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/vUENLgpmE9SAJMUqFSigSF-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p18#a261202p18",
+    "title": "Ora, which helps websites optimize their infrastructure for AI agents, emerges from stealth with $75M across seed and Series A at a $435M post-money valuation (Jagmeet Singh/TechCrunch)",
+    "description": "Jagmeet Singh / TechCrunch:\nOra, which helps websites optimize their infrastructure for AI agents, emerges from stealth with $75M across seed and Series A at a $435M post-money valuation  —  As Silicon Valley races to build more capable AI agents, the internet itself needs to adapt to let them complete tasks on users' behalf.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T13:50:02+00:00",
+    "image_url": "http://www.techmeme.com/261202/i18.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.cnet.com/culture/entertainment/these-are-the-holiday-toys-you-should-be-looking-for-as-picked-by-our-experts/",
+    "title": "These Are the Holiday Toys You Should Be Looking for, as Picked by Our Experts",
+    "description": "Editors from CNET, Mashable and Lifehacker round up picks like Pokemon, Avengers, Toniebox and even some musical instruments.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T13:48:07+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Mike-P1133783.MOV.23_49_59_02.Still001.png",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/gaming/new-study-shows-signs-of-reduced-restlessness-in-people-with-dementia-all-thanks-to-gaming/",
+    "title": "New study shows signs of reduced restlessness in people with dementia, all thanks to gaming",
+    "description": "Digital games on a touch-responsive table may not restore memory, but a new George Mason University study shows they can ease physical restlessness and spark meaningful social connection for people living with dementia",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-02T13:46:31+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/mahjong-scaled.jpeg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261202/p17#a261202p17",
+    "title": "Groq names former Google Cloud and Cisco executive Sachin Gupta as its CEO; Nvidia licensed its chip tech and hired most of its staff for $20B in December 2025 (Giacomo Tognini/Forbes)",
+    "description": "Giacomo Tognini / Forbes:\nGroq names former Google Cloud and Cisco executive Sachin Gupta as its CEO; Nvidia licensed its chip tech and hired most of its staff for $20B in December 2025  —  Eleven months after its blockbuster deal with Nvidia that included its longtime CEO joining the tech giant, Groq has finally hired its new CEO …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T13:45:07+00:00",
+    "image_url": "http://www.techmeme.com/261202/i17.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.techradar.com/ai-platforms-assistants/i-dont-understand-how-this-happens-gemini-couldnt-find-a-fault-in-a-photo-of-a-broken-dryer-so-it-made-one-up",
     "title": "Gemini couldn’t find a fault in a photo of a broken dryer, so it made one up",
     "description": "Google Gemini invented a broken wire in a dryer photo after being asked to draw an arrow, and it points out one of the biggest flaws in AI.",
@@ -752,6 +835,7 @@
     "title": "Threads goes all in on communities: new ways to find and bring people together roll out",
     "description": "Almost like it was made for the holidays, Threads is going all in on communities, adding community nominations, members-only replies, and a fresh experience for new users.",
     "categories": [
+      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-02T11:11:00+00:00",
@@ -1078,7 +1162,6 @@
     "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
     "description": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixels that are simultaneously sensitive to green, red, and blue light isn't a new idea - high-end digital cinema cameras like the Blackmagic URSA Cine 12K",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-02T10:00:00+00:00",
@@ -1147,7 +1230,6 @@
     "title": "Britain’s AI growth is blocked by guesswork-based grid pricing, not capacity",
     "description": "Britain’s data center queue is a pricing problem, not a power shortage. The good news? It's fixable.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T09:51:39+00:00",
@@ -1171,7 +1253,6 @@
     "description": "Amazon will spend up to $100 million on laboratories where AI and robots search for new materials, under a programme it launched on Tuesday at its re:Invent conference. The programme, called Amazon Discovery Labs, starts with four problems the company wants solved. It is looking for lower-energy cooling for data centres and lower-carbon fuels for",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-02T09:47:28+00:00",
@@ -2205,82 +2286,5 @@
     "pub_date": "2026-12-01T22:33:06+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/ZaDjwhzhhcCAPW4yZvNEhe-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-    "title": "Itch.io announces indie game festival after Steam cancellation",
-    "description": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-01T22:30:58+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/john-waynes-name-will-be-stripped-from-california-airport-2000847673",
-    "title": "John Wayne’s Name Will Be Stripped From California Airport",
-    "description": "The actor's racist comments in the 1970s were cited as a main reason for the name change.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T22:30:22+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/john-wayne-statue-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/best-google-pixel-phone/",
-    "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
-    "description": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-01T22:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6a8f54c95dbdac47bfcee2f9/master/pass/Best-Pixel-Phones-.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
-    "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters",
-    "description": "Amazon has released an open-weight AI model called Amazon Ergo, joining the big players in the AI industry following a major investment.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T22:29:32+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00VwYC9Zt14Ag7r5qGRmPAl/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261201/p52#a261201p52",
-    "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
-    "description": "Paul Sawers / The New Stack:\nAWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs  —  Amazon's cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T22:20:00+00:00",
-    "image_url": "http://www.techmeme.com/261201/i52.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/anthropic-openai-ai-safety-legislation-elements-principles",
-    "title": "Anthropics Dario Amodei calls for AI safety legislation with 5 key features",
-    "description": "Anthropic and OpenAI have both recently released a list of 'elements' and 'principles' that should be in AI legislation.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T22:18:32+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02bmHlrQSHMT7JGcftqTVq6/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/meta-irl-app-offline-connection",
-    "title": "Metas IRL app is an extremely ironic bet on real-life connection",
-    "description": "Meta’s upcoming IRL app promises local events and plans with friends. It's an ironic — and potentially smart — move from Facebook and Instagram’s parent.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-01T22:18:31+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05gz0MaDqX4zKiFWeyGMpEM/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
