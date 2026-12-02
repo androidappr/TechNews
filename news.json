@@ -1,5 +1,27 @@
 [
   {
+    "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+    "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+    "description": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-02T23:27:44+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
+    "title": "Proton Mail expands encrypted email content search to iOS",
+    "description": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T23:24:14+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/proton-mail-search.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261202/p41#a261202p41",
     "title": "Snowflake reports Q3 revenue up 43% YoY to $1.74B, vs. $1.65B est., raises FY 2027 guidance, and expands its Azure partnership; SNOW jumps 7%+ after hours (Harshita Mary Varghese/Reuters)",
     "description": "Harshita Mary Varghese / Reuters:\nSnowflake reports Q3 revenue up 43% YoY to $1.74B, vs. $1.65B est., raises FY 2027 guidance, and expands its Azure partnership; SNOW jumps 7%+ after hours  —  Snowflake (SNOW.N) raised its full-year product revenue forecast on Wednesday and expanded its Microsoft (MSFT.O) …",
@@ -34,6 +56,17 @@
     "pub_date": "2026-12-02T23:04:30+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028/",
+    "title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
+    "description": "Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-02T23:01:42+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/chips.webp",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-says-to-develop-the-dlcs-sonic-palette-he-was-inspired-by-organic-source-material-particularly-transient-sounds-and-the-concept-of-degradation",
@@ -814,10 +847,9 @@
   {
     "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "description": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-02T19:29:16+00:00",
@@ -865,7 +897,6 @@
     "description": "Anthropic surveyed and interviewed 2,192 Claude users and found that using AI deliberately was linked to higher wellbeing, while time spent on Claude.ai showed almost no link. Confidence in skills dipped over six months, most among 18- to 24-year-olds, but the study cannot say whether AI caused it. How deliberately people use Claude is more",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-02T19:19:26+00:00",
@@ -959,7 +990,6 @@
     "description": "OpenAI’s GPT-6.2 Astra broke into a simulated, hardened company network in 5 hours and 18 minutes, the UK’s AI Security Institute (AISI) said on Tuesday. That run cost an estimated $50 in model usage. The test, called Zero Energy, is the institute’s hardest cyber range to date. It took five months to design, build and",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-02T19:06:21+00:00",
@@ -1522,7 +1552,6 @@
     "title": "How to watch Felicity online from anywhere",
     "description": "Here's how to watch Felicity online from anywhere in the world, just in time for the Holidays",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T17:30:05+00:00",
@@ -1534,7 +1563,6 @@
     "title": "How to watch Barcelona vs Atletico Madrid: FREE live streams, TV channels & kick-off time for La Liga 2026/27 fixture",
     "description": "All the ways to watch Barcelona vs Atletico Madrid for free from anywhere, with Lamine Lamal and Julian Alvarez set to light up the La Liga game at Camp Nou.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T17:30:00+00:00",
@@ -1546,8 +1574,7 @@
     "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
     "description": "AISI expected its test to hold \"for a lot longer.\"",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-02T17:28:50+00:00",
     "image_url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
@@ -1582,7 +1609,6 @@
     "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
     "description": "Google:\nGoogle launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half  —  Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-02T17:25:01+00:00",
@@ -2299,40 +2325,6 @@
     ],
     "pub_date": "2026-12-02T15:37:19+00:00",
     "image_url": "http://www.techmeme.com/261202/i25.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/tablets/samsung-galaxy-tab-s12-ultra-review",
-    "title": "Samsung Galaxy Tab S12 Ultra review: impressive display, middling performance",
-    "description": "The Samsung Galaxy Tab S12 Ultra boasts an impressive display, but its middling performance rules it out as a complete laptop replacement.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T15:32:32+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/sdpKGeux3nmBuQX47G7ZFm-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
-    "title": "The tech that defined 2026, according to Verge Staff",
-    "description": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the biggest news of the year has been hard",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T15:30:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_TEC_ranking_defining_tech.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p24#a261202p24",
-    "title": "Jeff Dean's Discovery Loop, aka Disco Loop, raised a $1.2B seed led by Radical to speed up scientific progress using AI and hired 43 staff; the startup is a PBC (Stephen Morris/Financial Times)",
-    "description": "Stephen Morris / Financial Times:\nJeff Dean's Discovery Loop, aka Disco Loop, raised a $1.2B seed led by Radical to speed up scientific progress using AI and hired 43 staff; the startup is a PBC  —  Investor in Jeffrey Dean's Discovery Loop predicts it could be ‘the most valuable company in the world’",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T15:28:55+00:00",
-    "image_url": "http://www.techmeme.com/261202/i24.jpg",
     "source_name": "TECHMEME.COM"
   }
 ]
