@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://www.digitaltrends.com/contributor-content/how-speakon-turns-year-end-reflections-into-next-steps/",
+    "title": "How SpeakON turns year-end reflections into next steps",
+    "description": "By the end of December, Maya discovers that speaking with clients directly produced some of her most fulfilling work in 2026. However, she spent a lot of time in status meetings. She wants to spend more time talking with customers in January, but she hasn’t figured out how to make room for those conversations. SpeakON",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T18:57:25+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/speakon-device-1350x810-1.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://gizmodo.com/chemists-discovered-a-way-to-turn-wood-into-a-potential-plastic-substitute-and-its-stronger-than-nylon-2000848736",
+    "title": "Chemists Discovered a Way to Turn Wood Into a Potential Plastic Substitute—and It’s Stronger Than Nylon",
+    "description": "Researchers focused on green polymers at Linköping University in Sweden have developed a plastic-like material from wood. It has the tensile strength of aluminum metal.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T18:45:33+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/balsa-wood-polymer-LOE-Linkoping-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261203/p53#a261203p53",
+    "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes (Google)",
+    "description": "Google:\nGoogle releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes  —  Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T18:45:01+00:00",
+    "image_url": "http://www.techmeme.com/261203/i53.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
     "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
     "description": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However,",
@@ -1306,7 +1340,6 @@
     "title": "M7 chip release date: Here’s the rumored timing and first products",
     "description": "Apple just launched its first M6 products this fall, but reporting indicates the next-generation M7 chip will launch on an accelerated timeline. Here’s the expected M7 launch timing and first products.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T15:00:49+00:00",
@@ -1366,7 +1399,6 @@
     "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
     "description": "Tiling window managers can make your Linux desktop more efficient, and Niri makes the experience accessible to almost anyone. Here’s why.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:59:42+00:00",
@@ -2323,40 +2355,5 @@
     "pub_date": "2026-12-03T12:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b10934d578785c4b9df6d4a/master/pass/ROG%20Xbox%20Ally%20X20%20Bundle%20SOURCE%20Asus.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-    "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-    "description": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-03T12:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
-    "title": "2026 showed that Windows cannot be Xbox",
-    "description": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that they were the future of the entire Xbox",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-03T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin",
-    "title": "NSA encryption warning flags elliptic curves as bitcoin hits a two-year low",
-    "description": "The NSA’s new encryption guidance tells operators to hunt down most elliptic-curve cryptography. That maths secures much of the web’s traffic and most crypto wallets. Cloudflare’s chief executive went further on X, telling engineers to treat RSA as affected too. The NSA advisory, “Immediate Actions to Push Toward Post-Quantum”, came out on Wednesday. The agency",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-03T11:59:47+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/cloudflare-office-reception-desk-backlit-logo.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
