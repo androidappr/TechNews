@@ -1,5 +1,77 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-03T19:59:55+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/salesforce-sov-omni-1-mini-open-weight-voice-agent-model",
+    "title": "Salesforce releases an open voice agent model built on Google’s Gemma",
+    "description": "Salesforce’s Missionforce Sovereign AI team has released SOV-Omni-1-Mini, an Apache 2.0 model that pairs a Whisper speech encoder with Google’s Gemma 4 31B to turn speech into text replies or tool calls. Salesforce says it leads open-weight models on three voice tests, though it ranks lower overall. It is English-only and turn-based. Salesforce has released",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-03T19:53:59+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/salesforce-sov-omni-1-mini-banner-dark-light-streaks.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-03T19:52:11+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+    "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+    "description": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-03T19:50:34+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261203/p57#a261203p57",
+    "title": "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency (New York Times)",
+    "description": "New York Times:\nSources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency  —  Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T19:50:01+00:00",
+    "image_url": "http://www.techmeme.com/261203/i57.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/contributor-content/lumisleep-d1-a-closer-look-at-its-real-time-brainwave-technology/",
+    "title": "LumiSleep D1: A Closer Look at Its Real-Time Brainwave Technology",
+    "description": "Many sleep trackers provide information about sleep duration, nighttime awakenings, and other patterns after users wake up. LumiMind’s LumiSleep D1 headband can focus on the pre-sleep routine by delivering real-time audio adjustments to help users unwind at bedtime. According to the company, the headband uses non-invasive EEG signals from the forehead to adjust audio as",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T19:49:01+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/lumisleep-d1-headband-1350x810-1.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.androidcentral.com/phones/google-pixel/android-17-beta-makes-pixel-11-pro-hilight-look-interesting-with-priority-notifications",
     "title": "Android 17 beta makes Pixel 11 Pro HiLight look interesting with 'priority' notifications leak",
     "description": "Google is reportedly preparing support for \"priority notification\" on Pixel's HiLight, a move that finally makes it a little interesting.",
@@ -9,6 +81,17 @@
     "pub_date": "2026-12-03T19:38:36+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/uEQmb5cGsezbns7oKW9iNP-1920-80.jpg",
     "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://mashable.com/life/10-thoughtful-gifts-under-50-nordstrom",
+    "title": "10 thoughtful gift ideas under $50 to shop at Nordstrom",
+    "description": "We perused Nordstrom's holiday gift hub to find the best gifts under $50. Shop Cotton On sweaters, Counterpart chargers, and cashmere hats and gloves.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T19:30:51+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02LrKcgRcwdeY5jZqukm6sh/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.techmeme.com/261203/p56#a261203p56",
@@ -33,6 +116,17 @@
     "pub_date": "2026-12-03T19:28:02+00:00",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
     "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+    "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+    "description": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T19:27:00+00:00",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&h=300&fit=clip",
+    "source_name": "SCIENCE.NASA.GOV"
   },
   {
     "link": "https://www.techradar.com/pro/security/thousands-of-visa-and-mastercard-payment-cards-and-cvvs-stolen-after-hackers-launch-inexpensive-ai-enabled-cyberattacks",
@@ -390,8 +484,8 @@
   },
   {
     "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-    "description": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post. It's",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "description": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer",
     "categories": [
       "AI & Machine Learning",
       "Breaking News",
@@ -1181,7 +1275,6 @@
     "title": "Apple’s New Red Collection Could Use More Red, but I’m Still a Fan",
     "description": "From a decked-out HomePod Mini to a splash of red on the AirPods Max, I went hands-on with Apple’s latest collection for a good cause.",
     "categories": [
-      "Breaking News",
       "Mobile & Telecom"
     ],
     "pub_date": "2026-12-03T16:00:13+00:00",
@@ -1193,7 +1286,6 @@
     "title": "New AI Voice Assistant Understands Casual Smart Blind Commands",
     "description": "Now, you can use HunterDouglas’ AI to speak more casually to your window coverings.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T16:00:00+00:00",
@@ -1205,7 +1297,6 @@
     "title": "Corsair Vengeance 32GB DDR5-6000 RAM deal: save $110 at Newegg as memory prices are set to stay high into 2028",
     "description": "Memory prices are painful, but the 32GB Corsair Vengeance DDR5-6000 kit has $110 off at Newegg right now, perfect for workstations, creators, and AI tinkerers.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T15:56:09+00:00",
@@ -1228,7 +1319,6 @@
     "title": "This is why your favorite playlist beats “relaxing” music for pain relief",
     "description": "Researchers at McGill University found that music eases pain primarily because listeners find it pleasant—not simply due to distraction or acoustic traits—underscoring why music-based pain therapies should prioritize individual preferences.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T15:50:25+00:00",
@@ -1289,7 +1379,6 @@
     "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
     "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Software & Apps"
     ],
@@ -1793,7 +1882,6 @@
     "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
     "description": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:00:19+00:00",
@@ -1812,31 +1900,6 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
-    "link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
-    "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
-    "description": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
-    "categories": [
-      "Science & Environment",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-03T14:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.wired.com/review/motorola-signature-27/",
-    "title": "Motorola Signature 27 Review: Daring and Decadent",
-    "description": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware",
-      "Mobile & Telecom"
-    ],
-    "pub_date": "2026-12-03T14:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
     "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
     "description": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
@@ -1846,6 +1909,18 @@
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/review/motorola-signature-27/",
+    "title": "Motorola Signature 27 Review: Daring and Decadent",
+    "description": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
+    "categories": [
+      "Gadgets & Hardware",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-03T14:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -1864,7 +1939,6 @@
     "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
     "description": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
@@ -1876,7 +1950,6 @@
     "title": "Motorola Signature 27 review: Technical superiority",
     "description": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
@@ -1884,23 +1957,10 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
-    "title": "Here are the winners of the 2026 App Store Awards",
-    "description": "Apple today officially announced this year’s App Store Awards winners. These apps were chosen for “delivering technical excellence, elegant design, and real-world impact in people’s lives.”\n\n\n\nThis year, winners include (Not Boring) Camera, Things 3, PowerWash Simulator, Hearing Buddy, and more. Head below for the full list.\n\n\n\n more…",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T14:00:00+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/app-store-awards-2026.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
     "link": "https://9to5mac.com/2026/12/03/snapchat-snap-specs-ar-glasses-review/",
     "title": "Review: Snap’s AR Specs offer a compelling early look at the future of computing",
     "description": "Snap’s AR Specs have had a long history. First, in 2024, the company announced the fifth generation Snapchat Spectacles as a developer kit. They were much chunkier, and you couldn’t buy them as a member of the public. That said, I tried them out early, and the tech was promising. Then, in 2025, the company announced that it would have a lighter pair on the market in 2026. \n\n\n\nNow, that moment has finally arrived – and Snap Specs are now shipping to customers who placed preorders. Here are my thoughts.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
@@ -1908,11 +1968,21 @@
     "source_name": "9TO5MAC.COM"
   },
   {
+    "link": "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
+    "title": "Here are the winners of the 2026 App Store Awards",
+    "description": "Apple today officially announced this year’s App Store Awards winners. These apps were chosen for “delivering technical excellence, elegant design, and real-world impact in people’s lives.”\n\n\n\nThis year, winners include (Not Boring) Camera, Things 3, PowerWash Simulator, Hearing Buddy, and more. Head below for the full list.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T14:00:00+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/app-store-awards-2026.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
     "title": "Ford Fathom EV to Feature Ramp-to-Ramp Hands-Free Highway Driving",
     "description": "Ford’s Latitude AI subsidiary says over-the-air updates will extend hands-free driving to more roads after launch, building toward point-to-point autonomous trips.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
@@ -1935,7 +2005,6 @@
     "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
     "description": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
@@ -1963,6 +2032,18 @@
     "pub_date": "2026-12-03T14:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/06Uz6KEwyAGuv07D6RK4kdG/hero-image.png",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+    "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+    "description": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+    "categories": [
+      "Science & Environment",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-03T14:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
   },
   {
     "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
@@ -2266,95 +2347,5 @@
     "pub_date": "2026-12-03T12:38:55+00:00",
     "image_url": "http://www.techmeme.com/261203/i24.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/justteam-qhack-2026-quantum-coding-championship",
-    "title": "JustTeam tops 1,700 teams to win the largest quantum coding championship",
-    "description": "Palo Alto, California, USA, December 3rd, 2026, TechnologyWire The Ukrainian team JustTeam, supported by US software development company LITSLINK and mentored by Anton Trubnikov, took first place at QHack 2026, an international quantum coding hackathon hosted by Xanadu in Canada. On December 1, the organizers officially announced the results of the global quantum coding hackathon,",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:38:23+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/justteam-qhack-2026-winners-graphic.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p23#a261203p23",
-    "title": "Independent secondhand booksellers globally are experiencing an influx of mass orders for obscure and overstocked inventory, suspected to be for AI training (Ali Watkins/New York Times)",
-    "description": "Ali Watkins / New York Times:\nIndependent secondhand booksellers globally are experiencing an influx of mass orders for obscure and overstocked inventory, suspected to be for AI training  —  Selling books has never been particularly lucrative.  But for Jessica DuPont, who has run the independent retailer Half Moon Books …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:36:06+00:00",
-    "image_url": "http://www.techmeme.com/261203/i23.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/ai-platforms-assistants/bernie-sanders-claims-ai-is-an-unprecedented-threat-and-national-emergency-pushes-for-restrictions-on-advanced-models",
-    "title": "Bernie Sanders warns AI poses an ‘unprecedented threat’",
-    "description": "Senator Bernie Sanders is warning that AI is dangerous enough to warrant strict controls and bans.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:31:57+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/9YhV4h4LA4CiffRRFNkv2W-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-    "title": "Character.AI reaches a deal to sell what's left of its brand and business",
-    "description": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-03T12:31:32+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/character-ai-has-reached-a-deal-to-sell-whats-left-of-its-brand-and-business/l-intro-1796300983.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
-    "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
-    "description": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6ae49deb5cf673ee98624b17/master/pass/Deal%20Post%20Early%20BFCM%20Mattress%20deals%20102026%20top%20art%20SOURCE%20Helix.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p22#a261203p22",
-    "title": "Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest (Financial Times)",
-    "description": "Financial Times:\nSources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest  —  Rene Haas's package at chip group could make him among highest-paid bosses in US  —  Rene Haas negotiated a pay package worth hundreds …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:21:05+00:00",
-    "image_url": "http://www.techmeme.com/261203/i22.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/gemini-4-live-is-learning-to-describe-the-world-to-blind-users-before-they-ask/",
-    "title": "Gemini 4 Live is learning to describe the world to blind users before they ask",
-    "description": "Google’s newest voice model doesn’t always wait for a question. Gemini 4 Live, which Google announced yesterday, comes with a proactive video option that watches a live camera or screen feed and can “speak up when the scene changes,” according to the company. The first real test of that idea is with Aira, a service",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-03T12:19:22+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-4-live-aira-ai.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-3-apple-2026-macbook-pro-m6-deal",
-    "title": "Apples new 14-inch M6 MacBook Pro is $250 off at Amazon",
-    "description": "As of Dec. 3, grab the new 2026 Apple 14-inch MacBook Pro with the M6 chip, 16GB of RAM, and a 1TB SSD for $1,749 at Amazon — $250 off its $1,999 retail price.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:19:03+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05uVb1cv5oY5zt0X7lguiz6/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
