@@ -1,8 +1,19 @@
 [
   {
+    "link": "https://www.techmeme.com/261203/p8#a261203p8",
+    "title": "An analysis of the NSA's advisory: 256-bit elliptic curves are likely broken, RSA and P-384 are a stopgap, and organizations must prioritize moving to PQC (Filippo Valsorda)",
+    "description": "Filippo Valsorda:\nAn analysis of the NSA's advisory: 256-bit elliptic curves are likely broken, RSA and P-384 are a stopgap, and organizations must prioritize moving to PQC  —  The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.”",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T08:55:03+00:00",
+    "image_url": "http://www.techmeme.com/261203/i8.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261203/p7#a261203p7",
-    "title": "Cloudflare CEO Matthew Prince says \"assume anything that uses RSA or Elliptic Curve cryptography\", when asked on X about which encrypted systems to maintain (Matthew Prince/@eastdakota)",
-    "description": "Matthew Prince / @eastdakota:\nCloudflare CEO Matthew Prince says “assume anything that uses RSA or Elliptic Curve cryptography”, when asked on X about which encrypted systems to maintain  —  @dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.",
+    "title": "Cloudflare CEO Matthew Prince says \"assume anything that uses RSA or Elliptic Curve cryptography\", when asked on X about which encrypted systems are impacted (Matthew Prince/@eastdakota)",
+    "description": "Matthew Prince / @eastdakota:\nCloudflare CEO Matthew Prince says “assume anything that uses RSA or Elliptic Curve cryptography”, when asked on X about which encrypted systems are impacted  —  @dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.",
     "categories": [
       "Tech News"
     ],
@@ -19,7 +30,7 @@
       "Breaking News"
     ],
     "pub_date": "2026-12-03T08:32:47+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796286438.jpg",
+    "image_url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg",
     "source_name": "ENGADGET.COM"
   },
   {
@@ -44,6 +55,18 @@
     "pub_date": "2026-12-03T08:01:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/04inLNeg1Ed18qMASrg6kbw/hero-image.jpg",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+    "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+    "description": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T07:56:43+00:00",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&h=1024&fit=clip",
+    "source_name": "SCIENCE.NASA.GOV"
   },
   {
     "link": "https://www.digitaltrends.com/computing/chatgpt-plus-just-got-the-ai-agent-that-used-to-need-a-100-pro-plan/",
@@ -233,18 +256,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/sony-promo-code/",
-    "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
-    "description": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/hostinger-coupon-code/",
     "title": "Hostinger Promo Code: 85% Off for December 2026",
     "description": "Discover exclusive Hostinger promo codes, discounts, and deals on web hosting, cloud plans, and domain registration. Save big on your next Hostinger purchase today.",
@@ -275,6 +286,18 @@
     ],
     "pub_date": "2026-12-03T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/sony-promo-code/",
+    "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
+    "description": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
     "source_name": "WIRED.COM"
   },
   {
@@ -327,7 +350,6 @@
     "title": "A profile of Meta President Dina Powell McCormick, who helped Zuckerberg win Trump's favor but now faces congressional scrutiny of Meta's spending and AI plans (Wall Street Journal)",
     "description": "Wall Street Journal:\nA profile of Meta President Dina Powell McCormick, who helped Zuckerberg win Trump's favor but now faces congressional scrutiny of Meta's spending and AI plans  —  Dina Powell McCormick helped Mark Zuckerberg win the president's favor, but the company now faces a Congress wary of AI",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T05:00:55+00:00",
@@ -2234,28 +2256,5 @@
     "pub_date": "2026-12-02T17:45:30+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/godzilla-minus-zero-minus-color-1280x854.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/lego-icons-dune-shai-hulud-sandworm-of-arrakis-price-release-date-preorder",
-    "title": "A 1,837-piece Dune sandworm Lego set unveiled: Preorder the brickified Shai-Hulud",
-    "description": "A 1,837-piece 'Dune' sandworm Lego set launches on Jan. 1. Priced at $149.99, it's now available for preorder.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T17:43:47+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/036L0PsNKM2Ldt84v9EkRwH/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
-    "title": "OpenAI expects to burn $45bn in cash this year, The Information reports",
-    "description": "OpenAI expects to burn $45bn in cash this year. That is about 80% more than it had forecast, The Information reported on Tuesday. Phoebe Liu, Jemima McEvoy and Valida Pau cited people familiar with the company’s financials. The ChatGPT maker’s spending sped up in the second half of 2026, according to the report. OpenAI expects",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-02T17:43:21+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/sam-altman-keynote-openai-devday-2026.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
