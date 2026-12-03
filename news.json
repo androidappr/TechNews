@@ -1,5 +1,62 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/gemini-4-live-translate-cuts-the-awkward-lag-from-translated-google-meet-calls/",
+    "title": "Gemini 4 Live Translate cuts the awkward lag from translated Google Meet calls",
+    "description": "Google Meet's speech translation is getting faster, with Gemini 4 Live Translate cutting the wait to under two seconds.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-03T13:01:25+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-4-live-translate-hero.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+    "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+    "description": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+    "categories": [
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-03T13:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/rainbow-six-siege-devs-say-joining-the-team-after-being-a-fan-a-dream-come-true-and-that-everyone-is-playing-siege-in-the-office-at-lunchtime-theres-even-a-hammer-that-you-can-win",
+    "title": "Rainbow Six Siege devs say joining the team after being a fan ‘a dream come true’ and that ‘everyone is playing Siege’ in the office at lunchtime — ‘There’s even a hammer that you can win!’",
+    "description": "Rainbow Six Siege's development team is so passionate about the FPS that discussions about upcoming updates sometimes lead to \"intense\" debates.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-03T13:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/f7W3iiznnWipNc9bakP9L6-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261203/p26#a261203p26",
+    "title": "Roger Healthcare, whose app for nurses uses AI to record home visits, take notes, and flag issues a clinician might miss, raised a $30M Series A led by M13 (Morgan Chittum/Fortune)",
+    "description": "Morgan Chittum / Fortune:\nRoger Healthcare, whose app for nurses uses AI to record home visits, take notes, and flag issues a clinician might miss, raised a $30M Series A led by M13  —  Morgan Chittum here.  With venture money pouring into Bay Area AI startups, nearly every early-stage founder has a “this is personal” origin story.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T12:51:08+00:00",
+    "image_url": "http://www.techmeme.com/261203/i26.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261203/p25#a261203p25",
+    "title": "The UK plans new laws banning public sector organizations and critical infrastructure providers from paying ransomware demands and adding reporting rules (Sergiu Gatlan/BleepingComputer)",
+    "description": "Sergiu Gatlan / BleepingComputer:\nThe UK plans new laws banning public sector organizations and critical infrastructure providers from paying ransomware demands and adding reporting rules  —  The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T12:45:01+00:00",
+    "image_url": "http://www.techmeme.com/261203/i25.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/macron-ai-hiring-young-people-stupidity",
     "title": "Macron says refusing to hire young people because of AI is ‘stupidity’",
     "description": "Speaking at the Adopt AI Summit at the Grand Palais, the French president Emmanuel Macron has urged companies to keep hiring young people as they adopt AI. Swapping juniors for language models makes no business sense, he told the audience in Paris on Thursday. “When I see companies saying, ‘I will stop hiring young people",
@@ -105,6 +162,17 @@
     "pub_date": "2026-12-03T12:19:22+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-4-live-aira-ai.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-3-apple-2026-macbook-pro-m6-deal",
+    "title": "Apples new 14-inch M6 MacBook Pro is $250 off at Amazon",
+    "description": "As of Dec. 3, grab the new 2026 Apple 14-inch MacBook Pro with the M6 chip, 16GB of RAM, and a 1TB SSD for $1,749 at Amazon — $250 off its $1,999 retail price.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T12:19:03+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05uVb1cv5oY5zt0X7lguiz6/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings",
@@ -291,8 +359,8 @@
   },
   {
     "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-    "title": "Big Tech Says the Internet’s Encryption Upgrade Can't Wait",
-    "description": "Amid fresh AI security jitters, Anthropic, OpenAI and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+    "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent New Alarm on Threats to Encryption",
+    "description": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
     "categories": [
       "AI & Machine Learning",
       "Breaking News",
@@ -317,7 +385,7 @@
   },
   {
     "link": "https://www.digitaltrends.com/uk/no-more-smart-glasses-in-parliament-westminster-cracks-down-on-covert-filming/",
-    "title": "No more smart glasses in Parliament: Westminster cracks down on covert filming",
+    "title": "The UK Parliament just banned smart glasses. I hope the crackdown expands to more spaces in our lives.",
     "description": "Starting December 7, 2026, camera-enabled smart glasses and select wearable devices will be banned across the UK Parliament estate amid rising concerns over covert recording, privacy, and security.",
     "categories": [
       "Cybersecurity & Privacy"
@@ -1121,7 +1189,6 @@
     "title": "How to watch European Women's Handball Championship 2026 for FREE: live streams, TV channels and fixture list",
     "description": "All the ways to watch European Women's Handball Championship 2026 for free, with Denmark, Germany and France looking to stop Henny Reistad's Norway.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T09:00:00+00:00",
@@ -1386,28 +1453,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/sony-promo-code/",
-    "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
-    "description": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/tv-shows/watch-dance-moms-a-new-era-season-3-stream-reality-show-online-from-anywhere-in-the-world",
-    "title": "How to watch Dance Moms: A New Era season 3 — stream reality show online from anywhere in the world",
-    "description": "Here's how you can watch Dance Moms: A New Era season 3 from anywhere in the world.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T06:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/84vWnQcko82a4erjrL2Gef-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.wired.com/story/hostinger-coupon-code/",
     "title": "Hostinger Promo Code: 85% Off for December 2026",
     "description": "Discover exclusive Hostinger promo codes, discounts, and deals on web hosting, cloud plans, and domain registration. Save big on your next Hostinger purchase today.",
@@ -1427,6 +1472,28 @@
     ],
     "pub_date": "2026-12-03T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/tv-shows/watch-dance-moms-a-new-era-season-3-stream-reality-show-online-from-anywhere-in-the-world",
+    "title": "How to watch Dance Moms: A New Era season 3 — stream reality show online from anywhere in the world",
+    "description": "Here's how you can watch Dance Moms: A New Era season 3 from anywhere in the world.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T06:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/84vWnQcko82a4erjrL2Gef-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/sony-promo-code/",
+    "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
+    "description": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
     "source_name": "WIRED.COM"
   },
   {
@@ -2205,71 +2272,5 @@
     "pub_date": "2026-12-02T22:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b0f5d514e28cd426770a81e/master/pass/politics_nvidia_huang_us.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-    "title": "Our 24 favorite Michael Caine performances",
-    "description": "The beloved actor and two-time Oscar winner died at the age of 93.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T21:59:12+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261202/p39#a261202p39",
-    "title": "Salesforce reports Q3 revenue up 13% YoY to $11.6B, vs. $11.5B est., and forecasts Q4 revenue of $12.14B-$12.29B, vs. $12.3B est.; CRM falls 10%+ after hours (Brody Ford/Bloomberg)",
-    "description": "Brody Ford / Bloomberg:\nSalesforce reports Q3 revenue up 13% YoY to $11.6B, vs. $11.5B est., and forecasts Q4 revenue of $12.14B-$12.29B, vs. $12.3B est.; CRM falls 10%+ after hours  —  Salesforce Inc. shares plunged after the company gave an outlook that failed to convince investors it can revive sales growth …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T21:55:01+00:00",
-    "image_url": "http://www.techmeme.com/261202/i39.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/flock-lays-off-hundreds-of-employees",
-    "title": "Flock lays off almost a third of its workforce amid ongoing backlash",
-    "description": "Flock announced company-wide layoffs as it reorients its privacy offerings amid nationwide surveillance controversy.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T21:54:21+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01c6B8mNvyBY4UnWBaNC9BP/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new/",
-    "title": "No new AirPods Pro this year, but this feature makes mine sound brand new",
-    "description": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking.\n\n\n\nAirPods Pro 3 ($189, reg. $249) arrived last September, and they remain Apple’s latest Pro earbuds. This year, Apple added something AirPods users have wanted for a long time: custom EQ.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T21:52:42+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/airpods-pro-3-sound-vibrations.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
-    "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-    "description": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-02T21:48:35+00:00",
-    "image_url": "https://media.wired.com/photos/6b0f3f1670c3b5d2025e9aad/master/pass/Security_Federal%20Agents%20Waged%20a%20%E2%80%98Campaign%20of%20Terror%E2%80%99%20in%20Minnesota,%20State%20Report%20Finds_v1.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/tesla-owners-turn-away-from-elon-musk-ev-consumer-survey",
-    "title": "Even Tesla owners are now turning against Elon Musk, survey says",
-    "description": "Many EV consumers don't trust Tesla, and Elon Musk's politics likely played a big role in this shift, according to a new survey.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-02T21:48:20+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07lfY0Aob4AJnmDgNIdL8yJ/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
