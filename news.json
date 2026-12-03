@@ -1,5 +1,63 @@
 [
   {
+    "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+    "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+    "categories": [
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-03T19:28:02+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/thousands-of-visa-and-mastercard-payment-cards-and-cvvs-stolen-after-hackers-launch-inexpensive-ai-enabled-cyberattacks",
+    "title": "Thousands of Visa and Mastercard payment cards and CVVs stolen after hackers launch inexpensive AI-enabled cyberattacks",
+    "description": "For a fistful of dollars, someone managed to steal hundreds of thousands of credit card numbers and corresponding CVV numbers.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-03T19:25:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/VSFtYFhVtk7dRf6UFDEfSA-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-gemini-api-mid-conversation-instructions-agents",
+    "title": "Google lets developers change Gemini agents’ rules mid-conversation",
+    "description": "Google has released a preview in the Gemini API that lets developers add system instructions and switch tools on or off during a conversation while earlier turns stay cached. New rules carry the same weight as the original system prompt. Google says apps should still check every action before it runs. Google has given developers",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-03T19:23:40+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/gemini-api-agent-instructions-ui-cards-graphic.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261203/p55#a261203p55",
+    "title": "Filing: YouTube is paying $415M for 2029-2033 Oscars rights, or ~$83M/year, vs. Disney's ~$149M in 2028; YouTube can sell commercials but not sponsorships (Ben Fritz/Wall Street Journal)",
+    "description": "Ben Fritz / Wall Street Journal:\nFiling: YouTube is paying $415M for 2029-2033 Oscars rights, or ~$83M/year, vs. Disney's ~$149M in 2028; YouTube can sell commercials but not sponsorships  —  Film academy will sell more sponsorships itself as it tries to reach a bigger and younger audience",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T19:20:01+00:00",
+    "image_url": "http://www.techmeme.com/261203/i55.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+    "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+    "description": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-03T19:17:46+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/contributor-content/can-wireless-audio-finally-simplify-high-end-home-theater/",
     "title": "Can Wireless Audio Finally Simplify High-End Home Theater?",
     "description": "A home theater can sound incredible once everything is installed. Getting there has traditionally required a fair amount of work. Speakers need the right positions, cables have to reach them, and the receiver must be compatible with the equipment. Even after installation, getting the sound right for the room can take some patience. For enthusiasts,",
@@ -46,6 +104,18 @@
     "pub_date": "2026-12-03T19:07:46+00:00",
     "image_url": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
     "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/ai-parenting-tools-outsourcing-family-life",
+    "title": "AI can read your kid a bedtime story. Should it?",
+    "description": "Parents are turning to AI for bedtime stories, school photos, and advice, raising questions about convenience and connection.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T19:06:07+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/00kWQl2DCY9Wt4XGm1kDszo/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
@@ -1317,7 +1387,6 @@
     "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-03T15:17:42+00:00",
@@ -2290,74 +2359,5 @@
     "pub_date": "2026-12-03T12:15:38+00:00",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
     "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p21#a261203p21",
-    "title": "AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed (Micah Barkley/Bloomberg)",
-    "description": "Micah Barkley / Bloomberg:\nAI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed  —  Pangram Labs Inc., a startup that develops artificial intelligence content detection technology, has raised $50 million in a Series …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:15:01+00:00",
-    "image_url": "http://www.techmeme.com/261203/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/smartphone-prices-30-percent-increase-2027/",
-    "title": "Thought smartphones were expensive already? Prices could jump by another 30% next year",
-    "description": "Every major smartphone brand is expected to raise prices by up to 30% as the AI-driven memory shortage threatens affordable devices and pushes the prospect of a market recovery into 2028.",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-03T12:12:47+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/iPhone-17-DT-.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-3-demon-slayer-trading-cards-deal",
-    "title": "The Demon Slayer: Kimetsu no Yaiba Collectible Cards have dropped to a new low at Amazon: Save $7.93",
-    "description": "Save 17% on Demon Slayer: Kimetsu no Yaiba Trading Cards at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:12:22+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/054vqvmogFyoRhj4t756CE9/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-3-best-fitbit-charge-6-deal",
-    "title": "The Fitbit Charge 6 is under $100 at Amazon: Save $60 on this popular fitness tracker",
-    "description": "Get the best Fitbit deal at Amazon. Save 38% on the Fitbit Charge 6 at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:10:36+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02XANOey8t1xtJbbAoAnYSu/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p20#a261203p20",
-    "title": "Whale Alert: four Satoshi-era Bitcoin wallets dormant since around 2010 moved 50 bitcoin each, worth ~$11M, to modern P2WSH SegWit addresses after the NSA alert (Omkar Godbole/CoinDesk)",
-    "description": "Omkar Godbole / CoinDesk:\nWhale Alert: four Satoshi-era Bitcoin wallets dormant since around 2010 moved 50 bitcoin each, worth ~$11M, to modern P2WSH SegWit addresses after the NSA alert  —  Four bitcoin wallets that had been inactive since the network's first year each moved 50 BTC to newer, more secure address formats on Thursday …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:10:02+00:00",
-    "image_url": "http://www.techmeme.com/261203/i20.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-3-beats-studio-buds-deal",
-    "title": "Beats Studio Buds+ are still on sale after Cyber Monday — save $80",
-    "description": "Find the best earbuds deal. Save 47% on the Beats Studio Buds+ at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T12:07:38+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06ea93KHjqYPBP1jUxuwVOb/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
