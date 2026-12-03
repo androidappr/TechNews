@@ -1,5 +1,90 @@
 [
   {
+    "link": "https://www.techradar.com/pro/security/pcloud-admits-recent-breach-saw-hackers-gain-access-to-encrypted-password-vaults",
+    "title": "pCloud admits recent breach saw hackers gain access to encrypted password vaults",
+    "description": "They can't read the vaults yet, but tech companies have urged everyone to migrate to a post-AI encryption, yesterday.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-03T17:10:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/SEXM8ah9EKKpBKB22d7Ak3-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/vpn/vpn-services/these-3-vpns-have-forgotten-to-turn-off-their-black-friday-deals-including-this-years-biggest-discount-save-usd40-pick-up-a-lifetime-plan-or-grab-our-top-vpn-for-a-cut-price",
+    "title": "These 3 VPNs have forgotten to turn off their Black Friday deals, including this year's biggest discount — save $40, pick up a lifetime plan, or grab our top VPN for a cut-price",
+    "description": "It might be your last chance to get some of Black Friday's best VPN discounts",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T17:08:32+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/HyWRERjZUfSmDeBUcKzB4E-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261203/p44#a261203p44",
+    "title": "DeepSeek says it may no longer make its top models open source, citing safety concerns including cyberattacks, chemical or biological risks, and manipulation (Eduardo Baptista/Reuters)",
+    "description": "Eduardo Baptista / Reuters:\nDeepSeek says it may no longer make its top models open source, citing safety concerns including cyberattacks, chemical or biological risks, and manipulation  —  Chinese AI startup DeepSeek on Thursday set out conditions under which it would withhold its most advanced models from public download …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T17:05:01+00:00",
+    "image_url": "http://www.techmeme.com/261203/i44.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+    "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+    "description": "Activision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to build multiplayer action-adventure games. \"From the beginning, our commitment has been to assemble a purpose-built team to shape the future",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-03T17:05:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/its-truly-unlike-anything-else-out-there-today-aws-greenlight-wants-to-help-your-business-keep-track-on-rogue-agents",
+    "title": "'It's truly unlike anything else out there today': AWS Greenlight wants to help your business keep track on rogue agents",
+    "description": "AWS says it can help keep tabs on rogue agents with its new Greenlight tool.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T17:00:58+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/TcZTBwhAtMATLiEdKFXjbC-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://gizmodo.com/why-brad-bird-will-never-do-something-like-ray-gunn-again-2000848292",
+    "title": "Why Brad Bird Will Never Do Something Like ‘Ray Gunn’ Again",
+    "description": "io9 spoke to the director and his composer, Michael Giacchino, about the animated sci-fi noir film, which hits select theaters on December 4 and Netflix on December 18.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T17:00:24+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Ray-Gunn-Interview-2-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips",
+    "title": "MiniMax shares jump 19% as its M4 model targets Huawei’s AI chips",
+    "description": "Shanghai-based MiniMax has launched M4, a 2.7-trillion-parameter model it says matches the best Chinese open-weight models and runs efficiently on Huawei’s Ascend 950DT chips. It is the first major Chinese model since the US limited remote access to Nvidia chips in November, Bloomberg reports. MiniMax shares rose 19%. Chinese AI lab MiniMax has released M4,",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-03T16:58:30+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/ai-chip-3d-render-circuit-board.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261203/p43#a261203p43",
     "title": "Sources: Howard Lutnick and deputies impeded dozens of probes into Nvidia chip smuggling, leading frustrated Commerce investigators to send cases to the FBI (Josh Boswell/CBS News)",
     "description": "Josh Boswell / CBS News:\nSources: Howard Lutnick and deputies impeded dozens of probes into Nvidia chip smuggling, leading frustrated Commerce investigators to send cases to the FBI  —  Commerce Department investigators looking into suspicious Nvidia chip exports last year grew so frustrated by interference …",
@@ -258,7 +343,6 @@
     "title": "China Really Doesn’t Want People to Fall in Love With Humanoid Robots",
     "description": "Proposed rules would require humanoid robots to discourage emotional dependence and give users a one-click way to turn off their emotional modes.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T16:10:08+00:00",
@@ -790,6 +874,18 @@
     "source_name": "THEVERGE.COM"
   },
   {
+    "link": "https://www.androidcentral.com/gaming/gaming-accessories/new-backbone-neo-playstation-edition-updates-one-of-the-best-android-game-controllers-and-adds-a-steam-link-rivalling-pc-remote-play-feature",
+    "title": "New Backbone Neo PlayStation Edition updates one of the best Android game controllers — and adds a Steam Link rivalling PC remote play feature",
+    "description": "Premium Android gamepad gets improved ergonomics and a host of new features for playing AAA games on the go",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-03T14:30:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/LoBQbQc8hfoHdegnrJ8WsC-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming",
     "title": "Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock",
     "description": "When Backbone debuted the PlayStation version of its clamp-on smartphone controller four years ago, it left some Sony fans confused with the company's decision to use an asymmetrical thumbstick layout commonly found on Xbox and Switch gamepads. An extensive redesign of the Backbone One's internals would have been needed to realign its thumbsticks in a",
@@ -801,18 +897,6 @@
     "pub_date": "2026-12-03T14:30:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/backbone1.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/gaming/gaming-accessories/new-backbone-neo-playstation-edition-updates-one-of-the-best-android-game-controllers-and-adds-a-steam-link-rivalling-pc-remote-play-feature",
-    "title": "New Backbone Neo PlayStation Edition updates one of the best Android game controllers — and adds a Steam Link rivalling PC remote play feature",
-    "description": "Premium Android gamepad gets improved ergonomics and a host of new features for playing AAA games on the go",
-    "categories": [
-      "Breaking News",
-      "Gaming"
-    ],
-    "pub_date": "2026-12-03T14:30:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/LoBQbQc8hfoHdegnrJ8WsC-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
   },
   {
     "link": "https://www.techmeme.com/261203/p32#a261203p32",
@@ -1019,18 +1103,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://9to5mac.com/2026/12/03/snapchat-snap-specs-ar-glasses-review/",
-    "title": "Review: Snap’s AR Specs offer a compelling early look at the future of computing",
-    "description": "Snap’s AR Specs have had a long history. First, in 2024, the company announced the fifth generation Snapchat Spectacles as a developer kit. They were much chunkier, and you couldn’t buy them as a member of the public. That said, I tried them out early, and the tech was promising. Then, in 2025, the company announced that it would have a lighter pair on the market in 2026. \n\n\n\nNow, that moment has finally arrived – and Snap Specs are now shipping to customers who placed preorders. Here are my thoughts.\n\n\n\n more…",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T14:00:00+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04096-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
     "link": "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
     "title": "Here are the winners of the 2026 App Store Awards",
     "description": "Apple today officially announced this year’s App Store Awards winners. These apps were chosen for “delivering technical excellence, elegant design, and real-world impact in people’s lives.”\n\n\n\nThis year, winners include (Not Boring) Camera, Things 3, PowerWash Simulator, Hearing Buddy, and more. Head below for the full list.\n\n\n\n more…",
@@ -1040,6 +1112,18 @@
     ],
     "pub_date": "2026-12-03T14:00:00+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/app-store-awards-2026.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/03/snapchat-snap-specs-ar-glasses-review/",
+    "title": "Review: Snap’s AR Specs offer a compelling early look at the future of computing",
+    "description": "Snap’s AR Specs have had a long history. First, in 2024, the company announced the fifth generation Snapchat Spectacles as a developer kit. They were much chunkier, and you couldn’t buy them as a member of the public. That said, I tried them out early, and the tech was promising. Then, in 2025, the company announced that it would have a lighter pair on the market in 2026. \n\n\n\nNow, that moment has finally arrived – and Snap Specs are now shipping to customers who placed preorders. Here are my thoughts.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-03T14:00:00+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04096-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
   },
   {
@@ -1258,7 +1342,6 @@
     "title": "Your most valuable AI connection might be a company you already know",
     "description": "The AI opportunity in your network might be a company that has never thought of itself as a data supplier. A founder you advise, an enterprise you support or a business you know well may hold years of useful operational knowledge. SourceX offers a way to explore that possibility, alongside conditional rewards for qualifying introductions.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T13:11:42+00:00",
@@ -1270,7 +1353,6 @@
     "title": "Acer Predator Helios Neo 16 AI deal: save $1,200 on this RTX 5070 laptop at Newegg",
     "description": "Acer's Predator Helios Neo 16 AI RTX 5070 laptop has $1,200 off at Newegg with Adobe Creative Cloud Pro and Capture One free for creators.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T13:08:44+00:00",
@@ -1293,8 +1375,7 @@
     "title": "Gemini users worry that a single AI mistake could delete 20 years of Gmail",
     "description": "Some Google Gemini users aren't taking any risks over fears that experimenting with Google's AI platform could result in account suspensions.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-03T13:05:15+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/2QTqBr2sYVm8zeP6uGLwhP-1920-80.jpg",
@@ -1316,8 +1397,7 @@
     "title": "Anthropic plans applied AI lab in India for public services by 2027",
     "description": "Anthropic plans to open an applied AI lab in India, where locally hired engineers will work with government agencies, research institutions, and non-profits on public services. The company announced the lab today and expects it to be running by early 2027. “We’re starting small, so our engineers can work alongside Indian institutions on the hard",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-03T13:03:34+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
@@ -1895,6 +1975,7 @@
     "title": "This Paramount+ streaming deal is even better than Black Friday: How to save 50%",
     "description": "If you missed the Black Friday streaming deal, this Paramount+ code is even better. Get one year of ad-free Premium for 50% off.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T11:23:11+00:00",
@@ -2254,87 +2335,6 @@
     ],
     "pub_date": "2026-12-03T10:11:24+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/0541fnv8TNOXe6R8XU5Zer3/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/tablets/ereaders/the-kindle-scribe-is-getting-5-major-new-features-including-voice-search-and-automatic-text-refinement",
-    "title": "Amazon updates Kindle Scribe with new navigation and productivity features",
-    "description": "The latest Kindle Scribe models should now be slicker productivity tools, with a new update making it quicker to navigate the interface and find notes.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T10:08:18+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/JdBPUKYbdruZdYDuf3k8i3-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-    "description": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-    "categories": [
-      "Business & Startups",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-03T10:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/rayman-legends-retold-composer-says-the-previous-classic-platformers-hes-worked-on-will-always-influence-new-projects-and-im-not-sure-if-thats-good-or-bad-i-always-approach-new-music-the-same-way",
-    "title": "Rayman Legends Retold composer says the previous classic platformers he’s worked on will always influence new projects and ‘I’m not sure if that’s good or bad’ — ‘I always approach new music the same way’",
-    "description": "Composer Grant Kirkhope has explained the advantages of having a personal catalogue to use for inspiration ahead of Rayman Legends Retold's launch.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-03T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/bqFbrQSXkxNCacU3kaGbUf-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/golf/hero-world-challenge-2026",
-    "title": "How to watch Hero World Challenge 2026: live stream golf online from anywhere",
-    "description": "All the ways to watch Hero World Challenge 2026 live streams online from anywhere, as Tiger Woods returns to action in the Bahamas.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/PsoKSSJFtGgkJn4iRrfCNB-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/science/gaia-data-release-4-milky-way-3d-movie",
-    "title": "The Milky Way used to be a snapshot. Now its a 3D movie.",
-    "description": "The latest Gaia data release includes 1.5 trillion observations from the first half of the European telescope's 11-year mission.",
-    "categories": [
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-03T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03wQ7lBxH1QxhEFMno0NgAu/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/how-to-spot-ai-generated-viral-videos",
-    "title": "Is that viral clip AI? 10 ways to spot AI-generated viral videos in your feed.",
-    "description": "The viral emotional support kangaroo? AI. The rabbits jumping on trampolines? Also fake. Learn how to tell if a viral video was generated by AI.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00jmI194m10lh88e6ygoX4F/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/new-lego-technic-sets-how-to-buy",
-    "title": "New Lego Technic sets are arriving in March 2027: Grave Digger Wheelie and BMW M 1000 RR",
-    "description": "The Lego Group announced two new Lego Technic sets launching March 1, 2027: the Monster Jam Grave Digger Wheelie and BMW M 1000 RR Motorcycle.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06pH78RXaGvqSTfm58vCXq9/hero-image.png",
     "source_name": "MASHABLE.COM"
   }
 ]
