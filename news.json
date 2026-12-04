@@ -1,5 +1,75 @@
 [
   {
+    "link": "https://gizmodo.com/how-ryan-goslings-crotch-grab-got-into-star-wars-starfighter-2000849273",
+    "title": "How Ryan Gosling’s Crotch Grab Got Into ‘Star Wars: Starfighter’",
+    "description": "While, director Shawn Levy admits it's not quite 'Star Wars,' the viral action fits with the character of Kade Auberon.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T20:30:50+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Ryan-Gosling-Star-Wars-crotch-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261204/p31#a261204p31",
+    "title": "Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI (New York Times)",
+    "description": "New York Times:\nSources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI  —  Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T20:30:00+00:00",
+    "image_url": "http://www.techmeme.com/261204/i31.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
+    "title": "CarPlay gains a new app in an uncommon category",
+    "description": "While music, maps, and messaging are familiar uses for CarPlay, checking in at a pharmacy is a more unexpected addition. However, CVS now has an app for your car’s display.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T20:26:07+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cvs-carplay.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-old-security-flaw",
+    "title": "Experts warn hackers can crack Linux firewalls using a 21-year-old security flaw",
+    "description": "Fortunately this anicent flaw has a workaround  in case you don't need IPv6.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-04T20:20:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/XPeygQKsauMqATxQynZwWL-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/meta-facebook-instagram-teen-accounts-following-for-you",
+    "title": "Facebook, Instagram introduce feeds with no algorithms",
+    "description": "Meta has demonstrated that it can shut off the Facebook and Instagram algorithmic feeds if it wants.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T20:16:26+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06W7AheEV2fl6bXMmEJuoof/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
+    "title": "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds",
+    "description": "IBM Research and the Chinese University of Hong Kong found that activation steering, a way to change a model’s behaviour without retraining it, weakens safety even when used for benign goals. In tests on three open models, automated jailbreaks often succeeded more than 80% of the time. IBM says every steered model needs its own",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-04T20:15:46+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/ibm-logo-black-mainframe-panel-close-up.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
     "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
     "description": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their iPhones. Here are the details.\n\n\n\n more…",
@@ -22,6 +92,17 @@
     "pub_date": "2026-12-04T20:15:00+00:00",
     "image_url": "http://www.techmeme.com/261204/i30.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/digitalocean-vps-hosting-review",
+    "title": "DigitalOcean VPS hosting review",
+    "description": "DigitalOcean remains one of the most approachable cloud platforms for developers, startups, and small technical teams.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T20:15:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/sbANVMJ8KsEsQHUV5HcbBK-1920-80.png",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
@@ -835,7 +916,6 @@
     "title": "Burger King has launched a Peanuts holiday menu: How to claim Snoopy beanies, loaded tots, and collectible toys",
     "description": "Burger King has launched a Peanuts holiday menu on Dec. 1. It comes packed in a Snoopy Doghouse Box with wearable knit beanies — here’s the full menu.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T16:27:27+00:00",
@@ -869,7 +949,6 @@
     "title": "Sources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth (The Information)",
     "description": "The Information:\nSources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth  —  For more than a decade, YouTube has required advertisers to buy and manage ad space using the tools of Google, YouTube's parent, rather than from outside firms.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T16:20:32+00:00",
@@ -925,7 +1004,6 @@
     "title": "Home Depots Cyber Week sale is still live: Shop free power tools, Christmas trees, and more",
     "description": "Home Depot's Cyber Week sale runs through Dec. 6. Shop BOGO power tool bundles, holiday decor, and appliances while deals last.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T16:17:50+00:00",
@@ -937,7 +1015,6 @@
     "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
     "description": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
     "categories": [
-      "Breaking News",
       "Business & Startups",
       "Government & Policy",
       "Science & Environment"
@@ -1294,7 +1371,6 @@
     "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
     "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-04T14:29:53+00:00",
@@ -2202,83 +2278,6 @@
     ],
     "pub_date": "2026-12-04T10:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/06WaQ93xsTSu0SVD909T7dq/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/internet-addiction-treatment-peer-support",
-    "title": "Inside the search for help with internet addiction",
-    "description": "Recovery from compulsive internet use doesn’t always mean going offline. People seeking help share their experiences with therapy and support groups.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/057yh2708EeA1qJKRZoAhxx/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-4-adguard-vpn-5-yr-subscription",
-    "title": "Give yourself the gift of online security this Cyber Week with a $40 VPN subscription",
-    "description": "Keep yourself safe online with this 5-year subscription to AdGuard VPN, on sale for $39.97.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02ynxZ350bHJdvogI1IRWmL/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/gta-6-lucia-women-gamers",
-    "title": "Why GTA 6 is resonating with women players",
-    "description": "Women gamers are embracing GTA 6's Lucia, from her friendships and romance to customizable outfits, hair, makeup, nails, and glitter-covered cars.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04jKjsinFDLtkpoGHo969ji/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/what-is-krillion-the-daily-trivia-game",
-    "title": "What is Krillion? The daily trivia game where obvious answers lose.",
-    "description": "Krillion is a daily trivia game that rewards your most obscure answers. Here's how it works and where the name comes from.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02mzlLkZV8n6OqOZFqraO0J/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/the-fox-olivia-colman-review",
-    "title": "Olivia Colman has cornered the market on horny fairy tales, and were here for it",
-    "description": "Between 'Wicker' and 'The Fox,' Colman is showing the world the do's and don'ts of marriage.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07ghjyG0YGSqyHjFPY0fwS7/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-4-microsoft-project-professional-2024-lifetime-license",
-    "title": "Cyber Week deal: Bring some order to your biggest projects with this $35 Microsoft Project license",
-    "description": "Handle projects more efficiently with this Microsoft Project Professional 2024 lifetime license for Windows.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03TiVtq4Y9OLaT8XLl3C1ps/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/kith-coca-cola-yeti-cooler-2026-where-to-buy",
-    "title": "Kith has teamed up with Coca-Cola and Yeti on a limited-edition hard cooler dripping in retro nostalgia: How to buy",
-    "description": "Kith's annual Coca-Cola capsule returns on Dec. 4 at 11 a.m. ET, with a co-branded Coca-Cola x Yeti hard cooler, a Yellowpop neon sign, and ornaments.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01GFr5GPjeawOobOTzjGwWj/hero-image.jpg",
     "source_name": "MASHABLE.COM"
   }
 ]
