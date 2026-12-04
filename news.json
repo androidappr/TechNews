@@ -1,5 +1,86 @@
 [
   {
+    "link": "https://gizmodo.com/is-anyone-else-extremely-worried-about-avengers-doomsday-2000849190",
+    "title": "Is Anyone Else Extremely Worried About ‘Avengers: Doomsday’?",
+    "description": "Marvel's biggest, most important movie in years is almost here. We're really hoping it can deliver, but can it?",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T19:30:22+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Reed-Cap-stretch-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "title": "The Verge’s 2026 holiday gift guide",
+    "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-04T19:27:07+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
+    "title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
+    "description": "IBM Research has open-sourced CoFrNets, neural network layers inspired by continued fractions that can replace standard layers in language models. IBM says they perform as well or better with 30% to 50% fewer parameters, and can now train image models too. The results are IBM’s own, and it has yet to test them in large",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-04T19:26:55+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/ibm-office-dubai-internet-city-2.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/el-nino-fueled-storm-that-just-slammed-southern-california-had-a-surprising-silver-lining-2000849119",
+    "title": "El Niño-Fueled Storm That Just Slammed Southern California Had a Surprising Silver Lining",
+    "description": "Deluging rain caused catastrophic flooding across much of the region, but Los Angeles capitalized on it.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T19:20:50+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/flooding-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://mashable.com/life/national-cookie-day-2026-free-food-deals",
+    "title": "National Cookie Day 2026 deals: Score free food from Dunkin’, Sams Club, Subway, and more",
+    "description": "The best National Cookie Day 2026 deals. Get free food from Dairy Queen, Dunkin’, Sam's Club, Subway, and more.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T19:11:09+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06PnhyCR3uVzYnllt42IpJp/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-4-apple-airpods-max-red-deal",
+    "title": "Amazon just took $100 off the new Apple AirPods Max 2 Silver (RED)",
+    "description": "The Apple AirPods Max 2 Red are on sale at Amazon for $449, down from the list price of $559. That's an 18% discount.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T19:08:35+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/07pIywlr6Akm5wE80GvrGjg/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-4-best-airpods-5-amazon-deal",
+    "title": "Amazon just matched Best Buys $99 AirPods 5 deal — save $30 before its gone",
+    "description": "Amazon just matched Best Buy's Deal of the Day on Apple AirPods 5 with ANC. Grab them for $99 ($30 off) with Prime shipping.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T19:07:20+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05ZUnZTgXQfN1RytytF5UAO/hero-image.webp",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261204/p28#a261204p28",
     "title": "An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)",
     "description": "Sam McCandlish / @sam_mccandlish:\nAn Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold  —  People tend to overestimate how much compute goes into training Anthropic's models. Most of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a t...",
@@ -56,6 +137,18 @@
     "pub_date": "2026-12-04T19:00:00+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/SwitchBot-Lights-2.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/holiday-commercials-say-no-to-ai",
+    "title": "AI ads are flopping with the public. Did Madison Ave. finally get the message?",
+    "description": "After the public turned up their noses at AI-generated ads, a new crop of Christmas commercials embraces the old-school.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T18:56:31+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/07g7tEjVLaxLd8mxgbAcpRN/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
@@ -613,6 +706,7 @@
     "title": "Deals: AirPods 5 $99, MacBook Air $400 off, M5 iPad Pro $415 off, Silver (RED) AirPods Max 2 $100 off, more",
     "description": "Today’s 9to5Toys Lunch Break is headline by the first notable deal and all-time low pricing on the new AirPods 5 with ANC at $99 shipped. But if you want to score a new M5 MacBook Air, you better do it soon while you can still land one at $400 off. We also have massive price drop on the least expensive 13-inch M5 iPad Pro at a huge $415 off, and the very first discount on the brand new Silver (RED) AirPods Max 2 at $100 off. Those deals join another shot at all-time low pricing on the new OLED iPad mini at $100 off, some accessories, and more waiting below. \n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T16:28:08+00:00",
@@ -848,7 +942,6 @@
     "title": "NASA, Italy to Provide Update on Moon Base Plans",
     "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T15:22:27+00:00",
@@ -1054,7 +1147,6 @@
     "title": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
     "description": "Politico:\nKing Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development  —  LONDON - King Charles III reconvened members of the AI elite on Friday to launch a batch of guiding principles for AI development.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T14:40:03+00:00",
@@ -1088,6 +1180,7 @@
     "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
     "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
     "categories": [
+      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-04T14:29:53+00:00",
@@ -1300,8 +1393,7 @@
     "title": "King Charles’s AI summit produces 10 principles for human-centred AI",
     "description": "The Ditchley Foundation published 10 principles on Friday for building and using artificial intelligence, the result of King Charles’s private AI summit in September. The foundation, which runs discussions on international affairs, organised the meeting. The Dumfries House Principles are named after the Scottish estate where the King met AI leaders, including Nvidia’s Jensen Huang",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-04T13:30:09+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/king-charles-andy-burnham-laughing-chogm-antigua-uncropped.avif",
@@ -1587,17 +1679,6 @@
     "source_name": "ARSTECHNICA.COM"
   },
   {
-    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create,",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-04T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
     "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
     "description": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
@@ -1607,6 +1688,17 @@
     "pub_date": "2026-12-04T12:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg",
     "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create,",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-04T12:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://www.digitaltrends.com/phones/the-regular-iphone-18-may-keep-you-waiting-longer-and-it-could-hit-your-wallet-harder-too/",
@@ -2167,17 +2259,6 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
-    "link": "https://mashable.com/life/national-cookie-day-2026-free-food-deals",
-    "title": "National Cookie Day 2026 deals: Score free food from Dunkin’, Sams Club, Subway, and more",
-    "description": "The best National Cookie Day 2026 deals. Get free food from Dairy Queen, Dunkin’, Sam's Club, Subway, and more.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T09:35:08+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06PnhyCR3uVzYnllt42IpJp/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
     "link": "https://mashable.com/tech/zelda-switch-2-restock-tracker-where-to-buy-live-now",
     "title": "Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Dec. 4)",
     "description": "Looking for the Zelda 40th Anniversary Switch 2? Here is today's live stock update across Target, Best Buy, Walmart, and more retailers.",
@@ -2199,82 +2280,5 @@
     "pub_date": "2026-12-04T09:21:38+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/03VXXGfSD91TdtX9stpsrzm/hero-image.webp",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
-    "title": "DoorDash confirms user data was lost in AI-enabled data breach",
-    "description": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-04T09:20:18+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/rethinking-data-center-defense-for-ai-threats",
-    "title": "Rethinking data center defense for AI threats",
-    "description": "Discover how real-time network telemetry and governed AI agents defeat dormant threats at machine speed.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T09:15:24+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/p2uWFBGHtrHTjrYSDny87M-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/galaxy-s27-prices-just-leaked-and-the-ultra-is-getting-a-lot-more-expensive/",
-    "title": "Galaxy S27 prices just leaked, and the Ultra is getting a lot more expensive",
-    "description": "It looks like you might have to cough up more money to bag Samsung’s upcoming Galaxy S27 series smartphones. According to a report from Greek outlet Techmaniacs (h/t GSMArena), the base 256GB Galaxy S27 will start at €1,149 (about $1,244). The S27+ comes in at €1,399 ($1,515), the new S27 Pro at around €1,550 ($1,679),",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-04T09:13:04+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/06/samsung-galaxy-s26-ultra-smartphone-1.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/whatsapps-username-feature-had-a-surprisingly-flimsy-lock-and-a-fix-may-finally-be-coming/",
-    "title": "WhatsApp’s username feature had a surprisingly flimsy lock, and a fix may finally be coming",
-    "description": "WhatsApp's iOS beta is getting longer username keys that can mix letters and numbers, according to WABetaInfo. The update is still limited to some TestFlight testers.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-04T09:10:53+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/whatsapp-logo-phone-close.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/apple-iphone-20-titanium-100-million-deal/",
-    "title": "Apple’s $100 million bet on titanium could hint at what’s coming for the iPhone’s 20th anniversary",
-    "description": "Apple's $100 million titanium purchase agreement and advances in 3D printing offer fresh context for rumors that the 20th-anniversary iPhone could bring the metal back to its flagship smartphone lineup.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-04T08:52:04+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/DT-2026-09-23T145411.741.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-04T08:50:43+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/six-things-we-learned-about-path-of-exile-2-from-game-director-jonathan-rogers-including-how-there-really-isnt-an-engine-limitation-with-what-the-studio-can-achieve-technically",
-    "title": "Six things we learned about Path of Exile 2 from Game Director Jonathan Rogers, including how there really isn't 'an engine limitation' with what the studio can achieve technically",
-    "description": "Jonathan Rogers discussed engine limitations, controller options, crossovers, and more with us in Munich in November this year.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-04T08:50:22+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/suvtiPPJiJSoLaQ87H36LT-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
