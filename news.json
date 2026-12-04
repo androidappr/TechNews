@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+    "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+    "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+    "categories": [
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-04T14:29:53+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261204/p15#a261204p15",
+    "title": "Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates (Google)",
+    "description": "Google:\nGoogle plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates  —  Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T14:20:05+00:00",
+    "image_url": "http://www.techmeme.com/261204/i15.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/alibaba-vps-hosting-review",
+    "title": "Alibaba VPS hosting review",
+    "description": "Alibaba Cloud's Simple Application Server combines a conventional VPS-style package with a large cloud provider's infrastructure and management tools.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T14:20:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/dV3jRjxE4hUWLihT8ehtR4-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-3-magic-the-gathering-nauctis-the-sunken-realm-booster-display-box",
+    "title": "Magic: The Gathering Nauctis The Sunken Realm Booster Display Box preorders are on sale at Amazon — save over 10%",
+    "description": "Pre-order the Magic: The Gathering Nauctis: The Sunken Realm Booster Display Box for $145.61 at Amazon, saving $19.09.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T14:15:59+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06Jij8UoBv7OK1yUqkhCKUg/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
     "title": "Data centers and startups face big changes with new permitting bill",
     "description": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
@@ -47,6 +92,28 @@
     "source_name": "ANDROIDCENTRAL.COM"
   },
   {
+    "link": "https://mashable.com/entertainment/fraggle-rock-holiday-gift-gobo-interview",
+    "title": "Gobo Fraggle on therapy, work-life balance, and Fraggle Rock: A Holiday Gift",
+    "description": "The adventurous Fraggle visited our studio for a very special interview — with more singing than you might predict!",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T14:03:32+00:00",
+    "image_url": "https://cdn.ex.co/transformations-account/production/a0be6317-e085-43f9-8cb5-7b125d25af4b/910c056c-7b0f-4570-98f0-7b4d0f138322/master.m3u8",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-4-pokemon-tcg-prismatic-evolutions-super-premium-collection-deal",
+    "title": "The Pokémon TCG Prismatic Evolutions Super-Premium Collection is under market price at Amazon — save almost $15",
+    "description": "The Pokémon TCG Prismatic Evolutions Super-Premium Collection is down to $247.95 at Amazon, including shipping, and still undercutting market price.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T14:01:07+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02jAwzwC2tgHHeWrQWQKbix/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://gizmodo.com/this-29-year-old-designer-is-taking-the-boredom-out-of-consumer-tech-2000848768",
     "title": "This 29-Year-Old Designer Is Taking the Boredom Out of Consumer Tech",
     "description": "From flash drives that double as jewelry to cameras embedded in stone, Noware co-founder Harry Isaac wants to bring wonder back to everyday electronics.",
@@ -55,7 +122,7 @@
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-04T14:00:35+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/NoWare-1280x853.jpg",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/NoWare-2-1280x853.jpg",
     "source_name": "GIZMODO.COM"
   },
   {
@@ -697,6 +764,7 @@
     "title": "WireGuard creator talks post-quantum cryptography support for new version following NSA warning",
     "description": "After the NSA released new guidance urging the cybersecurity industry to adopt post-quantum cryptography, WireGuard’s developer discusses upgrades to WireGuard v2.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T10:45:32+00:00",
@@ -733,7 +801,6 @@
     "description": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-04T10:30:00+00:00",
@@ -756,7 +823,6 @@
     "title": "Romania’s AI minister says the EU must speed up quantum-safe encryption",
     "description": "Europe needs to move faster to adopt encryption that can resist attacks from future quantum computers, Romania’s minister for digitalisation and artificial intelligence, Bogdan Dumitru, said in an interview with Reuters published on Friday. Bogdan Dumitru said Romania is on course to meet the EU’s timetable for this post-quantum cryptography and has already started using",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T10:23:03+00:00",
@@ -1288,17 +1354,6 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
-    "link": "https://www.wired.com/story/disney-plus-discounts/",
-    "title": "Disney Plus Discount Codes: 52% Off December 2026",
-    "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/surfshark-coupon/",
     "title": "Surfshark Promo Codes: 87% Off | December 2026",
     "description": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
@@ -1307,6 +1362,17 @@
     ],
     "pub_date": "2026-12-04T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/canon-promo-code/",
+    "title": "30% Off Canon Promo Codes | December 2026",
+    "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -1321,6 +1387,17 @@
     "source_name": "WIRED.COM"
   },
   {
+    "link": "https://www.wired.com/story/disney-plus-discounts/",
+    "title": "Disney Plus Discount Codes: 52% Off December 2026",
+    "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/lenovo-coupon-code/",
     "title": "Lenovo Coupon Codes: 15% Off in December 2026",
     "description": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
@@ -1332,9 +1409,20 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/canon-promo-code/",
-    "title": "30% Off Canon Promo Codes | December 2026",
-    "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+    "link": "https://www.wired.com/story/verizon-promo-code/",
+    "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
+    "description": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/adidas-promo-code/",
+    "title": "Adidas Promo Code | 60% Off | December 2026",
+    "description": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
     "categories": [
       "Tech News"
     ],
@@ -1354,17 +1442,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/verizon-promo-code/",
-    "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
-    "description": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/alo-yoga-discount-code/",
     "title": "Alo Discount Code: 20% Off December 2026",
     "description": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
@@ -1373,17 +1450,6 @@
     ],
     "pub_date": "2026-12-04T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/adidas-promo-code/",
-    "title": "Adidas Promo Code | 60% Off | December 2026",
-    "description": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2190,72 +2256,5 @@
     "pub_date": "2026-12-03T22:10:01+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/foxconn-confirms-suffering-security-breach-says-hackers-wanted-usd15-million-ransom",
-    "title": "Foxconn confirms suffering security breach, says hackers wanted $15 million ransom",
-    "description": "The largest tech manufacturer in the world loses 55GB of sensitive files as WhiteArmor claims the hit.",
-    "categories": [
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-03T22:10:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/DBYU5z9Hw7NSpSBzaeAyh-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p63#a261203p63",
-    "title": "Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender (Bloomberg)",
-    "description": "Bloomberg:\nSources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender  —  Alphabet Inc.'s Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T22:05:01+00:00",
-    "image_url": "http://www.techmeme.com/261203/i63.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more/",
-    "title": "Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more",
-    "description": "Finalist has everything a paper planner offers, and adds everything that paper can’t do. And with version 4.3, available now on the App Store, the app introduces more powerful habit tracking, new planning layouts, and smarter scheduling features. Here’s a closer look.\n\n\n\n\nCheck out Finalist today\n\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T22:00:55+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/finalist.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/a-wind-farm-dig-uncovered-a-prehistoric-man-with-an-arrowhead-in-his-ribs-and-a-mysterious-woman-nearby-2000848808",
-    "title": "A Wind Farm Dig Uncovered a Prehistoric Man With an Arrowhead in His Ribs and a Mysterious Woman Nearby",
-    "description": "Archaeologists don't know why he was buried face down or where she came from.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T22:00:29+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Thuringia-tlda-bronze-age-burial-man-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://gizmodo.com/critical-role-is-making-a-live-action-movie-2000848705",
-    "title": "‘Critical Role’ Is Making a Live-Action Movie",
-    "description": "It's the group's first feature film after getting their start with 'Dungeons & Dragons' actual play livestreams and expanding into animated TV series.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T22:00:03+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Critical-Role-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-3-fire-tablet-8-deal",
-    "title": "The Amazon Fire HD 8 tablet has never been cheaper — save $55 now at Amazon",
-    "description": "Get the best tablet deal. Save 42% on the Amazon Fire HD 8 tablet.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T22:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01pyEMPad4et4EsI1nHwhle/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
