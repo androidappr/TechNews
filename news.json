@@ -1,5 +1,54 @@
 [
   {
+    "link": "https://gizmodo.com/begun-the-star-wars-episode-x-casting-has-2000848934",
+    "title": "Begun, the ‘Star Wars Episode X’ Casting Has",
+    "description": "Reports are coming in that a small group of actors is in San Francisco testing for Jon Watts' upcoming film.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T00:40:48+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/09/Jon-Watts-Star-Wars-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "categories": [
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-04T00:38:56+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-04T00:35:52+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/cool-tech/neurotechnology-startup-sabi-launches-brainllm-an-ai-model-that-turns-brain-signals-into-information-for-ai-systems/",
+    "title": "Neurotechnology startup Sabi launches BrainLLM, an AI model that turns brain signals into information for AI systems",
+    "description": "Sabi has launched BrainLLM, an AI model that analyses EEG brain signals to interpret what people are thinking or perceiving. Its public demo features recordings from six people, letting visitors ask questions about their neural activity.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T00:32:25+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-04T060008.612.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
@@ -764,7 +813,6 @@
     "title": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today.",
     "description": "The crypto industry is taking a hit after big tech companies warned of AI security threats.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T20:51:15+00:00",
@@ -787,7 +835,6 @@
     "title": "Sources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048 (Financial Times)",
     "description": "Financial Times:\nSources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048  —  Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T20:35:01+00:00",
@@ -799,7 +846,6 @@
     "title": "Two intact royal tombs discovered in Guatemalan jungle",
     "description": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-03T20:35:00+00:00",
@@ -812,7 +858,6 @@
     "description": "Method Security has raised a $140M Series B at a $1.4B valuation, led by Elad Gil and Thrive Capital. The startup, founded in 2023 by former US government cyber operators, sells an AI platform that lets organisations attack their own systems under their control. It says it is deployed across the Fortune 100 and the",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-03T20:34:39+00:00",
@@ -824,7 +869,6 @@
     "title": "IDC casts grim outlook on 2027 for phones, and Android prices might take a major hit",
     "description": "IDC's latest report casts a grim shadow over the 2027 smartphone market, projecting price increases in the foreseeable future.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T20:34:15+00:00",
@@ -939,8 +983,7 @@
     "title": "Salesforce releases an open voice agent model built on Google’s Gemma",
     "description": "Salesforce’s Missionforce Sovereign AI team has released SOV-Omni-1-Mini, an Apache 2.0 model that pairs a Whisper speech encoder with Google’s Gemma 4 31B to turn speech into text replies or tool calls. Salesforce says it leads open-weight models on three voice tests, though it ranks lower overall. It is English-only and turn-based. Salesforce has released",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-03T19:53:59+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/salesforce-sov-omni-1-mini-banner-dark-light-streaks.avif",
@@ -1221,7 +1264,6 @@
     "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes (Google)",
     "description": "Google:\nGoogle releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes  —  Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-03T18:45:01+00:00",
@@ -1279,8 +1321,7 @@
     "title": "Cognition raises over $3B at a $78B valuation, its third round this year",
     "description": "AI coding startup Cognition has raised more than $3B at a $78B valuation including the new money, led by Avenir, Founders Fund, General Catalyst, Khosla Ventures and Lightspeed, Bloomberg reports. It is the company’s third round of 2026. Its revenue run rate has risen to more than $1.4B. Cognition, the maker of the AI coding",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-03T18:34:56+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/cognition-logo-code-illustration.avif",
@@ -2262,49 +2303,5 @@
     "pub_date": "2026-12-03T15:44:16+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/01GFr5GPjeawOobOTzjGwWj/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-    "title": "Astronaut Installs IROSA",
-    "description": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T15:40:36+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg?w=2048",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://thenextweb.com/news/mike-anderson-tealium-ai-training-consent-tnw-podcast",
-    "title": "Tealium’s Mike Anderson says AI training consent will be law in 18 months",
-    "description": "Companies ask customers for consent to cookies, analytics and personalisation, but not yet for AI training consent. That is next, Mike Anderson, founder and CTO of Tealium, said on our TNW Podcast. He expects the law to spell it out within 18 months. “I’ve not seen companies start asking the question around AI training consent.",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-03T15:40:02+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/mike-anderson-tealium-tnw-podcast.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/gaming/backbone-neo-controller-playstation-link-pc-streaming/",
-    "title": "Backbone Neo brings PlayStation controls, wireless audio, and PC game streaming to phones",
-    "description": "Backbone's new Neo controller brings PlayStation controls and wireless audio to mobile gaming, while its free PC Remote Play service expands streaming to phones and TVs.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-03T15:37:09+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Backbone-Neo-Official.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news/",
-    "title": "Senators Grill Nvidia CEO Jensen Huang on Chip Smuggling, Affairs and Trump",
-    "description": "President Donald Trump and JD Vance both intervened on Huang’s behalf when he was briefly ousted from Nvidia.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-03T15:23:20+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308080376.jpg",
-    "source_name": "CNET.COM"
   }
 ]
