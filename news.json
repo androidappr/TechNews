@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.techmeme.com/261204/p1#a261204p1",
+    "title": "A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation (Jennifer Hiller/Wall Street Journal)",
+    "description": "Jennifer Hiller / Wall Street Journal:\nA profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation  —  Elon Musk wants data centers in space.  Panthalassa raised $250 million to power them in the ocean.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T05:02:06+00:00",
+    "image_url": "http://www.techmeme.com/261204/i1.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/phones/doordash-is-the-latest-victim-of-an-ai-powered-cyberattack/",
     "title": "Doordash is the latest victim of an AI-powered cyberattack",
     "description": "DoorDash says hackers used AI tools to pull user contact details across four countries. Here's what was taken.",
@@ -307,7 +319,6 @@
     "title": "Kioxia says enterprise SSDs can serve as a viable alternative to HBM — and it's signed up Nvidia for an intense new demo showing off 144 SSDs that expand GPU memory past 1 petabyte in a GB200 NVL72 rack",
     "description": "Kioxia and Nvidia put 1.1PB of flash behind 72 Blackwell GPUs, but it's a bigger, slower tier, not an HBM replacement outright.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-04T01:05:00+00:00",
@@ -2265,17 +2276,5 @@
     "pub_date": "2026-12-03T16:40:08+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p42#a261203p42",
-    "title": "MiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s (Bloomberg)",
-    "description": "Bloomberg:\nMiniMax launches M4, a 2.74T-parameter model it says runs more efficiently on Huawei Ascend 950DT chips than many smaller open-weight models do on Nvidia GB300s  —  MiniMax Group Inc. launched its latest foundation model, marking the first major upgrade from a Chinese lab since the US slapped …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T16:40:02+00:00",
-    "image_url": "http://www.techmeme.com/261203/i42.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
