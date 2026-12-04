@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techmeme.com/261203/p70#a261203p70",
+    "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
+    "description": "Wall Street Journal:\nSources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter  —  The company ended November with $50 billion in a measure of annualized revenue, roughly where it stood two months earlier",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T03:25:05+00:00",
+    "image_url": "http://www.techmeme.com/261203/i70.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261203/p69#a261203p69",
     "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
     "description": "Natalie Lung / Bloomberg:\nDoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed  —  DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access the physical addresses and contact information …",
@@ -21,6 +32,53 @@
     "pub_date": "2026-12-04T03:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/pPvaNSqNiuPFhCyS7wjVkH-1920-80.png",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-4-2026",
+    "title": "NYT Connections hints today: Meanings for each word for Dec. 4, 2026",
+    "description": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1272.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T03:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06LlfYEp4jJuqmMBimOW04w/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-4-2026",
+    "title": "NYT Connections hints today: Clues, answers for December 4, 2026",
+    "description": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T03:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/032okPG54VGIFIpMh94HAAX/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/strands-nyt-hint-december-4-2026",
+    "title": "NYT Strands hints, answers for December 4, 2026",
+    "description": "The NYT Strands hints and answers you need to make the most of your puzzling experience.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T03:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/01yNinRuCN9XLyPtjjnFgtW/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/wordle-today-answer-december-4-2026",
+    "title": "Wordle today: Answer, hints for December 4, 2026",
+    "description": "Here's the answer for \"Wordle\" #1994 on December 4 as well as a few hints, tips, and clues to help you solve it yourself.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-04T03:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02q52NLECY6vltFQD1phypS/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.techmeme.com/261203/p68#a261203p68",
@@ -298,6 +356,7 @@
     "title": "Quordle hints and answers for Friday, December 4 (game #1775)",
     "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
     "categories": [
+      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-04T00:00:00+00:00",
@@ -309,6 +368,7 @@
     "title": "NYT Connections hints and answers for Friday, December 4 (game #1272)",
     "description": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
     "categories": [
+      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-04T00:00:00+00:00",
@@ -320,6 +380,7 @@
     "title": "NYT Strands hints and answers for Friday, December 4 (game #1006)",
     "description": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
     "categories": [
+      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-04T00:00:00+00:00",
@@ -366,7 +427,6 @@
     "title": "Flood cybercriminals out of the system: Japanese web developer baits hackers with 600 million fake personal records hosted on a vulnerable website to devalue stolen data",
     "description": "A Japanese developer created a website containing 600 million AI-generated records to lure hackers and undermine confidence in stolen databases.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-03T23:20:00+00:00",
@@ -1163,7 +1223,8 @@
     "title": "The most important indicator in AI hasn’t turned red yet",
     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
     "categories": [
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-03T19:59:55+00:00",
     "image_url": null,
@@ -2226,63 +2287,5 @@
     "pub_date": "2026-12-03T16:24:27+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/tim-teter-testimony-contradicts-jensen-huang-nvidia-compliance",
-    "title": "Nvidia’s top lawyer contradicted Jensen Huang on compliance, lawmakers say",
-    "description": "Nvidia’s general counsel, Tim Teter, told House lawmakers on Wednesday that he was not in charge of the company’s export control compliance. A day earlier, CEO Jensen Huang had named him as the executive responsible for it. Teter faced House lawmakers behind closed doors for nearly 10 hours. Afterwards, Gregory Meeks, the top Democrat on",
-    "categories": [
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-03T16:24:08+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/andy-feliciotti-isg8AL7-6uk-unsplash.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/websites-apps/apple-reveals-the-17-must-download-apps-and-games-of-2026-including-a-delightful-iphone-camera-app",
-    "title": "Apple reveals the 17 must-download apps and games of 2026",
-    "description": "Apple has revealed its 17 App Store Award winners for 2026 — from a delightfully creative iPhone camera app to a smarter Apple Watch health coach, plus an iPad app that will let you make apps.",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-03T16:23:53+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ZeKivAQbrUsy2Yeo4r2Np-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/03/deals-proled-macbook-pro-ipad-pro-macbook-air/",
-    "title": "Deals: PROLED MacBook Pro $1,000 off, iPad Pro $350 off, MacBook Air $400 off, Apple Sport Band $12, more",
-    "description": "Update: The PROLED XDR MacBook Pro deal is going in and out of stock – we have already seen it come back a couple times today, so stay tuned (the 9to5Toys X feed will have live updates). \n\n\n\nIf you want a chance to score the new PROLED XDR MacBook Pro at an insane $1,000 off, you better move quick because Amazon just brought the deal back. For the rest of us, you’ll find an updated rundown of the M5 MacBook Air machines you can still land at $400 off down below alongside the return of all-time low pricing on the new OLED iPad mini and particularly deep discounts on iPad Pro: the most affordable iPad Pro is $200 off and the least expensive 13-inch model is now $350 off. We also have official Apple Sport Bands from just $12 and much more below.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T16:22:31+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-MacBook-PROLED-iPad-Pro.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261203/p41#a261203p41",
-    "title": "Jensen Huang faces intense bipartisan scrutiny before the Senate Banking Committee; Elizabeth Warren accused him of lying about chips being diverted to China (Axios)",
-    "description": "Axios:\nJensen Huang faces intense bipartisan scrutiny before the Senate Banking Committee; Elizabeth Warren accused him of lying about chips being diverted to China  —  Nvidia CEO Jensen Huang is facing the wrath of Congress on Thursday in a rare display of bipartisanship on Capitol Hill …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T16:20:05+00:00",
-    "image_url": "http://www.techmeme.com/261203/i41.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/03/alan-dye-talks-to-mark-gurman-about-apple-tenure-why-he-left-for-meta-more/",
-    "title": "Alan Dye talks to Mark Gurman about Apple tenure, why he left for Meta, more",
-    "description": "Mark Gurman’s Power On podcast today features two special guests from Meta: Chief Design Officer Alan Dye and Chief Technology Officer Andrew Bosworth. Here’s what Dye had to say about his time at Apple.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-03T16:16:57+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/alan-dye-apple-wwdc.jpg?quality=82&strip=all&w=1500",
-    "source_name": "9TO5MAC.COM"
   }
 ]
