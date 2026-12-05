@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
+    "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
+    "description": "Buying used or refurbished only saves you money if the console doesn't need repairs. Here are some things to look out for.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-05T16:30:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/5-factors-to-consider-before-buying-a-used-or-refurbished-xbox-series-x/l-intro-1796063965.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
     "description": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
@@ -480,7 +491,6 @@
     "title": "The world's largest floating offshore wind farm just got official approval",
     "description": "The Scottish government has given the thumbs up to the Ossian development, which could be ready by the mid-2030s.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-05T12:30:00+00:00",
@@ -493,7 +503,6 @@
     "description": "Recent advances in AI-assisted cryptanalysis are accelerating the transition to quantum-resistant internet security, with Google setting a March 2027 deadline for replacing certain website certificates and Mozilla preparing its own safeguards.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-05T12:25:25+00:00",
@@ -2240,17 +2249,5 @@
     "pub_date": "2026-12-04T18:44:08+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/cWaeusWYmwa3PCkrqoMAAo-1920-80.jpg",
     "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales",
-    "title": "Google finds a way to train reasoning AI without worked examples",
-    "description": "Google researchers have found a way to train AI models to reason step by step without first showing them worked examples, the company said on Friday. The method, called commitment tuning, learns from questions and answers alone. Reasoning models are usually trained in two stages. First they study examples written out step by step, then",
-    "categories": [
-      "AI & Machine Learning",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-04T18:42:50+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/google-logo-3d-icon-dark-background.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
