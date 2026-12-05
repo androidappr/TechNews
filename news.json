@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
+    "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
+    "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\n\n\n\n\nIn this solo episode, I break down the biggest privacy changes to the Mac in a long time. With macOS 27.3, currently in beta, Apple is overhauling Full Disk Access so you can limit apps to specific folders instead of handing over your entire Mac. I talk about what exactly is changing, why AI agents like Meta’s Muse pushed Apple to act, and the new permanent blue menu bar indicator.\n\n\n\n\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-05T18:00:48+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+    "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+    "description": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-05T18:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-a-fitbit-instead-of-a-full-smartwatch/l-intro-1795808878.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
     "title": "5 useful apps you can use on your new Mac mini",
     "description": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
@@ -26,11 +49,24 @@
     "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
     "description": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
     "categories": [
+      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-05T17:31:58+00:00",
     "image_url": "https://www.engadget.com/img/gallery/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/l-intro-1796491577.jpg",
     "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/gaming/gamestop-vault-ebay-listing/",
+    "title": "GameStop’s Vault Sale of Game Informer Memorabilia Provokes Criticism Across Games Industry",
+    "description": "The company is selling a collection of more than 14,000 items instead of donating the items for posterity.",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-05T17:31:32+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2274008458.jpg",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
@@ -538,7 +574,6 @@
     "title": "The return of Cheese Grater: cheeky startup recycles old GPUs into 'personal AI inference station' using Apple's iconic Mac Pro chassis",
     "description": "BIM Computing NanoNode closely resembles memorable Apple Mac Pro models.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-05T14:00:00+00:00",
@@ -729,7 +764,7 @@
   },
   {
     "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-    "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
     "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
     "categories": [
       "Government & Policy"
@@ -2219,38 +2254,5 @@
     "pub_date": "2026-12-04T19:50:19+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/jensen-huang-babe-ruth-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-    "title": "Ars Live: How to make sure AI benefits society",
-    "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-04T19:48:39+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
-    "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
-    "description": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T19:41:01+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg",
-    "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-    "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-    "description": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T19:39:23+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
   }
 ]
