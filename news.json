@@ -1,5 +1,19 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/china-linked-hackers-ai-cia-fbi-breaches/",
+    "title": "China is already using AI to break into top US agencies like CIA and FBI, says report",
+    "description": "US officials suspect China-linked hackers used an advanced AI framework to infiltrate systems belonging to major government agencies, raising concerns over the growing adoption of automated hacking tools in cyberespionage.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-05T13:08:14+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/hacker-monitor-code-person.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
     "title": "Solitaire is having a moment",
     "description": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there",
@@ -22,6 +36,19 @@
     "pub_date": "2026-12-05T13:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "description": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-05T13:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+    "source_name": "WIRED.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
@@ -491,7 +518,6 @@
     "title": "How to watch Dead Water online from anywhere – stream for *FREE*",
     "description": "Here's how to watch Dead Water online from anywhere as the six-part French crime drama, based on Olivier Norek's novel Surface, makes its way to BBC Four and BBC iPlayer.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-05T07:15:00+00:00",
@@ -2220,27 +2246,5 @@
     "pub_date": "2026-12-04T17:01:31+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/microsoft-teams-update-meeting-join-failures-code-red",
-    "title": "A Microsoft Teams update is stopping some users from joining meetings",
-    "description": "A code issue in a recent Microsoft Teams client update is causing intermittent failures when people join meetings through the desktop app or a browser, The Register reports. Microsoft advises starting a new meeting and expects the fix by 9 December. It follows November’s global outage and Microsoft’s Code Red. A recent Microsoft Teams update",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-04T17:00:47+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/microsoft-teams-visio-app-icons-office-365-screen.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/unholy-night-has-a-jolly-time-summoning-the-ghosts-of-christmas-past-2000847158",
-    "title": "‘Unholy Night’ Has a Jolly Time Summoning the Ghosts of Christmas Past",
-    "description": "A family is forced to deal with some unwanted undead visitors in Michael Gabriele's new horror comedy, arriving December 4 on Shudder.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-04T17:00:11+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/11/UnholyNight_review_SHAILENE-GARNETT_Renee-Vs.-Retornati-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
