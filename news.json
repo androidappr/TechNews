@@ -1,5 +1,64 @@
 [
   {
+    "link": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
+    "title": "Insider used Claude to copy Danish startup Float’s code, Bloomberg says",
+    "description": "Float, a four-person energy startup in Copenhagen, says an insider used an AI agent to take its source code and hide the activity. The agent was Anthropic’s Claude Code, which copied the codebase into the employee’s personal accounts, according to Bloomberg Businessweek. Jordan Robertson and Drake Bennett, with Sanne Wass, rebuilt the case on Wednesday",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-06T15:06:50+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/claude-opus-4-8-safeguards-notice-laptop.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2333487/when-keeping-old-printer-not-worth-it/",
+    "title": "Here's when keeping your old printer just isn't worth it anymore",
+    "description": "Sometimes, a quick fix will keep a printer's early retirement at bay - but it's also important to know when an old printer has outstayed its welcome.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T15:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/heres-when-keeping-your-old-printer-just-isnt-worth-it-anymore/l-intro-1796155707.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/xerox-forced-to-fix-printer-qr-code-after-it-sends-uk-users-to-adult-websites",
+    "title": "Xerox forced to fix printer QR code after it sends UK users to adult websites",
+    "description": "Xerox is replacing printer labels after QR codes linked to an expired domain began directing users to Chinese adult content.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T15:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ojjNm9SezGEaNcojqYTA9a-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/home/energy-saving/make-your-heating-more-efficient-this-winter-ahead-of-januarys-energy-price-cap-rise-dimplex-ceo-ciaran-murphy-shares-6-easy-tweaks-to-lower-your-household-bills",
+    "title": "Cut your bills before January’s energy price cap rise with these 6 expert tips from a heating expert",
+    "description": "Average energy bills are set to rise by over £400 per year, but there are steps you can take to make your heating more efficient and reduce your energy use.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T15:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/p3Y6kSggEhbMZwas9JT8ZN-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+    "title": "FBI warns hackers are using AI agents against government and infrastructure",
+    "description": "Hackers are using autonomous AI tools against government, law enforcement and critical infrastructure organisations around the world, the FBI warned on Saturday. The tools automate every step, from the first scan of a target to data theft, the bureau said in a public service announcement. It said the campaigns have run since at least October.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-06T14:52:37+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/fbi-headquarters-j-edgar-hoover-building-washington.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
     "title": "Is your old Kindle still getting updates? Here's how to check",
     "description": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon's dates and learn how to update over Wi-Fi or USB.",
@@ -432,17 +491,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
-    "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
-    "description": "The Slouch Task One is sleek, streamlined office chair with a svelte silhouette that mixes the best features of a task seat and an ergonomic office chair.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T10:15:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/skuWJEhUfPJ6zQxWFz7UsF-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
     "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
     "description": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
@@ -451,6 +499,17 @@
     ],
     "pub_date": "2026-12-06T10:15:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/ZwWdD44S6PeiakFLUn5hH-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
+    "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
+    "description": "The Slouch Task One is sleek, streamlined office chair with a svelte silhouette that mixes the best features of a task seat and an ergonomic office chair.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T10:15:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/skuWJEhUfPJ6zQxWFz7UsF-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -476,17 +535,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
-    "title": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
-    "description": "Businesses are demanding more control over their data and who can access it, but they're not willing to make the compromises.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/pL5rBKGq88cnoqgdJgCXGS-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/entertainment/sport/how-to-watch-uk-championship-snooker-final-2026-trump-vs-wu-free",
     "title": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
     "description": "All the ways to watch UK Championship snooker final 2026 for free, with Trump vs Wu set to decide the outcome of the Triple Crown event at the York Barbican.",
@@ -495,6 +543,17 @@
     ],
     "pub_date": "2026-12-06T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/qwtZJpYGkzv7XLbFV54QzF-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
+    "title": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
+    "description": "Businesses are demanding more control over their data and who can access it, but they're not willing to make the compromises.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/pL5rBKGq88cnoqgdJgCXGS-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2199,61 +2258,6 @@
     ],
     "pub_date": "2026-12-05T11:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/dji-power-auro-2000-elite-portable-power-station-review",
-    "title": "DJI Power Auro 2000 Elite review: A portable power station for your home office backup",
-    "description": "The DJI Power Auro 2000 Elite is an ultra-compact 2016Wh unit that blends the portability of the company’s Power 1000 unit with the capacity of the Power 2000.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T11:15:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/WjP7jrS7Vzg2pQYcW9ikGm-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-    "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-    "description": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-05T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/master/pass/674416897",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-explains-how-he-balanced-the-grounded-tactical-action-of-the-division-with-a-degree-of-psychological-horror-and-mystery-i-wanted-there-to-be-a-persistent-sense-of-uncertainty-in-the-music",
-    "title": "The Division 2 Echoes of Central Park composer explains how he balanced the ‘grounded, tactical action’ of The Division with ‘a degree of psychological horror and mystery’ — ‘I wanted there to be a persistent sense of uncertainty in the music’",
-    "description": "The Division 2: Echoes of Central Park composer has explained how he implemented and explored horror within the game's existing \"grounded, tactical action.\"",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-05T11:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/mJaKFahLFWXVHJVbP5nAZb-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-    "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-    "description": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T10:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6abe14fb3a4c3fd22e420eef/master/pass/Page%20turn%20buttons%20with%20Kindle%20case%20SOURCE%20Julian%20Chokkattu.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-    "title": "Somebody Made a Better Desktop App for Spotify",
-    "description": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-05T10:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/master/pass/GettyImages-1246534061.jpg",
     "source_name": "WIRED.COM"
   }
 ]
