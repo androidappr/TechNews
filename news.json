@@ -1,5 +1,31 @@
 [
   {
+    "link": "https://thenextweb.com/news/cloudflare-post-quantum-2027-project-quantum-leap",
+    "title": "Cloudflare moves its full post-quantum switch forward two years to 2027",
+    "description": "Cloudflare will move every product and internal system to post-quantum cryptography by the end of 2027, two years earlier than the 2029 target it set this year. The company set out the plan, called Project Quantum Leap, in a blog post on Thursday. Cloudflare said its own risk analysis over recent months led it to",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-06T14:04:38+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/matthew-prince-smiling-armchair-portrait.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/europe-encryption-germany-estonia-post-quantum-politico",
+    "title": "Germany and Estonia move to speed up encryption upgrade, Politico reports",
+    "description": "Germany’s cyber agency says it could bring its 2030 deadline for quantum-safe encryption forward. Estonia plans to move faster too, after this week’s US warnings about AI and cryptography. Both governments spoke to Politico Europe. Its reporter Sam Clark wrote on Thursday that European officials are trying to judge the risk with little reliable information.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-06T14:02:35+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/reichstag-glass-dome-berlin-dusk.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
     "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
     "description": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services,",
@@ -13,9 +39,20 @@
     "source_name": "THEVERGE.COM"
   },
   {
+    "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
+    "title": "Four reasons why you might want to rethink building your own server",
+    "description": "Rising hardware costs are making this decision trickier than it used to be.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T14:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/four-reasons-why-you-might-want-to-rethink-building-your-own-server/l-intro-1796226167.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
     "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
-    "description": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149, an incredible $100 off their usual price. Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89.\n\n\n\nWe recommend acting quickly as these could go away at any minute. \n\n\n\n\nAirPods Pro 3 $149 (Reg. $249)\n\n\n\nAirPods 5 $89 (Reg. $129)\n\n\n\n\n more…",
+    "description": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149, an incredible $100 off their usual price. Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89.\n\n\n\nWe recommend acting quickly as these could go away at any minute. \n\n\n\n\nAirPods Pro 3 $149 (Reg. $249) – $100 off\n\n\n\nAirPods 5 $89 (Reg. $129) – All-time low\n\n\n\nAirPods Max 2 Silver (RED) $450 (Reg. $500) – All-time low\n\n\n\n\n more…",
     "categories": [
       "Tech News"
     ],
@@ -2210,39 +2247,6 @@
     ],
     "pub_date": "2026-12-05T09:02:11+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/079DrxpMwiYDJ4Bju65qIvl/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/home/smart-lights/philips-hue-play-screen-sync-review",
-    "title": "Philips Hue Play Screen Sync camera review: it's the simplest way to sync your Hue lights with your TV, but a Sync Box is better for gaming",
-    "description": "The Hue Play Screen Sync uses a fisheye camera to sync your Hue lights, but rivals are much cheaper and Hue's HDMI boxes perform better",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T09:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/P4XjcPgn9gmLMfPLYwQzc6-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/life/burger-king-peanuts-holiday-menu-collectibles-free-how-to-claim",
-    "title": "Burger King has launched a Peanuts holiday menu: How to claim Snoopy beanies and collectible toys",
-    "description": "Burger King has launched a Peanuts holiday menu on Dec. 1. It comes packed in a Snoopy Doghouse Box with wearable knit beanies — here’s the full menu.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T08:29:17+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/052vFTByxCpz78DX3GOEpzO/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/mcdonalds-home-alone-meal-collectibles-free-how-to-claim",
-    "title": "McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-flavored fries",
-    "description": "McDonald’s x ‘Home Alone’ collab launches nationwide starting Dec. 1. How to get collectible socks and pizza-flavored fries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T08:25:05+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03pLtcWndPl2AC4Fnbtw7eE/hero-image.jpg",
     "source_name": "MASHABLE.COM"
   }
 ]
