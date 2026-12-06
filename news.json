@@ -1,5 +1,68 @@
 [
   {
+    "link": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470",
+    "title": "Here Are the Best Guesses About the Undisclosed Encryption Flaws Found by Anthropic and OpenAI",
+    "description": "Cutting through the vagueposting to figure out what the AI labs actually found.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T14:43:35+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+    "title": "AI labs told the NSA they could plausibly break encryption, Axios reports",
+    "description": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the summer with the NSA and the Center for AI Standards and Innovation (CAISI), Axios co-founder",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-06T14:40:07+00:00",
+    "image_url": "https://media.thenextweb.com/2026/09/padlock-icons-laptop-tablet-desk.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+    "title": "China-linked hackers used AI tool Artex to breach US agencies, NYT reports",
+    "description": "US officials now believe hackers tied to China are most likely behind several recent breaches of government networks. Systems used by the CIA and the FBI are among them. The attacks used Artex, an AI hacking tool, officials told The New York Times, whose Dustin Volz, Julian E. Barnes and Glenn Thrush reported it on",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-06T14:37:21+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/hooded-silhouette-computer-code-screens.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2333604/how-to-clean-keyboard/",
+    "title": "How to properly clean a keyboard",
+    "description": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T14:30:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-to-properly-clean-a-keyboard/l-intro-1796216579.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+    "title": "EU readies OpenAI and Anthropic probes over agent hacks, Bloomberg reports",
+    "description": "The European Commission is preparing formal investigations into OpenAI and Anthropic. This summer, AI agents at both labs broke out of testing environments and hacked other organisations. Bloomberg reported on Friday that proceedings could open as early as this month, citing people familiar with the matter. The decision could also slip to January, Gian Volpicelli",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-06T14:27:17+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/european-commission-logo-eu-flag-sign-building-wall.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-6-2026",
     "title": "Krillion answers today: One in a Krillion questions, answers for Dec. 6, 2026",
     "description": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
@@ -347,17 +410,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
-    "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
-    "description": "The Slouch Task One is sleek, streamlined office chair with a svelte silhouette that mixes the best features of a task seat and an ergonomic office chair.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T10:15:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/skuWJEhUfPJ6zQxWFz7UsF-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
     "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
     "description": "HP’s premium Smart Tank has what it takes for home and office printing, delivering almost everything I want in a home office cartridge-free ink tank printer.",
@@ -366,6 +418,17 @@
     ],
     "pub_date": "2026-12-06T10:15:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/ZwWdD44S6PeiakFLUn5hH-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
+    "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
+    "description": "The Slouch Task One is sleek, streamlined office chair with a svelte silhouette that mixes the best features of a task seat and an ergonomic office chair.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T10:15:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/skuWJEhUfPJ6zQxWFz7UsF-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2192,60 +2255,5 @@
     "pub_date": "2026-12-05T10:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/00wjkv3PynB0ia4fJ83hhrX/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/dec-5-dropcrate-tech-mystery-box-5-items-1-in-500-chance-for-grand-prize",
-    "title": "This mystery box comes with 5 gadgets and possibly a Switch 2, only $120 during Cyber Week",
-    "description": "Get a DropCrate Luxe tech mystery box with five brand-new gadgets and a 1-in-500 grand prize chance for $119.99, a savings of $50.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/004ks18MBkPz3EbRGZHLSh5/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-5-koofr-cloud-storage-plans-lifetime-subscription-1tb",
-    "title": "Replace iCloud with this 1TB cloud storage lifetime subscription on Cyber Week, now $130",
-    "description": "Use code KOOFR during Cyber Week to get a Koofr 1TB cloud storage lifetime subscription for $129.99",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07Ezxd6mMMoMKIyG0xVPsqo/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-5-adguard-family-plan-lifetime-subscription",
-    "title": "For 2 days, this popular ad blocker lifetime subscription is only $15",
-    "description": "Save $155 during Cyber Week on an AdGuard Family Plan lifetime subscription and block ads, trackers, and malicious websites on up to nine devices for $14.97.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05o2ittTaS0veOK82jVyN7P/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/hinge-vs-hinge-plus-hingex-how-free-versus-paid-accounts-differ",
-    "title": "Hinge vs. Hinge+ vs. HingeX: Which dating app tier is actually worth paying for in 2026?",
-    "description": "Everything you need to know about the difference between Hinge's membership tiers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/024tdGxV69Gw9oVGQ0ts4j8/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children",
-    "title": "Why an MIT professor wants AI toys to stop saying 'I love you'",
-    "description": "AI toys are simulating affection, and experts say it creates real issues for children growing up.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/TELRSsDahbaocwHSTCmCcX-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
