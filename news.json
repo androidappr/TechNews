@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.techmeme.com/261206/p12#a261206p12",
+    "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+    "description": "Raphael Satter / Reuters:\nSources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research  —  The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-06T20:40:01+00:00",
+    "image_url": "http://www.techmeme.com/261206/i12.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
     "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
@@ -397,8 +409,7 @@
     "title": "YouTube stops paying subscription royalties for fully AI-made music",
     "description": "YouTube has stopped paying subscription royalties for music made entirely by AI. Fully AI-generated songs can still earn advertising money. They no longer get a share of what fans pay for YouTube Music and YouTube Premium. The company announced the change on Friday in a blog post. Its author, Waleed Diab, is YouTube’s global head",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-06T16:33:27+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/theres-only-one-youtube-slide-keynote-cannes-lions-2026.avif",
@@ -410,7 +421,6 @@
     "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups",
       "Social & Media"
     ],
@@ -746,7 +756,6 @@
     "title": "Here Are the Best Guesses About the Undisclosed Encryption Flaws Found by Anthropic and OpenAI",
     "description": "Cutting through the vagueposting to figure out what the AI labs actually found.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-06T14:43:35+00:00",
@@ -770,7 +779,6 @@
     "description": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the summer with the NSA and the Center for AI Standards and Innovation (CAISI), Axios co-founder",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-06T14:40:07+00:00",
@@ -2255,18 +2263,5 @@
     "pub_date": "2026-12-05T17:10:56+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/05ho6UO1RxQlJbbfIA1xLmh/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
-    "title": "China wants humanoid robots to have a one-click off switch for emotions",
-    "description": "China wants humanoid robots to come with a one-click switch that turns off their emotional mode. A proposed mandatory national ethics standard would also bar robots from encouraging users to become emotionally dependent on them. Users would have to agree before any intimate physical contact. The Ministry of Industry and Information Technology (MIIT) put the",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-05T17:06:12+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/fourier-gr-3-humanoid-robot-launch-stage-1920.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
