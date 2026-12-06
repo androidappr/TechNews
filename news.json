@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/",
+    "title": "OpenAI and Anthropic stop sharing cryptography research after discovering weaknesses in internet security",
+    "description": "Unreleased AI models from OpenAI and Anthropic uncovered weaknesses in internet cryptography. The companies are now restricting access to their findings and accelerating their post-quantum security plans.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-06T07:19:48+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124219.891.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/kamatera-vps-hosting-review",
     "title": "Kamatera VPS hosting review",
     "description": "Kamatera takes a different approach from VPS providers built primarily around fixed server plans with individual configurations.",
@@ -2230,16 +2242,5 @@
     "pub_date": "2026-12-05T00:21:01+00:00",
     "image_url": "http://www.techmeme.com/261204/i43.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-    "title": "Sols 5091-5096: The Little Camera That Could",
-    "description": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-05T00:20:06+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
   }
 ]
