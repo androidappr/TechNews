@@ -1,5 +1,18 @@
 [
   {
+    "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+    "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+    "description": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-07T00:30:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/google-pixel-tag-vs-galaxy-smarttag-how-are-these-smart-trackers-different/l-intro-1796308396.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
     "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
     "description": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
@@ -301,7 +314,6 @@
     "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
     "description": "Raphael Satter / Reuters:\nSources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research  —  The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-06T20:40:01+00:00",
@@ -2237,17 +2249,5 @@
     "pub_date": "2026-12-05T19:50:09+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/11/Avengers-Doomsday-doom-hand-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-    "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-05T19:49:32+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
