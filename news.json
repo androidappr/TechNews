@@ -1,5 +1,78 @@
 [
   {
+    "link": "https://thenextweb.com/news/higgsfield-15bn-valuation-series-b-extension",
+    "title": "AI video startup Higgsfield nears a $15bn valuation, Bloomberg reports",
+    "description": "Higgsfield is preparing to close new funding that would value the AI video startup at about $15bn, Bloomberg reported today, citing people familiar with the matter. That price would nearly triple the company’s valuation in four months. The new capital is framed as an extension of the $400mn Series B that Higgsfield announced in August",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T14:10:54+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/higgsfield-founders-alex-mashrabov-mahi-de-silva.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/",
+    "title": "Apple to launch eight new products in the first half of 2027, report says",
+    "description": "The last few months have been an incredibly busy time in the Apple world, and it looks like things aren’t slowing down. A new report says Apple will launch eight new products in the first half of 2027. Here’s the full list. \n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T14:09:25+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/john-ternus-macbook-pro-proled-xdr-keynote.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-07T14:09:15+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/g-skill-website-hacked-with-software-download-links-hijacked-to-deliver-malware",
+    "title": "G.SKILL website hacked, with software download links hijacked to deliver malware",
+    "description": "Some users felt something was amiss, but others only realized when it was already too late.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-07T14:07:18+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/BsnMKVyyNGEZMWVUsFD6vn-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/vpn/vpn-privacy-security/x-vpn-unlocks-free-post-quantum-encryption-for-everyone-no-subscription-needed",
+    "title": "X-VPN unlocks free post-quantum encryption for everyone, no subscription needed",
+    "description": "X-VPN just opened its post-quantum encryption feature to free users with no account required, days after the NSA urged an immediate move away from vulnerable cryptography.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T14:04:16+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/pD2FfACHDHUzQviXDeDdr9-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/pluto-security-report-employees-ai-agents-visibility",
+    "title": "Pluto Security report finds employees are running far more AI agents",
+    "description": "Artificial intelligence is becoming part of everyday business operations. But security teams are struggling to keep track of the tools employees are introducing into their organizations. From coding agents and automated workflows to applications built through AI platforms, a growing share of workplace technology is being deployed without traditional IT oversight. That is one of",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T14:00:50+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/pluto-security-team-yellow-sofa-pluto-logo.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/david-corenswet-will-be-your-superman-for-as-long-as-he-can-2000849565",
     "title": "David Corenswet Will Be Your Superman For as Long as He Can",
     "description": "Don't start mentally looking for another Superman actor quite yet, as Corenswet's still got his head in the game.",
@@ -9,6 +82,31 @@
     "pub_date": "2026-12-07T14:00:30+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2025/07/superman-james-gunn-david-corenswet-1280x853.jpg",
     "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/php2shell-exposure-enterprise-suppliers-panorays",
+    "title": "PHP2Shell exposure is falling, but enterprise suppliers are lagging behind",
+    "description": "When two critical vulnerabilities in PHP came to light in October, the internet’s infrastructure providers scrambled to contain the threat. Within days, Cloudflare had recorded millions of attempts to exploit the flaws. Hosting companies and cloud providers rushed to roll out security updates and introduce additional protections. A month later, the response appears to have",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T14:00:09+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/panorays-php2shell-one-month-later-infographic.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models",
+    "title": "UK business secretary rejects AI law over access to frontier models",
+    "description": "UK business secretary Jonathan Reynolds has rejected calls for a new law to slow or regulate frontier AI. Such a law could cut Britain off from the most advanced models, he told the BBC’s Sunday with Laura Kuenssberg on 6 December. Independent testing of frontier models before release should not become a legal duty, Reynolds",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-07T13:55:49+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/jonathan-reynolds-portrait-navy-suit-red-tie.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn",
@@ -565,8 +663,8 @@
   },
   {
     "link": "https://www.techmeme.com/261207/p31#a261207p31",
-    "title": "Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+ (Elisabeth Behrmann/Bloomberg)",
-    "description": "Elisabeth Behrmann / Bloomberg:\nTesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+  —  Tesla Inc. terminated discussions with SpaceX to merge after the companies' special committees were unable to agree on terms …",
+    "title": "Tesla terminates merger discussions with SpaceX after the special committees of both companies failed to agree on terms, including valuation; TSLA falls 9%+ (Elisabeth Behrmann/Bloomberg)",
+    "description": "Elisabeth Behrmann / Bloomberg:\nTesla terminates merger discussions with SpaceX after the special committees of both companies failed to agree on terms, including valuation; TSLA falls 9%+  —  Tesla Inc. terminated discussions with SpaceX to merge after the companies' special committees were unable to agree on terms …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -892,7 +990,6 @@
     "title": "5G at F1: How Your Phone’s 5G Network Gets Fans Closer to the Race at the Las Vegas Grand Prix",
     "description": "Formula 1 event partner T-Mobile is using one of the biggest US races as a test bed for new 5G technology applications.",
     "categories": [
-      "Breaking News",
       "Mobile & Telecom"
     ],
     "pub_date": "2026-12-07T11:00:00+00:00",
@@ -1422,7 +1519,6 @@
     "title": "‘Spider-Man: Beyond the Spider-Verse’ Has a Stunning First Trailer",
     "description": "Featuring the voices of Shameik Moore, Brian Tyree Henry, Oscar Isaac, Hailee Steinfeld, and more, it opens June 18, 2027.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T08:15:34+00:00",
@@ -2221,96 +2317,6 @@
     ],
     "pub_date": "2026-12-06T21:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/the-downsides-of-switching-from-fitbit-to-apple-watch/l-intro-1796271579.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
-    "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
-    "description": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T20:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later/l-intro-1796008245.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261206/p12#a261206p12",
-    "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
-    "description": "Raphael Satter / Reuters:\nSources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research  —  The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T20:40:01+00:00",
-    "image_url": "http://www.techmeme.com/261206/i12.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
-    "title": "How to clear the cache on Instagram",
-    "description": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-06T20:30:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-instagram/l-intro-1796145478.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-06T20:29:22+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
-    "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-    "description": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-06T20:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector/l-intro-1796258140.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/",
-    "title": "Don't throw away your old security cameras – use them to deter burglars instead",
-    "description": "Making your home an unlikely burglary target involves several layers, which decommissioned cameras can be a part of.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T20:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead/l-intro-1796256360.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-godzilla-minus-team-want-to-stay-away-from-genai-2000849484",
-    "title": "The ‘Godzilla Minus’ Team Want to Stay Away From GenAI",
-    "description": "'Godzilla' movies have lived and died on their visual effects, and Takashi Yamazaki doesn't plan on using genAI to take any shortcuts.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T19:50:38+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/godzilla-minus-zero-minus-color-1280x854.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
-    "title": "What the different cloud icons mean on your Mac files",
-    "description": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-06T19:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg",
     "source_name": "ENGADGET.COM"
   }
 ]
