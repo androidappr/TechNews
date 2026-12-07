@@ -1,5 +1,77 @@
 [
   {
+    "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+    "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+    "description": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-07T21:27:55+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+    "title": "CarPlay’s growing AI app lineup now includes Muse",
+    "description": "In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T21:25:31+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/muse-carplay.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/phones/a-handy-iphone-duo-feature-could-soon-come-to-other-iphones-heres-what-it-does/",
+    "title": "A handy iPhone Duo feature could soon come to other iPhones, here’s what it does",
+    "description": "A new feature flag discovery suggests Apple is testing letting Face ID iPhones unlock via an Apple Watch right away, skipping the wait for face detection.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-07T21:25:19+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Apple-iPhone-with-Apple-Watch-Using-both.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+    "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+    "description": "In a randomised trial of 960 social scientists, those given two months of free Claude Code started 14% more projects but posted or submitted no more papers after six months, and an AI grader rated their work no better. Researchers said finding data and writing were bigger obstacles than coding. Social scientists given free Claude",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-07T21:24:02+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-07T21:23:35+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://gizmodo.com/nasas-new-4-billion-telescope-just-dropped-its-first-images-and-theyre-making-us-emotional-2000849643",
+    "title": "NASA’s New $4 Billion Telescope Just Dropped Its First Images—and They’re Making Us Emotional",
+    "description": "During its first 100 days in space, the Nancy Grace Roman Telescope captured dazzling panoramic images that showcase its unique capabilities.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T21:20:35+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Carina-Nebula-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/nvidia-investor-sues-board-reinstating-jensen-huang-delaware",
     "title": "Nvidia investor sues board for rehiring Jensen Huang before probe ended",
     "description": "An Nvidia shareholder has filed a derivative suit in Delaware claiming the board breached its duties by reinstating Jensen Huang on 23 November, before an outside investigation finished. It says directors bowed to pressure from Trump and that at least half of the 11-member board is not independent of Huang. An Nvidia investor has sued",
@@ -1066,7 +1138,6 @@
     "title": "Israel-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch)",
     "description": "Lucas Ropek / TechCrunch:\nIsrael-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8  —  Cybersecurity is going through a rough patch.  In recent months, concerns have mounted over the potential weaponization of AI …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T17:25:00+00:00",
@@ -1078,7 +1149,6 @@
     "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
     "description": "Poor AI implementation could prompt a ‘Gen Zexit’ from the workforce. The solution? Try solving real problems for them.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T17:23:45+00:00",
@@ -1090,7 +1160,6 @@
     "title": "Big AI artists still aren't being labeled as fakes on major music streamers",
     "description": "A leaked record company report says that big-name streamers are inconsistent when it comes to battling AI-generated slop music.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T17:23:26+00:00",
@@ -1427,6 +1496,7 @@
     "title": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China (Josh Boswell/CBS News)",
     "description": "Josh Boswell / CBS News:\nChinese filings detail Nvidia's 2020 “secret agreement” with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China  —  Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controlled companies circumvent …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T16:40:02+00:00",
@@ -1661,17 +1731,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-    "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-    "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
     "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
     "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
@@ -1680,6 +1739,17 @@
     ],
     "pub_date": "2026-12-07T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+    "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+    "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -1846,7 +1916,6 @@
     "title": "Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes)",
     "description": "Iain Martin / Forbes:\nPoland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May  —  Polish agentic startup Viktor's valuation has quadrupled to $2 billion just ten months after its launch.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T15:30:02+00:00",
@@ -2255,79 +2324,5 @@
     "pub_date": "2026-12-07T13:50:03+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p38#a261207p38",
-    "title": "Alphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, and Philadelphia in 2027 (Esther Fung/Wall Street Journal)",
-    "description": "Esther Fung / Wall Street Journal:\nAlphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, and Philadelphia in 2027  —  The companies are locked in an intensifying competition to deliver food, groceries and other items in ever-shorter times",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T13:45:02+00:00",
-    "image_url": "http://www.techmeme.com/261207/i38.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/",
-    "title": "This is the easiest way to add a CarPlay screen to your motorcycle",
-    "description": "Why should car drivers get all the benefits? This simple solution lets cyclists enjoy Apple CarPlay's features while keeping safety front and center.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-07T13:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/this-is-the-easiest-way-to-add-a-carplay-screen-to-your-motorcycle/l-intro-1796321174.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof",
-    "title": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
-    "description": "OpenAI says an internal AI model has disproved the smooth four-dimensional Poincaré conjecture. It is one of the best-known open problems in topology. The company posted six manuscripts and a Lean formalisation to its public maths repository on 4 December. The lead paper builds four-dimensional spaces with the same shape as a standard sphere. None",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-07T13:44:19+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt-just-redesigned-its-mobile-app-here-are-5-tips-to-help-you-get-the-most-out-of-it",
-    "title": "5 tips for ChatGPT's mobile makeover",
-    "description": "5 tips for getting the most out of ChatGPT's redesigned mobile app.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-07T13:42:17+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/gW5GK7fjyUxg4GKCVCizzS-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-    "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-    "description": "DoorDash is expanding its partnership with Wing, the drone delivery offshoot from Alphabet, scaling to 50 communities across 10 major cities in 2027, the companies said Monday. Starting next year, Wing drones bearing DoorDash orders will fly over Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia, joining existing operations in Dallas-Fort Worth, Atlanta, and",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-07T13:36:48+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Wing-DoorDash-02.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg",
-    "title": "Apple weighs an App Store for AI agents, Bloomberg reports",
-    "description": "Apple has discussed building an App Store for AI agents, Mark Gurman reported in his Power On newsletter for Bloomberg on Sunday. In one scenario, downloading an iPhone app would also install its AI agent. Some apps already add an iMessage extension in the same way. Gurman did not say how far the discussions have",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Gadgets & Hardware",
-      "Mobile & Telecom",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-07T13:36:08+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/app-store-icon-iphone-home-screen-close-up.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
