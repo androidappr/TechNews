@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-07T23:21:34+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+    "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+    "description": "In an email to users over the weekend, Anything confirmed that it is shutting down its AI-powered app builder and will discontinue its hosting services in January, recommending that users migrate their projects to rival platform Replit. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T23:18:10+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/anything-vibe-coding.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+    "title": "NASA’s Roman Space Telescope First Images Revealed",
+    "description": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T23:12:16+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
+    "source_name": "NASA.GOV"
+  },
+  {
     "link": "https://www.digitaltrends.com/phones/samsung-galaxy-a58-leak-design-renders/",
     "title": "Samsung Galaxy A58 render reveals a thicker phone with a familiar feature missing",
     "description": "Samsung has a peculiar habit of going back on its own design decisions. The Galaxy A57, for example, shed some thickness and came out at just 6.9mm. Well, if the latest leak is anything to go by, Samsung is apparently reversing that decision on its successor. There are a few other changes in the mix,",
@@ -10,6 +46,18 @@
     "pub_date": "2026-12-07T23:09:33+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/Samsung-Galaxy-A57-in-black-in-hand.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+    "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+    "description": "Huang repeatedly told Congress the US should have \"first and most\" access to NVIDIA's AI chips.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-07T23:08:48+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/l-intro-1796684534.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.techmeme.com/261207/p60#a261207p60",
@@ -33,6 +81,18 @@
     "pub_date": "2026-12-07T23:03:59+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+    "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
+    "description": "Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-07T23:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/you-no-longer-need-to-brace-yourself-for-a-reboot-after-a-windows-11-update/l-intro-1796325268.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://gizmodo.com/reddit-expands-restrictions-for-kids-and-teens-2000849864",
@@ -886,7 +946,6 @@
     "description": "Florida’s $233B state pension fund sold $3.4B of stocks at the end of October, cutting its global equity holdings by 2%, over worries about its exposure to a few AI companies. Its director says the move shielded the fund from the post-midterm AI sell-off. US public pensions hold at least $578B in AI-related companies. Florida’s",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-07T19:26:19+00:00",
@@ -2242,60 +2301,5 @@
     "pub_date": "2026-12-07T15:35:37+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2285292591.jpg",
     "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/news/social-media/the-new-york-times-acquiring-letterboxd-film-app/",
-    "title": "The New York Times Is Acquiring Popular Film Discovery App Letterboxd",
-    "description": "The Times is reportedly paying $330 million for the movie tracking app.",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-07T15:35:37+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2285292591.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/07/next-years-iphone-pro-adding-titanium-with-two-benefits-per-leak/",
-    "title": "Next year’s iPhone Pro adding titanium with two benefits, per leak",
-    "description": "Rumors indicate next year’s iPhone Pro models will incorporate titanium into the special 20th anniversary design, and a new leak reveals two key benefits.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T15:35:30+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/09/Titanium-iPhone-15-Pro.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/golden-globes-nominations-2027",
-    "title": "Golden Globes nominations 2027: The Odyssey takes a commanding awards season lead",
-    "description": "\"The Odyssey\" leads this year's Golden Globe nominations with nine, with \"The Invite\" and \"La Bola Negra\" picking up seven each.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T15:32:53+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04L3p67aQ7j2kQcEDZjT80X/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-7-apple-airpods-5-deal",
-    "title": "The Apple AirPods 5 are on sale for $89 — an extra $10 off from last Friday",
-    "description": "The Apple AirPods 5 are on sale at Amazon for $89, down from the list price of $129. That's a 31% discount.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T15:31:33+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05qcnBj32QkInQEmxlhzQtc/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p44#a261207p44",
-    "title": "Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes)",
-    "description": "Iain Martin / Forbes:\nPoland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May  —  Polish agentic startup Viktor's valuation has quadrupled to $2 billion just ten months after its launch.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T15:30:02+00:00",
-    "image_url": "http://www.techmeme.com/261207/i44.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
