@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://www.techradar.com/pro/choosing-an-infrastructure-partner-is-a-risk-decision-not-a-location-one",
+    "title": "Choosing an infrastructure partner is a risk decision, not a location one",
+    "description": "Location is only one variable when choosing data center infrastructure in the age of AI.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T11:40:31+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/zwBWPNAfpJdnNkfJY3wUKM-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261207/p29#a261207p29",
+    "title": "The UK's Network Rail is using a converted train to collect data on its high-speed network and find defects, generating ~7TB of data over daily 450-mile runs (Financial Times)",
+    "description": "Financial Times:\nThe UK's Network Rail is using a converted train to collect data on its high-speed network and find defects, generating ~7TB of data over daily 450-mile runs  —  The technology can spot anomalies in tracks to avert derailments and accidents — but hallucinations pose risks",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T11:40:01+00:00",
+    "image_url": "http://www.techmeme.com/261207/i29.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-07",
+    "title": "PS5 and PS5 Pro stock updates live — consoles are available to buy in the US and the UK",
+    "description": "We're providing live updates on where to buy the PS5 and PS5 Pro, including the latest availability for the consoles at all the major retailers in the US and the UK, and which stores have stock now.",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-07T11:40:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/rQL5w46WQiHBUPQPc5bKWK-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261207/p28#a261207p28",
     "title": "Ahead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products (Rebecca Chao/New York Times)",
     "description": "Rebecca Chao / New York Times:\nAhead of the holidays, Amazon, eBay, Target, Walmart, and Macy's have restricted or removed some AI toys, but sellers can bypass bans by rebranding products  —  Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
@@ -12,6 +47,30 @@
     "source_name": "TECHMEME.COM"
   },
   {
+    "link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+    "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+    "description": "A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-07T11:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+    "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+    "description": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-07T11:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/everyone-thinks-theyre-too-smart-to-be-fooled-by-ai-im-no-exception/",
     "title": "Everyone thinks they’re too smart to be fooled by AI. I’m no exception",
     "description": "Knowing how AI gets things wrong doesn't necessarily make us better at recognizing when it does. A recent illness forced me to examine my own intellectual arrogance.",
@@ -22,6 +81,18 @@
     "pub_date": "2026-12-07T11:26:11+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-Meets-the-Doctors-Desk.jpeg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost",
+    "title": "Clover Security finds frontier AI models miss nearly 4 in 10 security flaws",
+    "description": "As companies increasingly rely on AI to write and review software, security teams are facing a new question. Does paying for more powerful AI models actually result in safer code? A new study from Clover Security suggests that the answer may depend less on the model itself and more on the information it receives. The",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T11:25:53+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/clover-security-co-founders-or-chen-alon-kollmann-office.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://www.techmeme.com/261207/p27#a261207p27",
@@ -755,7 +826,6 @@
     "description": "The NSA may soon decide who gets to use AI to probe encryption, and Google, OpenAI and Anthropic have already paused their work.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-07T07:44:18+00:00",
@@ -1240,6 +1310,17 @@
     "source_name": "ENGADGET.COM"
   },
   {
+    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
+    "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
+    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-07T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-7-december-2026",
     "title": "NYT Connections hints and answers for Monday, December 7 (game #1275)",
     "description": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
@@ -1259,17 +1340,6 @@
     ],
     "pub_date": "2026-12-07T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-7-december-2026",
-    "title": "Quordle hints and answers for Monday, December 7 (game #1778)",
-    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-07T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2205,74 +2275,5 @@
     "pub_date": "2026-12-06T15:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/p3Y6kSggEhbMZwas9JT8ZN-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2333487/when-keeping-old-printer-not-worth-it/",
-    "title": "Here's when keeping your old printer just isn't worth it anymore",
-    "description": "Sometimes, a quick fix will keep a printer's early retirement at bay - but it's also important to know when an old printer has outstayed its welcome.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T15:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/heres-when-keeping-your-old-printer-just-isnt-worth-it-anymore/l-intro-1796155707.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
-    "title": "FBI warns hackers are using AI agents against government and infrastructure",
-    "description": "Hackers are using autonomous AI tools against government, law enforcement and critical infrastructure organisations around the world, the FBI warned on Saturday. The tools automate every step, from the first scan of a target to data theft, the bureau said in a public service announcement. It said the campaigns have run since at least October.",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-06T14:52:37+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/fbi-headquarters-j-edgar-hoover-building-washington.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
-    "title": "Is your old Kindle still getting updates? Here's how to check",
-    "description": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon's dates and learn how to update over Wi-Fi or USB.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T14:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/is-your-old-kindle-still-getting-updates-heres-how-to-check/l-intro-1796217185.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470",
-    "title": "Here Are the Best Guesses About the Undisclosed Encryption Flaws Found by Anthropic and OpenAI",
-    "description": "Cutting through the vagueposting to figure out what the AI labs actually found.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T14:43:35+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/bowen-yang-kate-mckinnon-return-to-snl-cold-open-jensen-huang",
-    "title": "Bowen Yang and Kate McKinnon return to SNL in spoof of Jensen Huang hearing",
-    "description": "Former cast members Bowen Yang and Kate McKinnon returned to 'SNL' last night as Jensen Huang and Elizabeth Warren, respectfully.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-06T14:40:43+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/videos/02GQeXwZdIr0ir5xnrZP0Mb/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
-    "title": "AI labs told the NSA they could plausibly break encryption, Axios reports",
-    "description": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the summer with the NSA and the Center for AI Standards and Innovation (CAISI), Axios co-founder",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-06T14:40:07+00:00",
-    "image_url": "https://media.thenextweb.com/2026/09/padlock-icons-laptop-tablet-desk.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
