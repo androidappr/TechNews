@@ -1,9 +1,60 @@
 [
   {
+    "link": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch",
+    "title": "Meta’s Muse AI agent launches across the EU, two weeks after the UK",
+    "description": "Meta’s Muse personal AI agent is now available to people aged 18 and over in the EU, on iOS, Android, the web and WhatsApp. It launches with global and local connector partners, though Meta named none in Europe. It keeps the same approval prompts and privacy promises as in the US and UK. Meta has",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-07T17:11:09+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/muse-mascot-airport-suitcases-eu-flag-stickers.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+    "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+    "description": "Nvidia, Microsoft, and OpenAI are forming a consortium to make it easier to move data between AI agents from different companies, Bloomberg reported on 7 December. Notion, the productivity software maker, is also part of the group, according to Dina Bass’s report. The four companies are committing to wider support for new and existing standards",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-07T17:10:59+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/nvidia-logo-sign-building-exterior-trees.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/microsoft-warns-exchange-server-zero-day-now-being-exploited-in-cyberattacks-so-be-on-your-guard",
+    "title": "Microsoft warns Exchange Server zero-day now being exploited in cyberattacks, so be on your guard",
+    "description": "Microsoft says a patch is currently in the works, but mitigations are available.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-07T17:10:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/4UHfYZ86Y3TdJhyqxEcnRA-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
+    "title": "viktor.com raises $100M at a $2B valuation and launches Viktor Jobs",
+    "description": "viktor.com, the company behind the AI employee Viktor, has raised $100M at a $2B valuation. DST Global led the Series B round. The round closes ten months after Viktor launched, the company said in a statement on 7 December. Accel, Balderton, QuantumLight, European Tech Collective, Efficient VC, and Miro co-founder Andrey Khusid joined the round.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-07T17:01:21+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/viktor-com-co-founders-peter-albert-fryd-wiatrowski.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261207/p47#a261207p47",
     "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents (Dina Bass/Bloomberg)",
     "description": "Dina Bass / Bloomberg:\nNvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents  —  Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T17:00:50+00:00",
@@ -34,16 +85,28 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards",
-    "title": "Reddit is now using its age prediction tech globally",
-    "description": "Reddit is starting to roll out its age prediction tech globally to help ensure accounts are using age-appropriate features. The company has already started using age prediction tech in the EU, UK, Australia and Brazil, but it's now coming to the US and most other countries, spokesperson Sara Autio tells The Verge. As part of",
+    "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+    "title": "Reddit is now using age prediction globally",
+    "description": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account",
     "categories": [
       "Breaking News",
-      "Tech News"
+      "Cybersecurity & Privacy",
+      "Social & Media"
     ],
     "pub_date": "2026-12-07T17:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK115_Reddit_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/",
+    "title": "Reddit is expanding age verification and working on parental controls",
+    "description": "The company said the step would help it move to a logged-in only experience.",
+    "categories": [
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-07T17:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/reddit-is-expanding-age-verification-and-working-on-parental-controls/l-intro-1796419250.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.digitaltrends.com/contributor-content/short-form-video-is-reshaping-social-ad-feeds-small-shops-are-starting-to-catch-up/",
@@ -55,6 +118,19 @@
     "pub_date": "2026-12-07T16:58:52+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/short-form-video-social-ads-1350x810-1.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/kora-security-20m-seed-team8-striker-ai-security-teams",
+    "title": "Kora Security raises $20M to run AI agents for security teams",
+    "description": "Kora Security has emerged from stealth with a $20M seed round led by Team8 and Striker, with Nikesh Arora, Assaf Rappaport, Yotam Segev and Udi Mokady also investing. The five-month-old startup embeds engineers with customers to build, run and maintain AI security agents. Its performance figures come from unnamed customers. Kora Security, a Tel Aviv",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-07T16:56:40+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/kora-security-team-group-photo-stairs.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://mashable.com/science/nasa-roman-space-telescope-livestream-images",
@@ -397,17 +473,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-    "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-    "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
     "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
     "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
@@ -416,6 +481,17 @@
     ],
     "pub_date": "2026-12-07T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+    "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+    "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -1227,7 +1303,6 @@
     "title": "Latest nag prompt to upgrade from Windows 10 crosses all kinds of lines",
     "description": "'Want the ultimate Windows experience?' Yes I do, Microsoft, so please give me an OS that doesn't come with aggravating multi-screen prompts to upgrade.",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-07T13:04:55+00:00",
@@ -1529,6 +1604,17 @@
     "source_name": "TECHMEME.COM"
   },
   {
+    "link": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
+    "title": "The biggest game of the year is made up of the tiniest details",
+    "description": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-07T12:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XBOX-GTA-VI_6544ed.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
     "link": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
     "title": "How a Secret Longevity Project in Bhutan Fell Apart",
     "description": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
@@ -1539,17 +1625,6 @@
     "pub_date": "2026-12-07T12:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
-    "title": "The biggest game of the year is made up of the tiniest details",
-    "description": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-07T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XBOX-GTA-VI_6544ed.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://thenextweb.com/news/taiwan-us-ai-servers-china-transshipment",
@@ -1799,17 +1874,6 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
-    "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
-    "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
-    "description": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-07T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/best-portable-cd-player/",
     "title": "The Best Portable CD Players (2026)",
     "description": "Because it’s never been a better time to go analog.",
@@ -1830,6 +1894,17 @@
     ],
     "pub_date": "2026-12-07T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b161987351dff3df30c7a21/master/pass/WIRED-jensen-elena-lacey.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+    "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+    "description": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-07T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2252,73 +2327,6 @@
     ],
     "pub_date": "2026-12-07T09:00:48+00:00",
     "image_url": "http://www.techmeme.com/261207/i20.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
-    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-    "description": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T09:00:02+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spider-man-beyond-the-spider-verse.jpeg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-7-asus-zenscreen-2021-deal",
-    "title": "Act fast — Cyber Monday pricing is temporarily extended on this $100 portable monitor",
-    "description": "Give your WFH setup a serious upgrade with the ASUS ZenScreen 1080P Portable Monitor.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T09:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04y0v15E2mhJZhrHJPk4m8y/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/ai-toys-keep-dodging-ebay-and-amazon-bans-and-google-shopping-may-still-stock-them/",
-    "title": "AI toys keep dodging eBay and Amazon bans, and Google Shopping may still stock them",
-    "description": "eBay now bans AI toys for kids 16 and under and Amazon wants pre-approval, yet the NYT says many are still easy to buy. Here is the catch.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T08:59:21+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-toys.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techradar.com/vpn/vpn-services/adguard-vpn-has-just-made-mobile-privacy-automatic-and-faster-to-start",
-    "title": "AdGuard VPN has just made mobile privacy automatic — and faster to start",
-    "description": "AdGuard VPN 2.18 brings Tasker and MacroDroid automation to Android. iPhone users can skip account setup. Here's what you need to know.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T08:58:45+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/PpsvDkSBde935kq74ozEvW-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p19#a261207p19",
-    "title": "Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes (Greg Ip/Wall Street Journal)",
-    "description": "Greg Ip / Wall Street Journal:\nNvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes  —  Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T08:50:01+00:00",
-    "image_url": "http://www.techmeme.com/261207/i19.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p18#a261207p18",
-    "title": "Bloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2030 down from $1.27T to $754.8B amid financing, permitting, and construction challenges (Dina Bass/Bloomberg)",
-    "description": "Dina Bass / Bloomberg:\nBloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2030 down from $1.27T to $754.8B amid financing, permitting, and construction challenges  —  Neoclouds that supply artificial intelligence computing power to technology giants such as Microsoft Corp., Meta Platforms Inc …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T08:40:03+00:00",
-    "image_url": "http://www.techmeme.com/261207/i18.jpg",
     "source_name": "TECHMEME.COM"
   }
 ]
