@@ -1,5 +1,51 @@
 [
   {
+    "link": "https://gizmodo.com/elon-musk-says-maybe-monarchys-actually-underrated-2000849747",
+    "title": "Elon Musk Says ‘Maybe Monarchy’s Actually Underrated’",
+    "description": "\"It's starting to look better all the time,\" the billionaire said of monarchy.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-07T22:44:13+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Elon-Musk-Monarchy-1-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/fault-mode-coverage-production-incidents-line-coverage",
+    "title": "Fault-mode coverage: a better predictor of production incidents",
+    "description": "Two years into my time as Senior Staff Engineer leading mobile quality and tooling infrastructure at Varo Bank, I watched a release pass every gate we had. The Android suite was green, line coverage sat above 85%, and our engineering dashboard looked exactly the way it was supposed to look. Four days after that build",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T22:42:23+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/hand-holding-smartphone-lines-of-code-unsplash.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+    "description": "iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience.\n\n\n\nFor iPhone Duo users specifically, the update adds even more. Here’s everything iOS 27.3 adds for the iPhone Duo.\n\n\n\n\n\n\n\n9to5Mac is supported by Sony: Save over $100 on the Sony WH-1000XM4C, which offer premium sound quality, a foldable design, 27 hours of battery life, and more. Shop now!\n\n\n\n\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T22:36:36+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-05.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/",
+    "title": "The New York Times is buying Letterboxd for $330 million",
+    "description": "The New York Times confirmed today that it has reached an agreement to acquire the popular film discovery and social networking platform Letterboxd. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-07T22:32:16+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/letterboxd-logo-v-neg-rgb-1000px.png?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261207/p59#a261207p59",
     "title": "Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC)",
     "description": "Dan Mangan / CNBC:\nTranscript: Tim Teter said he told Jensen Huang “right away” of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned “quite a bit later”  —  Nvidia general counsel Tim Teter, in congressional testimony last week, contradicted CEO Jensen Huang's account …",
@@ -890,8 +936,7 @@
     "title": "I tried the viral ChatGPT selfie prompt that’s taken Reddit by storm",
     "description": "A viral ChatGPT prompt is encouraging people to ask their AI to take a selfie, so I decided to try it myself — and the results weren't quite what I was expecting.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-07T18:45:34+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/Vmq2hGorWDrdJsNqDqP8JR-1920-80.jpg",
@@ -902,7 +947,6 @@
     "title": "Nvidia hires Russell Reynolds to find its first chief compliance officer",
     "description": "Nvidia has hired Russell Reynolds Associates to find its first chief compliance officer, Bloomberg reports. The post, created on 30 November, reports to Jensen Huang and the board. A governance recruiter says candidates may doubt it will have real authority. Nvidia has hired the executive search firm Russell Reynolds Associates to find its first chief",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-07T18:40:38+00:00",
@@ -925,7 +969,6 @@
     "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
     "description": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-07T18:37:57+00:00",
@@ -1072,10 +1115,9 @@
   },
   {
     "link": "https://www.techmeme.com/261207/p51#a261207p51",
-    "title": "Have I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)",
-    "description": "Zack Whittaker / TechCrunch:\nHave I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations  —  A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.",
+    "title": "Have I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)",
+    "description": "Zack Whittaker / TechCrunch:\nHave I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations  —  A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T18:05:02+00:00",
@@ -1132,7 +1174,6 @@
     "title": "Had a memorable year? Google Photos Recap 2026 rolls out with your best moments",
     "description": "Google Photos Recap is rolling out on Android for 2026. Gemini gets a little quirky with your photos for fun stories and highlights.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T17:58:55+00:00",
@@ -1289,8 +1330,8 @@
   },
   {
     "link": "https://www.techmeme.com/261207/p49#a261207p49",
-    "title": "London-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A (John Reynolds/Tech.eu)",
-    "description": "John Reynolds / Tech.eu:\nLondon-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A  —  Arondite has won several contracts with the UK government.  —  UK AI defence startup Arondite, founded by a former British Army officer …",
+    "title": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital (John Reynolds/Tech.eu)",
+    "description": "John Reynolds / Tech.eu:\nLondon-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital  —  Arondite has won several contracts with the UK government.  —  UK AI defence startup Arondite, founded by a former British Army officer …",
     "categories": [
       "Tech News"
     ],
@@ -1405,8 +1446,8 @@
   },
   {
     "link": "https://www.techmeme.com/261207/p48#a261207p48",
-    "title": "Israel-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch)",
-    "description": "Lucas Ropek / TechCrunch:\nIsrael-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8  —  Cybersecurity is going through a rough patch.  In recent months, concerns have mounted over the potential weaponization of AI …",
+    "title": "Tel Aviv-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch)",
+    "description": "Lucas Ropek / TechCrunch:\nTel Aviv-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8  —  Cybersecurity is going through a rough patch.  In recent months, concerns have mounted over the potential weaponization of AI …",
     "categories": [
       "Tech News"
     ],
@@ -1763,10 +1804,9 @@
   },
   {
     "link": "https://www.techmeme.com/261207/p46#a261207p46",
-    "title": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China (Josh Boswell/CBS News)",
-    "description": "Josh Boswell / CBS News:\nChinese filings detail Nvidia's 2020 “secret agreement” with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China  —  Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controlled companies circumvent …",
+    "title": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with Beijing to secure Nvidia's Mellanox acquisition, including to \"keep supplying\" Nvidia GPUs to China (Josh Boswell/CBS News)",
+    "description": "Josh Boswell / CBS News:\nChinese filings detail Nvidia's 2020 “secret agreement” with Beijing to secure Nvidia's Mellanox acquisition, including to “keep supplying” Nvidia GPUs to China  —  Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controlled …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-07T16:40:02+00:00",
@@ -1800,7 +1840,6 @@
     "title": "Liberty Mutual investigates data breach after hackers claim to have stolen and leaked customer information",
     "description": "Hundreds of thousands of home photos allegedly leaked on the dark web before customers were notified - by the perpetrators.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-07T16:36:24+00:00",
@@ -2112,18 +2151,6 @@
     "source_name": "THEVERGE.COM"
   },
   {
-    "link": "https://www.engadget.com/2337865/the-new-york-times-company-is-buying-letterboxd-for-dollar330-million/",
-    "title": "The New York Times Company is buying Letterboxd for $330 million",
-    "description": "The social network for film fans will remain free to use.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T15:39:12+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/the-new-york-times-company-is-buying-letterboxd-for-330-million/l-intro-1796657898.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://mashable.com/tech/dec-7-jbl-quantum-gaming-headset-deal",
     "title": "Need a gift for a gamer? The JBL Quantum 100M2 headset is under $25 at Amazon",
     "description": "The JBL Quantum 100M2 wired gaming headset is down to $24.95 on Amazon. That's a 44% discount, or $20 in savings.",
@@ -2276,40 +2303,6 @@
     ],
     "pub_date": "2026-12-07T15:00:40+00:00",
     "image_url": "http://www.techmeme.com/261207/i42.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/nvidia-doj-probe-alice-huang",
-    "title": "Nvidia saga continues as DOJ reportedly opens probe into Alice Huang",
-    "description": "The Department of Justice has opened a probe into former Megaspeed executive Alice Huang.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T14:49:53+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05io0CIO6cPmMTc031H3oyW/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/home/energy-saving/can-you-really-get-free-electricity-on-christmas-day-the-new-octopus-and-edf-energy-schemes-explained-and-what-the-small-print-says",
-    "title": "‘Free’ electricity on Christmas Day —how Octopus Energy and EDF’s festive offers work",
-    "description": "When you need to book your time slots, when your account will be credited, and everything else you need to know.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T14:47:18+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/LnJetrTvveKQsMuBFqHfEM-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p41#a261207p41",
-    "title": "Nasdaq and NYSE Arca launch 23/5 trading, adding an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities (Tanaya Macheel/CNBC)",
-    "description": "Tanaya Macheel / CNBC:\nNasdaq and NYSE Arca launch 23/5 trading, adding an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities  —  Sunday marks a milestone for U.S. equity markets, as Nasdaq and NYSE Arca transition to 23/5 trading, accelerating the shift …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T14:45:00+00:00",
-    "image_url": "http://www.techmeme.com/261207/i41.jpg",
     "source_name": "TECHMEME.COM"
   }
 ]
