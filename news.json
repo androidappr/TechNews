@@ -1,5 +1,53 @@
 [
   {
+    "link": "https://gizmodo.com/denis-villeneuve-feels-privileged-to-have-completed-a-dune-trilogy-2000850076",
+    "title": "Denis Villeneuve Feels Privileged to Have Completed a ‘Dune’ Trilogy",
+    "description": "io9 spoke with the incredible director, who'll next helm a James Bond film starring Robert Pattinson.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T23:00:06+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Denis-Villeneuve-Dune-3-interview-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-08T22:54:27+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p54#a261208p54",
+    "title": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop)",
+    "description": "Greg Otto / CyberScoop:\nMicrosoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models  —  Learn more.  —  Microsoft's December Patch Tuesday addresses 1,329 vulnerabilities across its product lines …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T22:45:01+00:00",
+    "image_url": "http://www.techmeme.com/261208/i54.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/play-gta-6-on-a-samsung-tv-without-an-xbox/",
+    "title": "You Can Now Play GTA 6 on a Samsung TV Without an Xbox",
+    "description": "Xbox owners of GTA 6 are able to stream the game over Cloud Gaming.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T22:37:44+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2305181227.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
     "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
     "description": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which",
@@ -20,6 +68,17 @@
     "pub_date": "2026-12-08T22:35:08+00:00",
     "image_url": "http://www.techmeme.com/261208/i53.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/major-teamviewer-vulnerability-could-let-hackers-take-over-computers",
+    "title": "A major TeamViewer vulnerability could let hackers take over computers",
+    "description": "A critical exploit has been updated by TeamViewer which could have allowed attackers to access customers' computer networks.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T22:33:54+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/01g0hZ5RgphIyY4LBaKgKPn/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.techmeme.com/261208/p52#a261208p52",
@@ -291,7 +350,6 @@
     "title": "Google Fitbit Edge users are getting a bunch of new features for free",
     "description": "Automatic Bedtime Mode and new tactile button functionalities are just a couple of the new features.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T21:30:00+00:00",
@@ -837,6 +895,7 @@
     "title": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
     "description": "All you have to do to get this pink not-a-Porsche in 'GTA 6' is look at some stuff in your apartment.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T19:40:50+00:00",
@@ -1069,8 +1128,7 @@
     "title": "LeapXpert lets firms add AI agents to client chats on WhatsApp",
     "description": "LeapXpert, whose software records staff chats with clients on consumer messaging apps, has launched AI agents that can join those chats on WhatsApp and SMS. Each acts for a named employee under the firm’s approval rules, and every message is recorded. New MCP connectors bring the recorded chats into Claude and Microsoft Copilot. LeapXpert, a",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-08T19:01:28+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/leapxpert-communications-platform-4-0-glowing-blue-graphic.avif",
@@ -1136,7 +1194,6 @@
     "title": "A data center trade group set new standards for companies",
     "description": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-08T18:46:52+00:00",
@@ -2018,7 +2075,6 @@
     "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-08T17:00:38+00:00",
@@ -2030,8 +2086,7 @@
     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
     "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-08T17:00:00+00:00",
     "image_url": null,
@@ -2053,8 +2108,7 @@
     "title": "Google's Nano Banana 3 can generate transparent images",
     "description": "Google's AI-powered image generator now supports layers as well as transparent images.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-08T17:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/googles-nano-banana-3-can-generate-transparent-images/l-intro-1796748849.jpg",
@@ -2065,8 +2119,7 @@
     "title": "Google’s new Nano Banana 3 could be a Photoshop killer",
     "description": "Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-08T17:00:00+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/MOVE-ITEM.png",
@@ -2227,7 +2280,6 @@
     "title": "Your Fitbit Edge just got 4 new features – how to grab the update",
     "description": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T16:49:34+00:00",
@@ -2267,63 +2319,5 @@
     "pub_date": "2026-12-08T16:44:36+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/atom-computing-ac1000-quantum-computer.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-8-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
-    "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145",
-    "description": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon. Shop now for $145.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T16:44:07+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06y9E3iJbMa1cjyjw3vduFy/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/barcelona-manchester-city-champions-league-2026-live-stream-for-free",
-    "title": "How to watch Barcelona vs. Manchester City online for free",
-    "description": "How to watch Champions League for free. Live stream Barcelona vs. Manchester City in the Champions League for free.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T16:43:38+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01HrbPPXD5e4tnCqegkWx55/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
-    "title": "The Apple Watch Series 12 has returned to its lowest price to date",
-    "description": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-08T16:43:23+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage/",
-    "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
-    "description": "iOS 27.3 is launching soon with a new advantage for Apple’s Calendar app: many core functions can now be performed entirely via Siri.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T16:42:50+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-calendar-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/casetify-hello-kitty-y2k-collection-2-how-to-buy",
-    "title": "Casetifys Hello Kitty Y2K collection just added new charms, cases, and bling: Where to buy",
-    "description": "Casetify just expanded its Hello Kitty Y2K collection with new phone cases, charms, and other tech accessories. Here's where to buy them.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T16:42:36+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03SMrMUpij63qpPloRAcuuY/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
