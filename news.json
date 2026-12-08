@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.techmeme.com/261208/p26#a261208p26",
+    "title": "Israel-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its total funding to ~$40M (Meir Orbach/CTech)",
+    "description": "Meir Orbach / CTech:\nIsrael-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its total funding to ~$40M  —  The Israeli company uses computer vision and artificial intelligence to identify swimmers at risk and alert pool operators in real time.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T16:00:54+00:00",
+    "image_url": "http://www.techmeme.com/261208/i26.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
     "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
     "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
@@ -19,7 +31,6 @@
     "categories": [
       "AI & Machine Learning",
       "Breaking News",
-      "Business & Startups",
       "Software & Apps"
     ],
     "pub_date": "2026-12-08T16:00:00+00:00",
@@ -38,6 +49,18 @@
     "pub_date": "2026-12-08T16:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/apps-software/ai/nothings-new-earbuds-have-an-ai-super-mic-that-can-listen-to-your-conversations-to-create-a-record-of-what-was-actually-said",
+    "title": "Nothing's new earbuds have an AI 'super mic' that can listen to your conversations to create a record of 'what was actually said'",
+    "description": "Nothing has just revealed some new earbuds with built-in AI transcription features.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-08T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/CSqeZXfS5TM3wJT8yDeeJC-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
   },
   {
     "link": "https://gizmodo.com/nothing-ear-note-price-release-date-2000849852",
@@ -1236,7 +1259,7 @@
   {
     "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
     "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
-    "description": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent",
+    "description": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents, too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent",
     "categories": [
       "Social & Media"
     ],
@@ -1373,8 +1396,8 @@
   },
   {
     "link": "https://www.techmeme.com/261208/p14#a261208p14",
-    "title": "Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings (Timmy Shen/The Block)",
-    "description": "Timmy Shen / The Block:\nBitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings  —  The design would use a Merkle tree of Tapscript-like Scripts, with the SHRINCS signature scheme as a cornerstone and the P-521 elliptic curve as an option to ease adoption.",
+    "title": "Bitcoin developers propose a new post-quantum output type using a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to the NSA's warning (Timmy Shen/The Block)",
+    "description": "Timmy Shen / The Block:\nBitcoin developers propose a new post-quantum output type using a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to the NSA's warning  —  The design would use a Merkle tree of Tapscript-like Scripts, with the SHRINCS signature scheme as a cornerstone and the P-521 elliptic curve as an option to ease adoption.",
     "categories": [
       "Tech News"
     ],
@@ -1450,17 +1473,6 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
-    "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
-    "description": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b176c39beef23d29880dde6/master/pass/Review--Yoto-Player-and-Yoto-Mini-(4th-Gen).jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
     "title": "The Data Center Industry Promises It’s Going to Do Better",
     "description": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.",
@@ -1469,6 +1481,17 @@
     ],
     "pub_date": "2026-12-08T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b17e2a19a266a7cd6029eea/master/pass/data%20center%20do%20better.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
+    "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
+    "description": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b176c39beef23d29880dde6/master/pass/Review--Yoto-Player-and-Yoto-Mini-(4th-Gen).jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2074,50 +2097,6 @@
     "source_name": "TECHMEME.COM"
   },
   {
-    "link": "https://www.wired.com/story/home-depot-promo-code/",
-    "title": "Home Depot Promo Codes: 30% Off in December 2026",
-    "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/ulta-coupon/",
-    "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-    "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/lg-promo-code/",
-    "title": "LG Promo Code: 20% Off for December 2026",
-    "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/chewy-promo-code/",
-    "title": "Chewy Promo Codes: 50% Off December 2026",
-    "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/dell-coupon-code/",
     "title": "Dell Coupon Codes: 20% Off for December 2026",
     "description": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
@@ -2159,6 +2138,50 @@
     ],
     "pub_date": "2026-12-08T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/lg-promo-code/",
+    "title": "LG Promo Code: 20% Off for December 2026",
+    "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/home-depot-promo-code/",
+    "title": "Home Depot Promo Codes: 30% Off in December 2026",
+    "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/ulta-coupon/",
+    "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+    "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/chewy-promo-code/",
+    "title": "Chewy Promo Codes: 50% Off December 2026",
+    "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2282,27 +2305,5 @@
     "pub_date": "2026-12-08T05:00:00+00:00",
     "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
     "source_name": "SCIENCE.NASA.GOV"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/apples-managed-financing-could-make-iphones-easier-to-buy-with-one-big-string-attached/",
-    "title": "Apple’s Managed Financing could make iPhones easier to buy, with one big string attached",
-    "description": "Financing a new iPhone can now come with a surprising string attached. Apple has launched Managed Financing, which lets a participating reseller bring in an approved lender so you can buy an iPhone on payments. If you fall behind, your lender may restrict some features through Restricted Mode, which dims many of your apps until",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-08T04:50:38+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/iPhone-18-Pro-design-with-smudges-and-dirt.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p69#a261207p69",
-    "title": "Meta says it will no longer require government officials to sign NDAs for data center projects, joining Amazon and Microsoft, and has moved to end active NDAs (Eli Tan/New York Times)",
-    "description": "Eli Tan / New York Times:\nMeta says it will no longer require government officials to sign NDAs for data center projects, joining Amazon and Microsoft, and has moved to end active NDAs  —  Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T04:30:01+00:00",
-    "image_url": "http://www.techmeme.com/261207/i69.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
