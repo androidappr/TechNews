@@ -1,5 +1,66 @@
 [
   {
+    "link": "https://www.techradar.com/seasonal-sales/argos-launches-its-christmas-sale-with-daily-deals-at-record-low-prices-get-up-to-50-percent-off-tech-toys-appliances-homewares-and-more",
+    "title": "Argos launches its Christmas sale with daily deals at record-low prices — get up to 50% off tech, toys, appliances, homewares, and more",
+    "description": "The Argos Christmas sale is now live, featuring savings of up to 50% on tech, appliances, toys, homewares, and more, so I've picked 12 of the best deals — and will share its limited-time daily deals at record-low prices.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T17:37:08+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/jHm5sq5hkrQKYbbUXnZxuk-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+    "description": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events with an exclusive, one-week streaming window on Twitch and Prime Video. With more than",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T17:36:25+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p34#a261208p34",
+    "title": "Formal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z (Julie Bort/TechCrunch)",
+    "description": "Julie Bort / TechCrunch:\nFormal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z  —  At age 16, Mokhtar Bacha met Ethereum co-founder Joseph Lubin.  By 17, Lubin hired the self-taught French teen developer to work at his blockchain startup ConsenSys.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T17:35:02+00:00",
+    "image_url": "http://www.techmeme.com/261208/i34.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/tech/safari-adaptive-dark-mode-ios-27-3/",
+    "title": "Safari is finally getting Adaptive Dark Mode in iOS 27.3 – how to try it",
+    "description": "Apple is finally solving a longstanding Dark Mode pain point. Here’s how to try it, and what it means for your website.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T17:32:13+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-Three-cool-new-AI-features-that-iOS-27-brings-to-Safari-and-how-I-use-them.jpg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/formal-35m-series-a-a16z-ai-agent-access-controls",
+    "title": "Formal raises $35M from a16z to limit what AI agents can access",
+    "description": "Formal has raised a $35M Series A led by Andreessen Horowitz, with Thrive Capital, Y Combinator and Definition Capital. Its network proxy sits between agents and company systems and applies security rules to every request. Customers include Cursor, Notion, Asana and Mercury. Formal, a San Francisco startup that controls what AI agents can reach inside",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-08T17:31:30+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/ai-orange-neon-sign-dark-circuit-wall.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://mashable.com/life/kai-cenat-amazon-deal-twitch-prime-video-marvel",
     "title": "Kai Cenat is taking over Amazon — and it could be worth $125 million",
     "description": "Kai Cenat signed a multiyear Amazon deal reportedly worth up to $125 million. Here's what it means for his Twitch streams, YouTube videos, and Prime Video projects.",
@@ -10,6 +71,19 @@
     "pub_date": "2026-12-08T17:28:21+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/01AxOc7TB9u8s8d8NNvfgKv/hero-image.jpg",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-nano-banana-3-image-model-layers-object-editing",
+    "title": "Google’s Nano Banana 3 lets you edit one object without touching the rest",
+    "description": "Google released Nano Banana 3 on Tuesday, the third generation of its AI image model. Users can now pick out a single object in an image and edit only that. The rest of the scene stays untouched. Google calls it its best and most precise image model yet in its announcement. The model identifies the",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-08T17:28:21+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/google-nano-banana-3-woven-rugs-header.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
@@ -259,7 +333,7 @@
   },
   {
     "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-    "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
     "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
     "categories": [
       "AI & Machine Learning",
@@ -1648,7 +1722,6 @@
     "description": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Government & Policy"
     ],
     "pub_date": "2026-12-08T13:35:49+00:00",
@@ -2004,17 +2077,6 @@
     "source_name": "THEVERGE.COM"
   },
   {
-    "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
-    "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
-    "description": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents, too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-08T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
     "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
     "description": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
@@ -2024,6 +2086,17 @@
     "pub_date": "2026-12-08T12:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b17f08998b03b48c9201bc1/master/pass/120826_MrBeast-Captivity.jpg",
     "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+    "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
+    "description": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents, too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent",
+    "categories": [
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-08T12:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://mashable.com/entertainment/jon-stewart-jensen-huang-senate-hearing-recap",
@@ -2273,74 +2346,6 @@
     ],
     "pub_date": "2026-12-08T10:59:15+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/01AAkYVZqdUdRZucyEV9d9r/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/inde-navarrette-bbc-radio-unpopular-opinion",
-    "title": "Inde Navarrette responds to unpopular opinions from BBC radio callers",
-    "description": "Inde Navarrette appeared on BBC Radio One's \"Unpopular Opinion\" with host Greg James.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T10:51:31+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/videos/00rOIFTuYKJT8yabBr02kyL/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261208/p12#a261208p12",
-    "title": "White Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation (Isabella Ward/Wired)",
-    "description": "Isabella Ward / Wired:\nWhite Circle, which is developing an independent AI supervisory layer to red-team target models, raised a $60M Series A led by DST Global at a $500M valuation  —  Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing.  He thinks his company White Circle offers an alternative.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T10:50:53+00:00",
-    "image_url": "http://www.techmeme.com/261208/i12.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/apples-answer-to-googles-circle-to-search-is-getting-a-lot-easier-to-use-on-the-ipad/",
-    "title": "Apple’s answer to Google’s Circle to Search is getting a lot easier to use on the iPad",
-    "description": "Apple is making Visual Intelligence easier to access on the iPad with a new Apple Pencil gesture that brings Circle to Search-style functionality to iPadOS 27.3 without requiring a screenshot.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-08T10:50:47+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/Apple-Pencil-Pro.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/new-playstation-portal-update-adds-updated-touch-controls-cloud-streaming-on-child-accounts-and-more-making-the-device-more-accessible-and-convenient-for-players-and-families",
-    "title": "New PlayStation Portal update adds updated touch controls, Cloud Streaming on child accounts, and more, making the device ‘more accessible and convenient for players and families’",
-    "description": "Sony has released a major PlayStation Portal software update to make the handheld device more accessible by adding a host of new features and improvements.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-08T10:45:18+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/QgLSQ5tvC9ckwJTvWxnSoM-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
-    "title": "EU names AWS and Azure its first cloud gatekeepers under the DMA",
-    "description": "Brussels has made Amazon Web Services and Microsoft Azure the first cloud services to be designated gatekeepers under the Digital Markets Act, bringing cloud computing inside the EU’s toughest tech rulebook for the first time. The European Commission’s decision on Tuesday gives both companies six months to comply. Tuesday’s designations confirm the preliminary view Brussels",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T10:45:00+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/eu-flags-berlaymont-building-brussels.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-8-2026",
-    "title": "Krillion answers today: One in a Krillion questions, answers for Dec. 8, 2026",
-    "description": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T10:43:30+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01ttD2FLMl83H0IBA65ik1L/hero-image.jpg",
     "source_name": "MASHABLE.COM"
   }
 ]
