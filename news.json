@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/08/apple-tv-new-screensavers-tvos-27-3/",
+    "title": "Apple TV finally adds screensavers that were first teased more than two years ago",
+    "description": "Just before the end of the year, Apple is adding new screensaver features to the Apple TV. As seen in the RC beta released yesterday, tvOS 27.3 will add some new screensaver options.\n\n\n\nMost significantly, the Aerials screensaver now features an entirely new category called ‘TV & Movies’, featuring shots from Apple original series including Foundation, Prehistoric Planet and Ted Lasso …\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T11:28:10+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-new-aerials.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p14#a261208p14",
+    "title": "Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings (Timmy Shen/The Block)",
+    "description": "Timmy Shen / The Block:\nBitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings  —  The design would use a Merkle tree of Tapscript-like Scripts, with the SHRINCS signature scheme as a cornerstone and the P-521 elliptic curve as an option to ease adoption.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T11:20:53+00:00",
+    "image_url": "http://www.techmeme.com/261208/i14.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/why-ai-agents-need-to-understand-how-work-gets-done",
+    "title": "Why AI agents need to understand how work gets done",
+    "description": "AI agents need more than technical capability to succeed; they must understand workflows, dependencies and business rules.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T11:14:16+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Thi6y93AMWrCXJAEiHDQbL-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/australia-post-data-breach-5-million-customers",
+    "title": "Australia Post says hack exposed data of five million customers",
+    "description": "Australia Post has begun contacting around five million customers whose personal data was exposed in a cyber security incident, together with 335,000 past and present employees. The government-owned postal operator identified the breach on Friday, 4 December, and says it has been contained, with no impact on its operations, products, or services. The company runs",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-08T11:13:20+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/australia-post-truck-west-gate-bridge.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261208/p13#a261208p13",
     "title": "Survey: 15% of Americans report getting news from AI chatbots at least sometimes, up from 9% in 2025; only 1% identify chatbots as their preferred news source (Joanne Haner/Pew Research Center)",
     "description": "Joanne Haner / Pew Research Center:\nSurvey: 15% of Americans report getting news from AI chatbots at least sometimes, up from 9% in 2025; only 1% identify chatbots as their preferred news source  —  Americans have become more likely to use artificial intelligence (AI) chatbots, and the share who say they get news this way has also risen …",
@@ -68,6 +113,42 @@
     "pub_date": "2026-12-08T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b17e2a19a266a7cd6029eea/master/pass/data%20center%20do%20better.jpg",
     "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/08/apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-to-run-it/",
+    "title": "Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT",
+    "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\nIn this episode of Apple @ Work, Apu Pavithran, founder and CEO of Hexnode, joins the show to talk about HexCon26, the launch of Hexnode Synapse, how much IT should trust AI agents to act on their own, which tasks still need a human in the loop, and how to set guardrails without drowning in approval fatigue.\n\n\n\n\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T11:00:00+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.cnet.com/news/social-media/pinterest-ai-creativity-trends-2026/",
+    "title": "Pinterest Is Pushing for More Offline Creativity, Even if Inspiration Comes From AI",
+    "description": "Pinterest is a microcosm of the internet: It reports high user interest in offline experiences while struggling to address AI on its platform.",
+    "categories": [
+      "Breaking News",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-08T11:00:00+00:00",
+    "image_url": null,
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/amazon-delivery-robots-austin",
+    "title": "Amazon is rolling out delivery robots that can navigate stairs",
+    "description": "Adaptable, legged robots are hitting the streets in Austin with your Amazon packages.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T10:59:15+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/01AAkYVZqdUdRZucyEV9d9r/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://mashable.com/life/inde-navarrette-bbc-radio-unpopular-opinion",
@@ -597,6 +678,7 @@
     "title": "Amazon says it is testing stair-climbing, four-wheeled delivery robots in Austin from Rivr, a Zurich-based autonomous robotics startup it acquired in March (Todd Bishop/GeekWire)",
     "description": "Todd Bishop / GeekWire:\nAmazon says it is testing stair-climbing, four-wheeled delivery robots in Austin from Rivr, a Zurich-based autonomous robotics startup it acquired in March  —  Amazon's newest delivery helper has four legs, wheels and, for now, a human chaperone.  —  The company confirmed Monday afternoon …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T07:05:43+00:00",
@@ -650,25 +732,58 @@
     "source_name": "TECHMEME.COM"
   },
   {
-    "link": "https://www.wired.com/story/wayfair-promo-code/",
-    "title": "Wayfair Coupons: Up to 80% Off December 2026",
-    "description": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+    "link": "https://www.wired.com/story/home-depot-promo-code/",
+    "title": "Home Depot Promo Codes: 30% Off in December 2026",
+    "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
     "categories": [
       "Tech News"
     ],
     "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b969468ebbf8f0cbc7d/master/pass/WIRED-Coupons-R2_5.png",
+    "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/nordvpn-coupon/",
-    "title": "NordVPN Coupons: 75% Off + 3 Months Free",
-    "description": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+    "link": "https://www.wired.com/story/ulta-coupon/",
+    "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+    "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
     "categories": [
       "Tech News"
     ],
     "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "image_url": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/lg-promo-code/",
+    "title": "LG Promo Code: 20% Off for December 2026",
+    "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/chewy-promo-code/",
+    "title": "Chewy Promo Codes: 50% Off December 2026",
+    "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/dell-coupon-code/",
+    "title": "Dell Coupon Codes: 20% Off for December 2026",
+    "description": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -705,25 +820,25 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/ulta-coupon/",
-    "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-    "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+    "link": "https://www.wired.com/story/wayfair-promo-code/",
+    "title": "Wayfair Coupons: Up to 80% Off December 2026",
+    "description": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
     "categories": [
       "Tech News"
     ],
     "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+    "image_url": "https://media.wired.com/photos/67b63b969468ebbf8f0cbc7d/master/pass/WIRED-Coupons-R2_5.png",
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/home-depot-promo-code/",
-    "title": "Home Depot Promo Codes: 30% Off in December 2026",
-    "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+    "link": "https://www.wired.com/story/nordvpn-coupon/",
+    "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+    "description": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
     "categories": [
       "Tech News"
     ],
     "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -735,39 +850,6 @@
     ],
     "pub_date": "2026-12-08T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/lg-promo-code/",
-    "title": "LG Promo Code: 20% Off for December 2026",
-    "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/dell-coupon-code/",
-    "title": "Dell Coupon Codes: 20% Off for December 2026",
-    "description": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/chewy-promo-code/",
-    "title": "Chewy Promo Codes: 50% Off December 2026",
-    "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -1237,17 +1319,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-8-december-2026",
-    "title": "Quordle hints and answers for Tuesday, December 8 (game #1779)",
-    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-08T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-8-december-2026",
     "title": "NYT Connections hints and answers for Tuesday, December 8 (game #1276)",
     "description": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
@@ -1256,6 +1327,17 @@
     ],
     "pub_date": "2026-12-08T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/RCGfdf3yhQ9W3MHbTRT6yk-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-8-december-2026",
+    "title": "Quordle hints and answers for Tuesday, December 8 (game #1779)",
+    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-08T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2168,84 +2250,5 @@
     "pub_date": "2026-12-07T19:45:40+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/NSA-Encryption-1280x831.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
-    "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
-    "description": "The DOJ kept the full details of its deal with TikTok under wraps—even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.",
-    "categories": [
-      "Cybersecurity & Privacy",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-07T19:39:53+00:00",
-    "image_url": "https://media.wired.com/photos/6b16d4a893c850be093b13ec/master/pass/GettyImages-2306564296.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/",
-    "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
-    "description": "iOS 27.3’s RC (release candidate) debuted today, and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T19:38:49+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/home-theater/ai-generated-music-missing-labels-spotify-apple-music/",
-    "title": "AI-generated music is still being hosted on Spotify, Apple Music, and YouTube without proper labels",
-    "description": "AI slop has become a massive headache for the music industry. Record labels are fighting AI companies over copyrighted music, synthetic artists are making their way onto the charts, and streaming platforms are being flooded with songs that didn’t require a human musician. YouTube and Tidal have already announced tough measures against the growing mess.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-07T19:36:37+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/TDM-Neo-Review-being-worn.jpeg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/life/ishowspeed-balun-speedy-01-shoes-where-to-buy",
-    "title": "IShowSpeed shoes: See the Balun Speedy 01, how to get your own pair",
-    "description": "IShowSpeed's Balun Speedy 01 costs $59.99. See the foam slip-on's colors, where it’s going on sale first, and how to get U.S. release updates.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T19:30:32+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00PtVT2VnnMlejZnmUB3e6g/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2335305/buying-used-gpu-what-to-look-for/",
-    "title": "Buying a used GPU? Here's what you should look out for",
-    "description": "Looking to save money on a high-end graphics card? Learn how to spot fake chipsets, check for warranty coverage and avoid heat-damaged GPUs.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-07T19:30:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/buying-a-used-gpu-heres-what-you-should-look-out-for/l-intro-1794825123.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/florida-pension-sells-3-4b-stocks-ai-concentration-risk",
-    "title": "Florida’s pension sells $3.4B of stocks over AI concentration fears",
-    "description": "Florida’s $233B state pension fund sold $3.4B of stocks at the end of October, cutting its global equity holdings by 2%, over worries about its exposure to a few AI companies. Its director says the move shielded the fund from the post-midterm AI sell-off. US public pensions hold at least $578B in AI-related companies. Florida’s",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-07T19:26:19+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261207/p54#a261207p54",
-    "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)",
-    "description": "Minxiao Chang / South China Morning Post:\nMiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption  —  MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-07T19:15:01+00:00",
-    "image_url": "http://www.techmeme.com/261207/i54.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
