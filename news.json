@@ -1,5 +1,89 @@
 [
   {
+    "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+    "title": "Just how shady is Trump’s Nvidia stock?",
+    "description": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a",
+    "categories": [
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-09T21:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/hackers-use-ai-to-target-apereo-cas-single-sign-on-solution",
+    "title": "Hackers use AI to target Apereo CAS single sign-on solution",
+    "description": "The attack was likely done by Turkish IAB threat actors leveraging an undocumented injection vulnerability.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-09T21:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/JpXukHGqkZ8gapEzDQNqRW-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/how-to-optimizing-your-snapdragon-pc-for-ai/",
+    "title": "From waiting 15 minutes to 1: How to optimize your Snapdragon PC for AI",
+    "description": "It changes your workflow from \"go ahead and make a sandwich\" to \"hang on just a sec.\"",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-09T20:53:32+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/HP-omnobook-ultra-ob5-04-display-oled.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-09T20:53:13+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+    "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+    "description": "In one exchange, the chatbot generated a story chronicling the aftermath of a mall shooting.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T20:51:33+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/l-intro-1796849440.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://gizmodo.com/toba-unleashed-the-biggest-eruption-in-2-5-million-years-it-has-enough-magma-for-another-big-one-2000850868",
+    "title": "Toba Unleashed the Biggest Eruption in 2.5 Million Years. It Has Enough Magma for Another Big One",
+    "description": "A new way of measuring the volume of magma beneath a volcano reveals that the Toba supervolcano still has fuel for eruptions.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T20:50:11+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Toba-supervolcano-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261209/p44#a261209p44",
+    "title": "Sources: at a December 2 briefing, Anthropic said cracking ECC would cost hundreds of millions to billions and China was likely close to finding ECC weaknesses (New York Times)",
+    "description": "New York Times:\nSources: at a December 2 briefing, Anthropic said cracking ECC would cost hundreds of millions to billions and China was likely close to finding ECC weaknesses  —  Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T20:50:02+00:00",
+    "image_url": "http://www.techmeme.com/261209/i44.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://gizmodo.com/the-spaceballs-2-teaser-may-be-funnier-than-the-trailer-itself-2000850973",
     "title": "The ‘Spaceballs 2’ Teaser May Be Funnier Than the Trailer Itself",
     "description": "'Spaceballs: The New One' didn't just spoof 'Dune: Part Three,' it did an epic 'Avengers: Doomsday' spoof too.",
@@ -1340,7 +1424,6 @@
     "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-09T17:00:00+00:00",
@@ -1352,7 +1435,6 @@
     "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
     "description": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here’s everything that’s new and improved.",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-09T17:00:00+00:00",
@@ -1376,7 +1458,6 @@
     "title": "Apple releases beautiful new wallpaper for iPhone and Mac, download here",
     "description": "Apple periodically releases new iPhone wallpapers to celebrate an Apple Store opening or another special occasion, and today the latest wallpaper has arrived.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T16:59:29+00:00",
@@ -1413,7 +1494,6 @@
     "title": "Record-Breaking 16-Foot Great White Tagged Off North Carolina—and He’s Still Growing",
     "description": "Magnus is the largest male white shark tagged in the western North Atlantic.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T16:55:34+00:00",
@@ -1425,8 +1505,7 @@
     "title": "Google’s new AI image generator is getting a kicking on Reddit",
     "description": "A lot of users on Reddit don't seem to like the new Nano Banana 3 — so I decided to test it against ChatGPT to see which comes out on top.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-09T16:53:10+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/hX2uDFV5Uyn7RhSCAgz6BA-1920-80.jpg",
@@ -1437,7 +1516,6 @@
     "title": "Meta Is Blanketing the Earth (and Your Car) With Muse",
     "description": "Meta's Muse AI agent now has an official Apple CarPlay app, in case you were getting lonely in your vehicle.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-09T16:50:17+00:00",
@@ -2262,83 +2340,5 @@
     "pub_date": "2026-12-09T14:26:55+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/the-wanted-man-hugh-laurie.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261209/p30#a261209p30",
-    "title": "Rivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028 (Andrew J. Hawkins/The Verge)",
-    "description": "Andrew J. Hawkins / The Verge:\nRivian unveils the D2, a purpose-built robotaxi based on its R2 SUV, and plans to deploy 10K on Uber's network, starting in San Francisco and Miami in 2028  —  Based on the mid-sized R2 SUV, the driverless vehicle ditches gloveboxes, adds self-closing doors, and launches in San Francisco and Miami in 2028.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T14:25:01+00:00",
-    "image_url": "http://www.techmeme.com/261209/i30.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/roundup/best-dating-apps-for-lesbians",
-    "title": "Need a New Years date? Check out the best dating apps for LGBTQ women.",
-    "description": "Looking for love, friends, or casual fun? We've curated a list of the best dating apps for lesbians, from HER to Hinge.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T14:18:59+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/roundups/05OeYFtDK5qi44fkvKr0KKO/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers",
-    "title": "Draft EU law would ban AI brain monitoring at work, with safety carve-outs",
-    "description": "The EU’s first direct move against AI in the workplace will reach as far as workers’ brains. Drafts of the European Commission’s Quality Jobs Act would ban employers from running AI on workers’ brain data, Politico reported, with carve-outs that could still allow monitoring for fatigue, though not for productivity. The bill is due on",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-09T14:18:31+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/european-commission-logo-eu-flag-sign-building-wall.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
-    "title": "Vevo is shutting down",
-    "description": "Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard. In a press release viewed by the outlet, Vevo says the company will end its sales and video operations by March 30th, 2027, but its videos will remain on YouTube. Vevo",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T14:15:53+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-124227618.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/sonic-the-hedgehog-4-runs-through-time-in-first-trailer-2000850249",
-    "title": "‘Sonic the Hedgehog 4’ Runs Through Time in First Trailer",
-    "description": "Sega's mascot and friends return to theaters once more with March's 'Sonic the Hedgehog 4.'",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T14:11:58+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/sonic-4-hed-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261209/p29#a261209p29",
-    "title": "Amazon Bee Eclipse review: the $100 AI notetaker offers good advice from everyday conversations but deletes audio for privacy, limiting its usefulness at work (Natalie Lung/Bloomberg)",
-    "description": "Natalie Lung / Bloomberg:\nAmazon Bee Eclipse review: the $100 AI notetaker offers good advice from everyday conversations but deletes audio for privacy, limiting its usefulness at work  —  The Bee Eclipse offers surprisingly insightful advice based on everyday conversations, but its inability to save the original audio limits its usefulness at work.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T14:10:00+00:00",
-    "image_url": "http://www.techmeme.com/261209/i29.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
-    "title": "Spotify added a new catalog of unlimited audiobooks",
-    "description": "Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles that don't count towards their monthly allotment, according to USA Today. Spotify's Premium Individual, Premium Duo, and Premium Family",
-    "categories": [
-      "Breaking News",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-09T14:09:16+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK088_VRG_Illo_N_Barclay_1_spotify.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
