@@ -1,5 +1,66 @@
 [
   {
+    "link": "https://www.techradar.com/tech/which-emerging-technology-do-you-want-to-know-more-about-from-flying-taxis-to-humanoid-robots-tell-us-whats-piquing-your-curiosity",
+    "title": "Flying taxis or humanoid robots? Tell us what emerging tech you're curious about",
+    "description": "Heard about an emerging technology you'd like to understand better? Let us know and we'll investigate.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T17:42:47+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/fu8cUEUFETes62KMRghnoP-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261209/p39#a261209p39",
+    "title": "Polymarket sues Utah, arguing that banning prediction markets violates the First Amendment because it is a marketplace of ideas and operates as a \"publisher\" (Kate Knibbs/Wired)",
+    "description": "Kate Knibbs / Wired:\nPolymarket sues Utah, arguing that banning prediction markets violates the First Amendment because it is a marketplace of ideas and operates as a “publisher”  —  The prediction market has launched a First Amendment legal challenge to Utah's attempted ban, claiming that it's a free speech issue for traders.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T17:40:01+00:00",
+    "image_url": "http://www.techmeme.com/261209/i39.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-09T17:34:17+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+    "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+    "description": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T17:33:54+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation",
+    "title": "OpenAI says its AI agents cut a Mazda SUV’s drag by 9.3% in simulation",
+    "description": "OpenAI says teams of AI agents reshaped a 2017 Mazda CX-5 for an estimated 9.3% less drag in simulation. An earlier nose redesign by its Astra model raised total drag once Mazda simulated the whole car. Astra also designed a crash part that absorbed nearly twice the energy in simulation. OpenAI has not said whether",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-09T17:31:34+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://mashable.com/life/dec-9-target-bravo-collection-presale-how-to-buy",
     "title": "Bravoholics, assemble! How to shop Targets exclusive Bravo collection presale",
     "description": "As of Dec. 9, here's how to shop Target's exclusive Bravo collection presale.",
@@ -1298,37 +1359,13 @@
   {
     "link": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
     "title": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
-    "description": "Next year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected left turns - without explicit driver inputs. In addition to point-to-point,",
+    "description": "This year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected left turns - without explicit driver inputs. In addition to point-to-point,",
     "categories": [
       "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T14:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/P2P-Static-Hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
-    "title": "Great, now OLED owners have to worry about edge rot, too",
-    "description": "TV experts - myself included - have long recommended OLED TVs for anyone looking to get the best picture quality. OLEDs deliver spectacular contrast, excellent color accuracy, and wide viewing angles, are usually wafer thin, and have fast pixel response times. But they're also susceptible to burn-in - where static onscreen elements of a picture",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-09T14:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/edge-rot-featured-1.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-    "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-    "description": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles. Rivian describes the D2 as a vehicle",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T14:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/261207_JEFF-OGDEN_AI-DAY-UBER-D2_L1030744-FINAL.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
   },
   {
@@ -1367,6 +1404,30 @@
     "pub_date": "2026-12-09T14:00:00+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Static-4_1-V5.png",
     "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
+    "title": "Great, now OLED owners have to worry about edge rot, too",
+    "description": "TV experts - myself included - have long recommended OLED TVs for anyone looking to get the best picture quality. OLEDs deliver spectacular contrast, excellent color accuracy, and wide viewing angles, are usually wafer thin, and have fast pixel response times. But they're also susceptible to burn-in - where static onscreen elements of a picture",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-09T14:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/edge-rot-featured-1.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+    "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+    "description": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles. Rivian describes the D2 as a vehicle",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T14:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/261207_JEFF-OGDEN_AI-DAY-UBER-D2_L1030744-FINAL.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://mashable.com/entertainment/real-betis-como-champions-league-2026-live-stream-for-free",
@@ -1440,7 +1501,6 @@
     "title": "Early-stage deep tech valuations in Europe rise more than 50% in a year",
     "description": "Median valuations of early-stage European deep tech hardware startups have risen by more than 50% in a year. Investors also expect much more from them by Series A. The Deep Tech Hardware Napkin 2026 came out on Monday from Munich-based First Momentum Ventures. It puts the rise at 63% at pre-seed, 54% at seed and",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T13:44:10+00:00",
@@ -1463,7 +1523,6 @@
     "title": "New South Wales becomes the third Australian state to ban smart glasses in schools",
     "description": "New South Wales will bar smart glasses from its public schools, making it the third Australian state to move against the devices over covert filming. The ban starts with Term 1 of 2027 and covers school grounds along with every school event. “Smart glasses are a covert surveillance risk which goes to the heart of",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T13:34:59+00:00",
@@ -2265,62 +2324,5 @@
     "pub_date": "2026-12-09T10:51:14+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/o9VbMcWNLn4tLzNtEQodM6-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/wds-new-trackflex-hard-drives-unlock-up-to-25-more-storage-capacity-with-a-single-command-letting-ai-data-centers-switch-from-cmr-to-ultrasmr-without-adding-power-or-racks",
-    "title": "WD's new TrackFlex hard drives unlock up to 25% more storage capacity with a single command — letting AI data centers switch from CMR to UltraSMR without increasing power or space requirements",
-    "description": "WD introduces TrackFlex, allowing AI data centers to switch hard drive recording methods with one command and unlock up to 25% more capacity.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T10:49:28+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/tjKhfUBZM6gcnfXUpcmCW5-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/insta360-wants-you-to-stop-taking-selfies-with-your-phones-front-camera/",
-    "title": "Insta360 wants you to stop taking selfies with your phone’s front camera",
-    "description": "Insta360's new Snap Inspo Remote Bundle lets smartphone users take selfies with their rear cameras, offering a secondary touchscreen, adjustable lighting, and a detachable Bluetooth remote for taking photos from a distance.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T10:46:37+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Insta360-Snap-1.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-9-dji-osmo-pocket-3-bundle-deal",
-    "title": "The DJI Osmo Pocket 3 Creator Combo has dropped to a new low — save $163 at Amazon",
-    "description": "Get the best DJI deal. Save 26% on the DJI Osmo Pocket 3 Creator Combo at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T10:45:46+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04N1gBBa63vK1BFJOqua5Hu/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261209/p16#a261209p16",
-    "title": "AI lab and NSA cryptography concerns are legitimate, but restrictions could be catastrophic for public research and would help the NSA achieve a long-held goal (Paul Grubbs/University of Michigan)",
-    "description": "Paul Grubbs / University of Michigan:\nAI lab and NSA cryptography concerns are legitimate, but restrictions could be catastrophic for public research and would help the NSA achieve a long-held goal  —  Large language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T10:45:01+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-9-hotdot-hand-warmers-deal",
-    "title": "The perfect stocking stuffer just went on sale: Save $8.01 on Hotdot rechargeable hand warmers",
-    "description": "Find the best stocking stuffer on sale. Save 31% on the Hotdot Rechargeable Hand Warmers at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T10:44:23+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00WWbyjicPouOMgAKP1iIEw/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
