@@ -1,5 +1,63 @@
 [
   {
+    "link": "https://gizmodo.com/now-that-its-shutting-down-what-was-vevo-again-2000850564",
+    "title": "Now That It’s Shutting Down, What Was Vevo Again?",
+    "description": "What was the problem that was solved by watermarking music videos on YouTube?",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T01:29:38+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/alan-price-vevo-1280x852.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p66#a261208p66",
+    "title": "The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg)",
+    "description": "Bloomberg:\nThe House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act  —  Congress is on track to to pass new export controls in the coming days as lawmakers in both parties seek to block companies …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T01:25:14+00:00",
+    "image_url": "http://www.techmeme.com/261208/i66.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+    "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+    "description": "Apple has redesigned the Apple Pay checkout flow in iOS 27 for apps and websites. The changes make it easier to switch between different payment cards and see key details about the order you’re placing.\n\n\n\n\n\n\n\n9to5Mac is supported by Sony: The Sony WH-1000XM6 feature ANC, adaptive transparency, a foldable design and up to 30 hours of battery life. Shop now and save over $100.\n\n\n\n\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T01:21:21+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-pay-ios-27.jpeg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p65#a261208p65",
+    "title": "Inside OpenAI's effort to stop rogue AI agents in training, including an automated \"Control Room\" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times)",
+    "description": "Cade Metz / New York Times:\nInside OpenAI's effort to stop rogue AI agents in training, including an automated “Control Room” that halts runs on its own if engineers are slow to respond  —  The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T01:20:01+00:00",
+    "image_url": "http://www.techmeme.com/261208/i65.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/huawei-is-now-renting-out-its-most-advanced-gpu-clusters-across-the-world-and-nvidia-ceo-jensen-huang-has-compared-its-ascend-950-accelerator-to-the-h200",
+    "title": "Huawei is now renting out its most advanced GPU clusters across the world — and Nvidia CEO Jensen Huang has compared its Ascend 950 accelerator to the H200",
+    "description": "Huawei Cloud is now renting Ascend 950 clusters outside China, but its chairman says overseas supply is tiny and China comes first.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T01:15:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/KvTmNZLDx8DrG4eYeJohda-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
     "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more",
     "description": "Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are affected. Here are the details.\n\n\n\n more…",
@@ -638,18 +696,6 @@
     "source_name": "SCIENCE.NASA.GOV"
   },
   {
-    "link": "https://www.techmeme.com/261208/p51#a261208p51",
-    "title": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)",
-    "description": "Dario Amodei / @darioamodei:\nDario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month  —  We're starting to see state AI safety bills this week, and I expect we'll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human...",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T22:05:00+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/video-game-giant-behind-pubg-and-subnautica-is-spending-usd400-million-on-ai-data-center-push",
     "title": "Video game giant behind PUBG and Subnautica is spending $400 million on AI data center push",
     "description": "Krafton plans to spend approximately $399 million on AI infrastructure, GPU clusters, and data center development through its newly established subsidiary.",
@@ -660,6 +706,18 @@
     "pub_date": "2026-12-08T22:05:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/XVcgrGZycJKHcsTNqXMc2V-1920-80.png",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p51#a261208p51",
+    "title": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)",
+    "description": "Dario Amodei / @darioamodei:\nDario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month  —  We're starting to see state AI safety bills this week, and I expect we'll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human...",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-08T22:05:00+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
   },
   {
     "link": "https://mashable.com/tech/dec-8-microsoft-windows-11-pro-1",
@@ -792,7 +850,6 @@
     "title": "Life Was Finally Recovering From a Mass Extinction. Then the Volcanoes Roared Back to Life",
     "description": "A series of volcanic eruptions repeatedly cooled the planet, delivering a second blow to life on Earth.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T21:30:27+00:00",
@@ -1442,7 +1499,6 @@
     "description": "NYT wants all Grok models trained on its articles destroyed.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups",
       "Government & Policy"
     ],
@@ -2239,63 +2295,5 @@
     "pub_date": "2026-12-08T17:32:13+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-Three-cool-new-AI-features-that-iOS-27-brings-to-Safari-and-how-I-use-them.jpg",
     "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/formal-35m-series-a-a16z-ai-agent-access-controls",
-    "title": "Formal raises $35M from a16z to limit what AI agents can access",
-    "description": "Formal has raised a $35M Series A led by Andreessen Horowitz, with Thrive Capital, Y Combinator and Definition Capital. Its network proxy sits between agents and company systems and applies security rules to every request. Customers include Cursor, Notion, Asana and Mercury. Formal, a San Francisco startup that controls what AI agents can reach inside",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-08T17:31:30+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/ai-orange-neon-sign-dark-circuit-wall.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/kai-cenat-amazon-deal-twitch-prime-video-marvel",
-    "title": "Kai Cenat is taking over Amazon — and it could be worth $125 million",
-    "description": "Kai Cenat signed a multiyear Amazon deal reportedly worth up to $125 million. Here's what it means for his Twitch streams, YouTube videos, and Prime Video projects.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:28:21+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01AxOc7TB9u8s8d8NNvfgKv/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/google-nano-banana-3-image-model-layers-object-editing",
-    "title": "Google’s Nano Banana 3 lets you edit one object without touching the rest",
-    "description": "Google released Nano Banana 3 on Tuesday, the third generation of its AI image model. Users can now pick out a single object in an image and edit only that. The rest of the scene stays untouched. Google calls it its best and most precise image model yet in its announcement. The model identifies the",
-    "categories": [
-      "AI & Machine Learning",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-08T17:28:21+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/google-nano-banana-3-woven-rugs-header.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
-    "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-    "description": "Help raise a charity haul that's already near $9,000 in just a few days.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-08T17:23:27+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261208/p33#a261208p33",
-    "title": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1 (David Gewirtz/ZDNET)",
-    "description": "David Gewirtz / ZDNET:\nGoogle updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1  —  Nano Banana 3 is a full professional design tool now with a new trick.  It can pull apart an image so you can edit it piece by piece.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:21:15+00:00",
-    "image_url": "http://www.techmeme.com/261208/i33.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
