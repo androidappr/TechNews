@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+    "title": "Trump’s CIA is Sharing Chinese Tech Secrets With U.S. AI Companies: Report",
+    "description": "OpenAI, Anthropic, Google, Meta, and xAI, have reportedly been shown secret material.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-09T01:43:40+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/trump-tech-1280x829.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/",
+    "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you",
+    "description": "Canva has launched a new AI agent called Cora, which can handle entire design projects through a single conversation. So far, Canva has offered AI tools for making images, presentations, websites, and a host of other creative tasks. Cora brings all those capabilities under one assistant, which can work across different design formats within Canva.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-09T01:41:26+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Canva-Cora.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://gizmodo.com/now-that-its-shutting-down-what-was-vevo-again-2000850564",
     "title": "Now That It’s Shutting Down, What Was Vevo Again?",
     "description": "What was the problem that was solved by watermarking music videos on YouTube?",
@@ -541,7 +565,6 @@
     "title": "Microsoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models (Greg Otto/CyberScoop)",
     "description": "Greg Otto / CyberScoop:\nMicrosoft's December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI's Daybreak models  —  Learn more.  —  Microsoft's December Patch Tuesday addresses 1,329 vulnerabilities across its product lines …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T22:45:01+00:00",
@@ -802,7 +825,6 @@
     "title": "macOS 27.3 RC makes more changes to the new privacy Live Activity",
     "description": "macOS 27.3 includes new privacy controls for Full Disk Access and System & App Protection Override. One part of this is a new indicator that appears when an app is controlling another app.\n\n\n\nThis has annoyed many Mac users throughout the macOS 27.3 beta cycle (me included), and this week’s RC brings more changes.\n\n\n\n\n\n\n\n9to5Mac is supported by Sony: The Sony WH-1000XM6 feature ANC, adaptive transparency, a foldable design and up to 30 hours of battery life. Shop now and save over $100. \n\n\n\n\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T21:38:19+00:00",
@@ -814,7 +836,6 @@
     "title": "Apple’s latest patent win paves the way for the upcoming 20th-anniversary iPhone",
     "description": "Apple has won a new U.S. patent for a fused-glass device design that blends a wraparound curved screen with built-in pockets for camera hardware. While the tech is aimed primarily at a future iPhone, Apple notes it could eventually make its way to the iPad, iMac, and Apple TV.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-08T21:34:32+00:00",
@@ -930,7 +951,6 @@
     "title": "Justice Department Charges Chinese Businessman With Smuggling Nvidia AI Chips to Megaspeed",
     "description": "The cast of characters in Jensen Huang's espionage scandal keeps growing.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T21:15:18+00:00",
@@ -1356,7 +1376,6 @@
     "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-08T19:45:07+00:00",
@@ -1380,7 +1399,6 @@
     "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Government & Policy"
     ],
@@ -1404,7 +1422,6 @@
     "title": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
     "description": "All you have to do to get this pink not-a-Porsche in 'GTA 6' is look at some stuff in your apartment.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-08T19:40:50+00:00",
@@ -1417,7 +1434,6 @@
     "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw,",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Government & Policy"
     ],
@@ -2272,28 +2288,5 @@
     "pub_date": "2026-12-08T17:35:55+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/00td0zyDolU2UxqpGDEYCKc/hero-image.png",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261208/p34#a261208p34",
-    "title": "Formal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z (Julie Bort/TechCrunch)",
-    "description": "Julie Bort / TechCrunch:\nFormal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z  —  At age 16, Mokhtar Bacha met Ethereum co-founder Joseph Lubin.  By 17, Lubin hired the self-taught French teen developer to work at his blockchain startup ConsenSys.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:35:02+00:00",
-    "image_url": "http://www.techmeme.com/261208/i34.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/tech/safari-adaptive-dark-mode-ios-27-3/",
-    "title": "Safari is finally getting Adaptive Dark Mode in iOS 27.3 – how to try it",
-    "description": "Apple is finally solving a longstanding Dark Mode pain point. Here’s how to try it, and what it means for your website.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:32:13+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-Three-cool-new-AI-features-that-iOS-27-brings-to-Safari-and-how-I-use-them.jpg",
-    "source_name": "ZDNET.COM"
   }
 ]
