@@ -1,5 +1,64 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming/",
+    "title": "Apple TV lands 32 Emmy nominations for its kids and family programming",
+    "description": "Apple TV today celebrated a record-breaking 32 nominations for the 5th Annual Children’s & Family Emmy Awards, set to take place in 2027 on a yet-to-be-announced date. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T00:28:49+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p62#a261208p62",
+    "title": "Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool (Carmen Arroyo/Bloomberg)",
+    "description": "Carmen Arroyo / Bloomberg:\nNikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool  —  Nikita Bier, former head of product at Elon Musk's X, is building a new startup focused on detecting AI agents committing fraud.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T00:25:01+00:00",
+    "image_url": "http://www.techmeme.com/261208/i62.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://gizmodo.com/the-company-behind-that-massive-powdered-milk-recall-declined-to-expand-it-when-the-fda-asked-2000850504",
+    "title": "The Company Behind That Massive Powdered Milk Recall Declined to Expand It When the FDA Asked",
+    "description": "Powdered milk is used in a surprisingly large number of processed foods.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T00:21:31+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/06/alfredo-sauce-shutterstock-1280x855.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p61#a261208p61",
+    "title": "Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 (Aoyon Ashraf/CoinDesk)",
+    "description": "Aoyon Ashraf / CoinDesk:\nFiling: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025  —  GameStop (GME) sold $328.7 million worth of bitcoin during the quarter ended Oct. 31, exiting its cryptocurrency holdings less …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T00:20:01+00:00",
+    "image_url": "http://www.techmeme.com/261208/i61.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261208/p60#a261208p60",
+    "title": "The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood (Elizabeth Dias/New York Times)",
+    "description": "Elizabeth Dias / New York Times:\nThe Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood  —  Christians across traditions and political leanings are joining forces to defend humanity from A.I.'s potential threats …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T00:15:02+00:00",
+    "image_url": "http://www.techmeme.com/261208/i60.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.engadget.com/2335608/iphone-flashing-notification-light-how-to-enable/",
     "title": "Your iPhone has a flashing notification light — here's how to enable it",
     "description": "Take control of your iPhone's flashing notification light, from switching it on for silent alerts to stopping your phone flashing at the wrong moments.",
@@ -1209,7 +1268,6 @@
     "description": "The past few weeks have been nothing short of a global reckoning when it comes to AI and its destructive potential. From biological and mathematical breakthroughs, we have entered a realm where a frontier AI lab like Anthropic has warned about cracks in the post-quantum cryptography meant to protect everything from global financial institutions to",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-08T19:39:50+00:00",
@@ -1266,6 +1324,7 @@
     "description": "NYT wants all Grok models trained on its articles destroyed.",
     "categories": [
       "AI & Machine Learning",
+      "Breaking News",
       "Business & Startups",
       "Government & Policy"
     ],
@@ -1571,7 +1630,6 @@
     "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Government & Policy"
     ],
     "pub_date": "2026-12-08T18:21:20+00:00",
@@ -2248,63 +2306,5 @@
     "pub_date": "2026-12-08T17:13:17+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/bose-noise-cancelling-wired-earbuds2.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nvidia-perplexity-computer-employees-rollout",
-    "title": "Nvidia gives its staff Perplexity’s AI agent after a 2M-session pilot",
-    "description": "Nvidia has made Perplexity Computer available to employees worldwide after a pilot of more than two million sessions. Nvidia says teams use it for reports, compliance checks and expense claims. The agent runs on Nvidia GPUs and Nemotron models, and Nvidia is an investor in Perplexity. Nvidia has made Perplexity Computer, the AI search company’s",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-08T17:12:15+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/perplexity-nvidia-logos-black-background.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/frank-miller-batman-and-daredevil-comics-legend-dies-at-69-2000850295",
-    "title": "Frank Miller, ‘Batman’ and ‘Daredevil’ Comics Legend, Dies at 69",
-    "description": "The influential, Hollywood-favored creator's many titles also include 'Sin City,' '300,' and 'Ronin.'",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:12:06+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Frank_Miller-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-first-godzilla-x-kong-supernova-trailer-goes-monstrously-cosmic-2000849457",
-    "title": "The First ‘Godzilla x Kong: Supernova’ Trailer Goes Monstrously Cosmic",
-    "description": "Everyone's favorite pair of kings return to wreck the world and save it in 'Godzilla x Kong: Supernova.'",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:08:12+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/godzilla-kong-supernova-hed-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/kindle-author-notes-feature",
-    "title": "Learn more about your favorite books from Colleen Hoover and Taylor Jenkins Reid with Kindle Author Notes",
-    "description": "Amazon just launched Kindle Author Notes, detailed notes from authors",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:07:34+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00Rx0fjKpFW7Rnei31aI8HZ/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261208/p31#a261208p31",
-    "title": "Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once (Google)",
-    "description": "Google:\nGoogle launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once  —  Nano Banana 3 unlocks all new image generation and editing capabilities in Gemini.  We also reimagined how you create and edit images, with a new gallery and custom styles.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-08T17:07:32+00:00",
-    "image_url": "http://www.techmeme.com/261208/i31.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
