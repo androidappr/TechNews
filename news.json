@@ -1,5 +1,75 @@
 [
   {
+    "link": "https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas",
+    "title": "Jensen Huang faces classified House briefing as senators eye Nvidia’s board",
+    "description": "Nvidia chief executive Jensen Huang will return to Capitol Hill on Thursday for a classified House Intelligence Committee briefing. It will be his third appearance before lawmakers in just over a week. Senators from both parties are now weighing subpoenas for Nvidia’s board. Committee chair Rick Crawford told CNBC on Wednesday that his panel will",
+    "categories": [
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-09T18:39:41+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/jensen-huang-testifying-senate-banking-committee-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash/",
+    "title": "iOS 27’s Wallet app adds clever new feature I’ve needed many times before",
+    "description": "Apple Wallet is better than ever in iOS 27 thanks to a handful of new features, including a clever solution for splitting bills with friends and family that I’ve needed many times before. Here’s how it works.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T18:38:09+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-wallet-ios-27-app-icon-colors.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/claude-enterprise-microsoft-purview-sensitivity-labels-blocking",
+    "title": "Anthropic lets firms keep Microsoft-labelled files away from Claude",
+    "description": "Claude Enterprise customers can now stop Claude reading Microsoft 365 files and emails with chosen Purview sensitivity labels. Anthropic says the block depends on Microsoft’s labels and misses pasted text, Teams messages and transcripts. Upload checks and label reporting are in beta, and the security center is generally available. Companies that pay for Claude Enterprise",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-09T18:32:42+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/anthropic-wordmark-glass-render.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+    "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+    "description": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-09T18:31:46+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/steelseries-arctis-nova-3-roundup.png?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/tech/aawireless-nano-nexus-wireless-adapters-android-auto-carplay/",
+    "title": "Two new Android Auto and CarPlay adapters pack Wi-Fi 6 – they’re tiny and under $70",
+    "description": "AAWireless just launched the Nano and Nexus adapters. Here’s what to know.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T18:26:01+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/aawireless-nano-nexus.jpg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/",
+    "title": "Rivian owners can start using the Point to Point assisted driving system as soon as next week",
+    "description": "The company also unveiled a robotaxi it's making for Uber.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T18:25:58+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/l-intro-1796840631.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
     "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
     "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed",
@@ -1394,7 +1464,6 @@
     "title": "The final Windows 11 update of the year makes logging in at night way easier",
     "description": "Microsoft has released the final Windows 11 security and feature update of the year, kb5135566. If you use face unlock in a dark room or enjoy dark mode on your home pc, this update adds helpful upgrades alongside faster search and everyday fixes.",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-09T14:33:33+00:00",
@@ -1430,7 +1499,6 @@
     "description": "Canva has launched Cora, a single AI agent that builds and edits designs across its whole product suite. It comes eight months after the company paused the rollout of its last AI relaunch because it cost too much to run. Canva announced Cora in a blog post on Tuesday. It is rolling out to Free",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-09T14:32:24+00:00",
@@ -1442,7 +1510,6 @@
     "title": "NASA’s Roman telescope sends its first images, the largest 10bn pixels",
     "description": "NASA has released the first seven images from its Nancy Grace Roman Space Telescope. The largest has more than 10 billion pixels. The agency unveiled them on Monday at the American Geophysical Union’s annual meeting in San Francisco. Roman launched on 30 August. The first images show how fast Roman can survey the sky in",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-09T14:32:19+00:00",
@@ -2272,73 +2339,5 @@
     "pub_date": "2026-12-09T12:00:02+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/dan-vahdat-portrait-black-background.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth",
-    "categories": [
-      "AI & Machine Learning",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
-    "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
-    "description": "Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video game about his experience.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1895a65ec52daf18d57a30/master/pass/web_FF_Redbull__SMK7032%20copy.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-    "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-    "description": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b182e704bf8d97f31430e27/master/pass/GettyImages-2203086214.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/09/nasa-roman-vision-pro-environments-visionos-27/",
-    "title": "Turn NASA’s stunning Roman images into your own Vision Pro Environments",
-    "description": "Earlier this week, we shared NASA’s beautiful new Roman telescope images as wallpapers for iPhone, iPad, and Mac. Apple Vision Pro owners have another great use for them: creating your own Environments in visionOS 27.\n\n\n\nI’ve been trying this with the new images, and it works incredibly well. Here’s how to bring a little more of the universe into your Vision Pro.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Roman-Vision-Pro-personal-Environment-Carina.png?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/aaronias-latest-rugged-military-laptop-packs-10-usb-ports-and-a-10g-fiber-port-but-the-usd10-000-machine-is-still-a-pre-order-for-now",
-    "title": "Aaronia's 'latest' rugged laptop packs 10 USB ports and a 10G fiber port",
-    "description": "Aaronia's latest teaser revisits a laptop announced in July, with conflicting specifications and no confirmed shipping date.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/neZKnkFjKNNJsmRnueXMqa-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
-    "title": "Oof, tech really got expensive this year",
-    "description": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. But thanks to RAMaggedon, that deal is",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PRICE-HIKES.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
