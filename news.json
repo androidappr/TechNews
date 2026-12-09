@@ -1,5 +1,77 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+    "title": "Anthropic launches Explore for sharing Claude tools at work",
+    "description": "Anthropic today introduced Explore, a new page for finding tools other people have made with Claude. The idea is to help teams reuse useful dashboards, calculators, and task trackers instead of building the same thing twice.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T19:15:40+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "title": "Europe's dog breeds can be traced back to the Middle Ages",
+    "description": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-09T19:11:57+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "description": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-09T19:11:23+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+    "title": "Americans have majorly soured on AI this year, Pew poll finds",
+    "description": "People are especially wary of its impact on the news and on human relationships.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-09T19:07:34+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/l-intro-1796843056.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/microsoft-net-flaw-exploited-exchange-zero-day-patch-tuesday",
+    "title": "UK tells businesses to patch a Microsoft .NET flaw already under attack",
+    "description": "The UK’s National Cyber Security Centre has told businesses to take “immediate action” over a critical flaw in Microsoft’s .NET Framework that attackers are already exploiting. Microsoft fixed it on Tuesday. A separate zero-day in Exchange Server, under attack since the weekend, still has no permanent patch. The NCSC said the .NET weakness could let",
+    "categories": [
+      "AI & Machine Learning",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-09T19:05:07+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/microsoft-logo-office-building.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261209/p41#a261209p41",
+    "title": "Sources: Anduril has been selected to build autonomous \"wingman\" drones for the British Army's Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)",
+    "description": "Sylvia Pfeifer / Financial Times:\nSources: Anduril has been selected to build autonomous “wingman” drones for the British Army's Apache helicopters, beating European rivals like BAE Systems  —  Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T19:00:53+00:00",
+    "image_url": "http://www.techmeme.com/261209/i41.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://gizmodo.com/the-russos-are-once-again-begging-you-not-to-spoil-avengers-doomsday-2000850829",
     "title": "The Russos Are Once Again Begging You Not to Spoil ‘Avengers: Doomsday’",
     "description": "The directors penned a letter to fans urging them not to reveal secrets from the Marvel film, out December 18.",
@@ -21,6 +93,18 @@
     "pub_date": "2026-12-09T19:00:00+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+    "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+    "description": "Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-09T19:00:00+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-09-at-11.21.32-AM.png",
+    "source_name": "ZDNET.COM"
   },
   {
     "link": "https://www.techradar.com/pro/chinese-manufacturers-just-slashed-robotic-hand-prices-down-to-usd1-000-yet-affordable-hardware-wont-unlock-useful-humanoid-robots-until-physical-ai-catches-up",
@@ -282,18 +366,6 @@
     "pub_date": "2026-12-09T18:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268600_oura_ring_5_AKrales_0171.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-    "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-    "description": "Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
-    "categories": [
-      "Breaking News",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-09T18:00:00+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-09-at-11.21.32-AM.png",
-    "source_name": "ZDNET.COM"
   },
   {
     "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
@@ -622,18 +694,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-porto-champions-league-2026-27-free",
-    "title": "How to watch Liverpool vs Porto: Free streams, TV channels & kick-off time for Champions League 2026/27 fixture",
-    "description": "How you can watch Liverpool vs Porto in the Champions League for free online from anywhere in the world with TV channels, kick-off time included.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T17:15:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/9gzgoTV9ZriCDxLWAiiwch-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/not-every-task-needs-an-llm-microsoft-ceo-satya-nadella-outlines-his-beliefs-on-the-future-of-enterprise-ai-including-where-the-real-work-happens",
     "title": "'Not every task needs an LLM': Microsoft CEO Satya Nadella outlines his beliefs on the future of enterprise AI — including 'where the real work happens'",
     "description": "Microsoft's CEO wants businesses to ask how much intelligence a task is worth before choosing a model, which is interesting advice from the company selling the router to the same audience.",
@@ -643,6 +703,18 @@
     ],
     "pub_date": "2026-12-09T17:15:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/sznvoHFq6iUFt4b7ekqBLD-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-porto-champions-league-2026-27-free",
+    "title": "How to watch Liverpool vs Porto: Free streams, Team news, TV channels & kick-off time for Champions League 2026/27 fixture",
+    "description": "How you can watch Liverpool vs Porto in the Champions League for free online from anywhere in the world with TV channels, kick-off time included.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T17:15:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/9gzgoTV9ZriCDxLWAiiwch-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -751,18 +823,6 @@
     "pub_date": "2026-12-09T17:00:00+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/zorinos182hero.jpg",
     "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/football/arsenal-vs-real-madrid-champions-league-2026-27",
-    "title": "How to watch Arsenal vs Real Madrid: Free live streams, TV channels, kick-off time for Champions League 2026/27 fixture, team news",
-    "description": "How you can watch Arsenal vs Real Madrid in the Champions League for free online from anywhere in the world with TV channels, kick-off time included.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T17:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/dpJkFW8HcyNKFRnRPnmUWo-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.androidcentral.com/apps-software/youtube/have-you-ever-been-deep-faked-youtube-seems-to-think-its-a-big-enough-issue-to-be-worth-tackling",
@@ -2282,63 +2342,5 @@
     "pub_date": "2026-12-09T12:38:45+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/white-house-north-portico-golden-hour.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/running-out-of-storage-on-your-pc-or-laptop-newegg-has-slashed-14-percent-off-msis-1tb-spatium-m470-pro-ssd",
-    "title": "Save 14% on MSI's 1TB Spatium M470 Pro PCIe 4.0 SSD",
-    "description": "Running out of storage on your PC or laptop? You can save 14% on MSI's 1TB Spatium M470 Pro SSD.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:30:22+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/rk4xspE4uuWJqao9sKAidj-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://gizmodo.com/which-cancer-will-we-beat-next-2000848752",
-    "title": "Which Cancer Will We Beat Next?",
-    "description": "The five-year survival rate of cancer is now 70%, and there are many reasons to hope it can keep rising.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:30:11+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Cancer-Giz-Asks-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261209/p24#a261209p24",
-    "title": "AI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026 (Morgan Chittum/Fortune)",
-    "description": "Morgan Chittum / Fortune:\nAI agent search engine Exa raised a $500M Series D led by Menlo Ventures at a $7B valuation, after raising a $250M Series C at a $2.2B valuation in May 2026  —  Morgan Chittum here.  Before ChatGPT and Claude became household names, and before venture money began flooding into AI …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:25:19+00:00",
-    "image_url": "http://www.techmeme.com/261209/i24.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned",
-    "title": "China ‘gravely concerned’ as CIA reportedly shares AI intel with US labs",
-    "description": "China is “gravely concerned” by a report that the CIA is sharing top-secret intelligence with leading US AI companies. Foreign Ministry spokesperson Mao Ning made the comment at her regular briefing in Beijing on Wednesday, in answer to a question from Bloomberg. The report came from The Washington Post, where Warren P. Strobel wrote on",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-09T12:18:53+00:00",
-    "image_url": "https://media.thenextweb.com/2026/09/us-china-flags-bilateral-meeting.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/09/memory-pricing-may-be-peaking-but-will-apple-product-prices-fall/",
-    "title": "Memory pricing may be peaking, but will Apple product prices fall?",
-    "description": "It had previously been expected that the shortage of memory chips would extend into the next decade, but a new report says three factors mean we may be approaching the pricing peak faster than expected.\n\n\n\nIt says last month saw the first fall in component pricing in almost two years, and that peak pricing may be hit within 6 to 12 months. The big question is whether Apple product prices will be reduced in response to falling production costs …\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T12:16:29+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-prices.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
