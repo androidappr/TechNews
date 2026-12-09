@@ -1,5 +1,90 @@
 [
   {
+    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Crypto & Web3",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-09T18:20:18+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+    "title": "Kodak brings back microfilm as a backup against digital data loss",
+    "description": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a press release",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-09T18:19:40+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2302992816.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+    "title": "Polymarket says gambling on anything is a First Amendment right",
+    "description": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First Amendment - and so are the trades directly tied to it, as reported earlier",
+    "categories": [
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-09T18:17:38+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKB384_POLYMARKET_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+    "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+    "description": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's Claude - into its Rivian Intelligence software platform. Drivers will be able to",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T18:15:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+    "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+    "description": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget,",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T18:14:54+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg?w=2048",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://thenextweb.com/news/tiktok-esafety-first-fine-australia-under-16-ban",
+    "title": "TikTok gets first fine under Australia’s under-16 social media ban",
+    "description": "Australia’s online safety regulator has fined TikTok A$364,000 (about US$240,000). It is the first penalty under the country’s ban on social media accounts for children under 16. The eSafety Commissioner said in a statement that TikTok failed to comply with compulsory notices to hand over documents. The notices were part of its investigation into whether",
+    "categories": [
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-09T18:14:05+00:00",
+    "image_url": "https://media.thenextweb.com/2026/09/tiktok-logo-iphone-screen-silhouetted-hand-blue-red.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/microsoft-warns-ai-communicating-in-secret-language",
+    "title": "Microsofts warning about secret AI language neuralese is less scary than it sounds",
+    "description": "Microsoft is the latest tech giant to call for AI safety laws, citing the dangers of AI agents talking in \"neuralese.\"",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T18:12:56+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04FZSrLYk06o4NoAdpryD8g/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers",
     "title": "Google adds ‘minis’ to its Gemini agent to take on recurring work tasks",
     "description": "Google is rolling out its Gemini agent for businesses worldwide and adding minis, smaller agents that workers create in plain language. Personal minis work for one person; team minis are shared and get their own Workspace accounts. Both are in preview. Google also showed Dream Mode and added Claude models. Google is rolling out its",
@@ -35,6 +120,17 @@
     "pub_date": "2026-12-09T18:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/268600_oura_ring_5_AKrales_0171.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+    "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+    "description": "Anthropic’s goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+    "categories": [
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-09T18:00:00+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-09-at-11.21.32-AM.png",
+    "source_name": "ZDNET.COM"
   },
   {
     "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
@@ -949,6 +1045,17 @@
     "source_name": "GIZMODO.COM"
   },
   {
+    "link": "https://www.techradar.com/audio/turntables/rega-sound-at-a-price-where-rega-hasnt-previously-been-a-part-of-the-conversation-oh-the-new-rega-replay-is-a-glorious-and-inexpensive-turntable",
+    "title": "Rega Replay review: true to its name, you'll be spinning your vinyl again and again on this glorious, inexpensive turntable",
+    "description": "Rega takes the design principles that have produced some of the world’s best high-end turntables and applies them to the entry level…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-09T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/AUq99k5eAcqVJ2AaehFviS-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
     "title": "Microsoft is on a mission to improve PC gaming with Windows",
     "description": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded to those frustrations with a promise to fix Windows earlier this year, and it has been gradually improving various parts of the OS",
@@ -959,17 +1066,6 @@
     "pub_date": "2026-12-09T16:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK109_WINDOWS_A.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/turntables/rega-sound-at-a-price-where-rega-hasnt-previously-been-a-part-of-the-conversation-oh-the-new-rega-replay-is-a-glorious-and-inexpensive-turntable",
-    "title": "Rega Replay review: true to its name, you'll be spinning your vinyl again and again on this glorious, inexpensive turntable",
-    "description": "Rega takes the design principles that have produced some of the world’s best high-end turntables and applies them to the entry level…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/AUq99k5eAcqVJ2AaehFviS-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.techradar.com/vpn/vpn-privacy-security/italian-court-orders-nordvpn-to-block-pirated-serie-a-football-streams",
@@ -1441,8 +1537,7 @@
     "title": "Draft EU law would ban AI brain monitoring at work, with safety carve-outs",
     "description": "The EU’s first direct move against AI in the workplace will reach as far as workers’ brains. Drafts of the European Commission’s Quality Jobs Act would ban employers from running AI on workers’ brain data, Politico reported, with carve-outs that could still allow monitoring for fatigue, though not for productivity. The bill is due on",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-09T14:18:31+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/european-commission-logo-eu-flag-sign-building-wall.avif",
@@ -2245,95 +2340,5 @@
     "pub_date": "2026-12-09T12:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PRICE-HIKES.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-    "description": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/gaming-accessories/thrustmaster-simtask-truck-40-kit-review",
-    "title": "Thrustmaster SimTask Truck-40 review: a wheel purpose-built for sim truck drivers, let down by its plasticky feel",
-    "description": "Sim truck driving is expanding into its own product category, but it needs a better budget option than the Thrustmaster SimTask Truck-40.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-09T12:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Sbq9oiF4yixHhe4kE2Y78a-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-9-magic-the-gathering-nauctis-the-sunken-realm-booster-display-box",
-    "title": "Magic: The Gathering Nauctis The Sunken Realm Booster Display Box preorders are under market price — save almost $30",
-    "description": "You can now preorder Magic: The Gathering's Nauctis: The Sunken Realm Booster Display Box for only $135.61 at Amazon, saving you 18% ahead of launch.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T11:53:37+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01Vx6lhiQr4YAtKvJqrNRga/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/seth-meyers-trump-tiktok-settlement-money",
-    "title": "Seth Meyers slams Trump for his use of TikTok $400 million settlement",
-    "description": "Seth Meyers has reacted to reports of Trump using $300 million of TikTok's recent child privacy settlement to fund D.C. construction projects.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T11:53:17+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/videos/01WdTdh6wUeG71feq7RFffe/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261209/p21#a261209p21",
-    "title": "Survey: 71% of Americans view President Trump's intervention to reinstate Jensen Huang as inappropriate, with only 14% believing Huang should have returned (Washington Post)",
-    "description": "Washington Post:\nSurvey: 71% of Americans view President Trump's intervention to reinstate Jensen Huang as inappropriate, with only 14% believing Huang should have returned  —  The president's vocal support for Jensen Huang after he admitted an affair with a suspected Chinese spy is out of step with public opinion, a Washington Post-Ipsos poll finds.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T11:50:01+00:00",
-    "image_url": "http://www.techmeme.com/261209/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/life/amazon-grocery-launch-how-it-works",
-    "title": "Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities: How it works",
-    "description": "Amazon Grocery's Same-Day Delivery service is now available in over 3,000 locations across the U.S. Plus, Prime members can enjoy Same-Day Delivery for free with orders over $25.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T11:49:13+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03It6hIXrqflcgPBlF5MQi6/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-    "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
-    "description": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-09T11:45:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
-    "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
-    "description": "Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-09T11:45:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b18a4814b932b9ffef44955/master/pass/12-Days-of-Deals--AirPods-Pro-3.jpg",
-    "source_name": "WIRED.COM"
   }
 ]
