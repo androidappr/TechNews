@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+    "title": "Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps",
+    "description": "Explore lets you browse AI mini apps your coworkers build in Claude and remake them for yourself without writing code.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T05:24:10+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/anthropic-claude-explore-featured.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261210/p1#a261210p1",
     "title": "Australian eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban (Angus Whitley/Bloomberg)",
     "description": "Angus Whitley / Bloomberg:\nAustralian eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban  —  More Australian children are using Tiktok and Meta Platforms Inc.-owned Instagram and Facebook than before the country's social media ban …",
@@ -176,7 +188,6 @@
     "title": "10-Q: Nvidia faces three class-action lawsuits and five shareholder lawsuits filed in the last month over Jensen Huang, Megaspeed, and its public disclosures (Ayah Ali-Ahmad/The Washington Sun)",
     "description": "Ayah Ali-Ahmad / The Washington Sun:\n10-Q: Nvidia faces three class-action lawsuits and five shareholder lawsuits filed in the last month over Jensen Huang, Megaspeed, and its public disclosures  —  The company's delayed quarterly report also discloses a grand jury subpoena over Megaspeed and a review of its security clearance reporting.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T03:20:01+00:00",
@@ -188,6 +199,7 @@
     "title": "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise (Ivan Mehta/TechCrunch)",
     "description": "Ivan Mehta / TechCrunch:\nAnthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise  —  Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and adapt them to their own work.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T03:15:01+00:00",
@@ -560,7 +572,6 @@
     "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls",
     "description": "For some people, making a phone call is the last thing they want to do with their iPhone. ChatGPT’s latest feature being tested will be a gift for both the perpetually busy and the phone call-averse crowd. \n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T23:52:58+00:00",
@@ -584,7 +595,6 @@
     "title": "Schrödinger's CEO: why Jensen Huang’s claims about being both an all-seeing genius and bumbling idiot is bad news for Nvidia",
     "description": "Jensen Huang is about to learn that when mainstream shows like the Daily Show are making fun of you, it’s time to hang up the leather coat.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T23:30:00+00:00",
@@ -607,7 +617,6 @@
     "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
     "description": "It's the first Republican-led federal proposal to limit new data center builds.",
     "categories": [
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-09T23:21:50+00:00",
@@ -630,8 +639,7 @@
     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
     "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-09T23:19:04+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
@@ -2270,16 +2278,5 @@
     "pub_date": "2026-12-09T17:30:51+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/04zMLujxvUBHoWBPx5J0em4/hero-image.png",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-    "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-    "description": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T17:30:08+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=1536&h=1536&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
   }
 ]
