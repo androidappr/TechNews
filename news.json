@@ -1,7 +1,43 @@
 [
   {
+    "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+    "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+    "description": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-10T00:45:02+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-10T00:38:14+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide/",
+    "title": "Apple Maps expands Look Around and Flyover to more locations worldwide",
+    "description": "Over the past few weeks, Apple has significantly expanded the coverage of two tentpole Apple Maps features, bringing Look Around and Flyover to dozens of new locations across multiple countries. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T00:32:53+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/apple-maps-ios-27-app-icon-colors.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/wearables/ever-had-a-touching-problem-in-virtual-reality-researchers-are-working-to-solve-exactly-that-and-a-wristband-is-the-answer/",
-    "title": "Ever had a touching problem in virtual reality? Researchers are working to solve exactly that and a wristband is the answer",
+    "title": "Researchers are working with Meta to solve “touching” in virtual reality, and a wristband may be the answer",
     "description": "Researchers from Rice University and Meta Reality Labs have demonstrated how vibrations delivered at the wrist can create touch sensations across the hand.",
     "categories": [
       "Tech News"
@@ -70,18 +106,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever",
-    "title": "'We had our biggest launch ever and we thought we totally crushed it': This is why Canva rolled back AI 2.0, and why Cora is better than ever",
-    "description": "Canva admits that its next-generation AI wasn't quite up to scratch, so it pulled it. What we've been left with now, though, is even better.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/kdYKPYpiHdCYd9joj38ut6-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run",
     "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
     "description": "Canva AI 2.0 wasn't quite working for the Aussie tech firm, so it rearchitected the new Cora from the ground up and the results are unbelievable.",
@@ -91,6 +115,18 @@
     ],
     "pub_date": "2026-12-10T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/2UN6MoawKTsvVqTvqNYbfZ-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever",
+    "title": "'We had our biggest launch ever and we thought we totally crushed it': This is why Canva rolled back AI 2.0, and why Cora is better than ever",
+    "description": "Canva admits that its next-generation AI wasn't quite up to scratch, so it pulled it. What we've been left with now, though, is even better.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/kdYKPYpiHdCYd9joj38ut6-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -343,7 +379,6 @@
     "title": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang's affairs, and board decisions (Kif Leswing/CNBC)",
     "description": "Kif Leswing / CNBC:\n10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang's affairs, and board decisions  —  Nvidia filed its delayed 10-Q on Wednesday, and disclosed in the report that it's under investigation by the Securities and Exchange Commission …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T22:27:33+00:00",
@@ -820,7 +855,6 @@
     "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
     "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T20:41:16+00:00",
@@ -832,7 +866,6 @@
     "title": "These Leaked Ikea Smart Lights Look Like a Neon Blade Runner Fever Dream",
     "description": "Several Matter-compatible Ikea devices showed up in the FCC's database.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-09T20:40:26+00:00",
@@ -844,7 +877,6 @@
     "title": "Google will spin up quantum computer at MIT in 2028",
     "description": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Science & Environment"
     ],
@@ -2283,39 +2315,5 @@
     "pub_date": "2026-12-09T16:35:59+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/windows-xp-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-    "description": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
-    "categories": [
-      "Business & Startups",
-      "Gaming"
-    ],
-    "pub_date": "2026-12-09T16:33:45+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/gta-grand-theft-auto-6-patch-notes-december-8",
-    "title": "GTA 6 Update 930.087.001: Everything that was fixed on Dec. 8",
-    "description": "'Grand Theft Auto VI' got another patch this week, but it's not nearly as big as the last one.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T16:32:23+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/005R3iFCTtkqNhijxconogo/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/",
-    "title": "YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more",
-    "description": "Google has updated its video support on YouTube, now offering support for 3D videos shot by iPhone and Apple Vision Pro. \n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T16:30:50+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-vision-pro.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5GOOGLE.COM"
   }
 ]
