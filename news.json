@@ -1,5 +1,89 @@
 [
   {
+    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T19:29:32+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/dario-amodei-just-pulled-off-a-person-of-the-year-feat-not-seen-since-richard-nixon-2000851443",
+    "title": "Dario Amodei Just Pulled Off a Person of the Year Feat Not Seen Since Richard Nixon",
+    "description": "“It is not a prize or an award for a job well done.”",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T19:25:59+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/time-person-dario-amodei-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/apps-software/youtube/youtube-takes-on-booktok-with-new-books-section-for-vloggers-plus-audiobooks",
+    "title": "YouTube takes on BookTok with new 'Books' section for vloggers, plus audiobooks",
+    "description": "YouTube's \"Books\" hub is the newest space for lovers of stories—comedic, romantic, and otherwise—to find their communities.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T19:25:35+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/jATuYu4NPafVm635UuwWkC-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/a-60-year-old-man-asked-chatgpt-to-fix-a-computer-problem-and-it-caught-his-mini-stroke-instead/",
+    "title": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead",
+    "description": "A 60-year-old man using ChatGPT to solve a basic computer issue got an unexpected warning when the chatbot noticed his messages had become garbled. Recognizing the signs of a potential neurological emergency, the AI urged him to call an ambulance—a move doctors later credited with catching a mini-stroke and a dangerous heart clot.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T19:20:31+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/DT-2026-07-24T065504.064.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261210/p42#a261210p42",
+    "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)",
+    "description": "Claude:\nAnthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers  —  Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T19:20:01+00:00",
+    "image_url": "http://www.techmeme.com/261210/i42.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+    "title": "Allstate’s website is down again, while agents complain of continued outages",
+    "description": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-10T19:18:10+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/fbi-hack-100000-judges-white-house-raskin-shinyhunters",
+    "title": "Raskin says ShinyHunters’ FBI hack hit judges and White House staff",
+    "description": "Hackers who broke into the FBI’s recruitment portal in September took personal data on at least 100,000 people, the bureau has told Congress. Rep. Jamie Raskin disclosed the figure in a letter to FBI Director Kash Patel, released on Thursday, citing a report the bureau sent to Congress. Raskin is the top Democrat on the",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-10T19:17:58+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/fbi-headquarters-j-edgar-hoover-building-washington.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261210/p41#a261210p41",
     "title": "Jensen Huang tells the Intelligence Committee his affair and device handling \"reflected poor judgment about security\", and admits he held security clearances (CNBC)",
     "description": "CNBC:\nJensen Huang tells the Intelligence Committee his affair and device handling “reflected poor judgment about security”, and admits he held security clearances  —  Nvidia CEO Jensen Huang acknowledged his affair with a suspected Chinese spy was “a serious personal mistake” that …",
@@ -9,6 +93,17 @@
     "pub_date": "2026-12-10T19:15:01+00:00",
     "image_url": "http://www.techmeme.com/261210/i41.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+    "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
+    "description": "Some of the states have taken the systems completely offline.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-10T19:11:08+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/l-intro-1796929801.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
@@ -378,8 +473,8 @@
   },
   {
     "link": "https://www.techmeme.com/261210/p37#a261210p37",
-    "title": "Trump appears to confirm that the US will get a ~$10B fee from TikTok's US investors for the US' role in brokering a deal; sources: only $2.5B was paid so far (Dan Primack/Axios)",
-    "description": "Dan Primack / Axios:\nTrump appears to confirm that the US will get a ~$10B fee from TikTok's US investors for the US' role in brokering a deal; sources: only $2.5B was paid so far  —  President Trump on Monday was asked about reports that the White House was using $300 million from TikTok's child privacy settlement …",
+    "title": "Trump appears to confirm that the US will get a ~$10B fee from TikTok's US investors for the US' role in brokering the deal; sources: only $2.5B was paid so far (Dan Primack/Axios)",
+    "description": "Dan Primack / Axios:\nTrump appears to confirm that the US will get a ~$10B fee from TikTok's US investors for the US' role in brokering the deal; sources: only $2.5B was paid so far  —  President Trump on Monday was asked about reports that the White House was using $300 million from TikTok's child privacy settlement …",
     "categories": [
       "Tech News"
     ],
@@ -826,8 +921,8 @@
   },
   {
     "link": "https://www.techmeme.com/261210/p33#a261210p33",
-    "title": "YouTube launches a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Audible (Ashley Carman/Bloomberg)",
-    "description": "Ashley Carman / Bloomberg:\nYouTube launches a books landing page with free audiobooks, “BookTube” content, and direct sales via YouTube Shopping, competing with Spotify and Audible  —  - YouTube viewers can begin streaming audiobooks for free  — Biggest audiobook publishers have yet to opt into the offering",
+    "title": "YouTube debuts a books landing page with free audiobooks, \"BookTube\" content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible (Ashley Carman/Bloomberg)",
+    "description": "Ashley Carman / Bloomberg:\nYouTube debuts a books landing page with free audiobooks, “BookTube” content, and direct sales via YouTube Shopping, competing with Spotify and Amazon's Audible  —  - YouTube viewers can begin streaming audiobooks for free  — Biggest audiobook publishers have yet to opt into the offering",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -1082,8 +1177,8 @@
   },
   {
     "link": "https://www.techmeme.com/261210/p31#a261210p31",
-    "title": "At its \"Quantum Day\", IBM says it expects $30B in annual quantum revenue potential within a decade; in May, it committed $10B+ to quantum over five years (Caleigh Keating/CNBC)",
-    "description": "Caleigh Keating / CNBC:\nAt its “Quantum Day”, IBM says it expects $30B in annual quantum revenue potential within a decade; in May, it committed $10B+ to quantum over five years  —  International Business Machines expects to see $30 billion in annual quantum revenue potential within a decade, the company said Thursday.",
+    "title": "At its \"Quantum Day\", IBM says it sees $30B in annual quantum revenue potential within a decade; in May, it committed $10B+ to quantum computing over five years (Caleigh Keating/CNBC)",
+    "description": "Caleigh Keating / CNBC:\nAt its “Quantum Day”, IBM says it sees $30B in annual quantum revenue potential within a decade; in May, it committed $10B+ to quantum computing over five years  —  International Business Machines expects to see $30 billion in annual quantum revenue potential within a decade, the company said Thursday.",
     "categories": [
       "Tech News"
     ],
@@ -1452,7 +1547,6 @@
     "description": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups",
       "Software & Apps"
     ],
@@ -1543,19 +1637,6 @@
     "source_name": "GIZMODO.COM"
   },
   {
-    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-    "title": "Meet the man who designed Anthropic’s wild corporate structure",
-    "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-10T15:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
     "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
     "description": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
@@ -1577,6 +1658,19 @@
     "pub_date": "2026-12-10T15:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/the-game-awards-2026-live/l-intro-1796867752.jpg",
     "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "title": "Meet the man who designed Anthropic’s wild corporate structure",
+    "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-10T15:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
@@ -1856,7 +1950,7 @@
   },
   {
     "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
     "description": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
     "categories": [
       "Tech News"
@@ -2252,95 +2346,5 @@
     "pub_date": "2026-12-10T12:43:28+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/nS4bjbyKmiSYtyq4VFAYJF-1920-80.jpeg",
     "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-10-lego-pokemon-smart-play-charizard-vs-jolteon-ultimate-battle-deal",
-    "title": "The Lego Pokémon Smart Play: Charizard vs. Jolteon Ultimate Battle is down to its best-ever price — save $23.99",
-    "description": "As of Dec. 10, the Lego Pokémon Smart Play: Charizard vs. Jolteon Ultimate Battle set is down to its lowest-ever price of $96 at Amazon, 20% off its list price of $119.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:43:11+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07yNaRUnjxdOlPteCK3PN3l/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-10-sony-wh-ch730n-headphones-deal",
-    "title": "Last chance to pick up Sony WH-CH730N headphones at Black Friday price — save over $80",
-    "description": "As of Dec. 10, the Sony WH-CH730N headphones are still on sale at their Black Friday price of $98 at Amazon, which is 46% off their list price of $179.99.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:38:25+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05SoOQc1guYreUq6Us4E9Kg/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/burger-king-peanuts-holiday-menu-collectibles-how-to-claim-free",
-    "title": "Burger King has launched a Peanuts holiday menu: How to claim viral Snoopy beanies and collectible toys",
-    "description": "Burger King has launched a Peanuts holiday menu on Dec. 1. It comes packed in a Snoopy Doghouse Box with wearable knit beanies — here’s the full menu.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:35:49+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02ddiWEwGDheH6WozGKWdWq/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/mcdonalds-home-alone-meal-collectibles-how-to-claim-for-free",
-    "title": "McDonald’s has dropped a ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-inspired sides",
-    "description": "McDonald’s x ‘Home Alone’ collab launches nationwide starting Dec. 1. How to get collectible socks and pizza-flavored fries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:35:37+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00dDtBVnradSNwvxxbpoD3L/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors/",
-    "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors",
-    "description": "A new report says Amazon is planning to release a range of mobile devices based around Alexa, with a senior executive hinting that one of them may be a phone.\n\n\n\nThis follows a report earlier in the year about an Amazon project to develop an AI-centric phone despite the infamous flop of the Fire Phone …\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:31:00+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Amazon-hints-at-a-possible-Alexa-smartphone.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://mashable.com/climate-change/gta-6-alien-abduction-ufo-side-quest",
-    "title": "GTA 6 has a creepy side quest straight out of The X-Files",
-    "description": "The truth is out there, even in 'GTA 6' Chapter 2. (Yes, we mean aliens.)",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:30:48+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00DryiDOjMsWVf1LOvqAotb/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/gifts-for-the-zero-waste-enthusiast-2000838004",
-    "title": "Gifts for the Zero-Waste Enthusiast",
-    "description": "Not sure what to buy for someone trying to consume less? Gizmodo's got you covered this holiday season.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:30:41+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Ellyns-science-gift-guide-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
-    "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
-    "description": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats in minutes.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T12:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1a08ea27253c89750fa99e/master/pass/The-Best-Last-Minute-Gifts-You-Can-Get-Delivered-in-Hours,-Not-Days.jpg",
-    "source_name": "WIRED.COM"
   }
 ]
