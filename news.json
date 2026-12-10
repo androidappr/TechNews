@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+    "title": "It shouldn’t be this easy to launch an online smear campaign",
+    "description": "The weird beef between Bitcoiners and CloudFlare on X has had some real world consequences. It really should not be so easy to fabricate a panic like this.",
+    "categories": [
+      "Crypto & Web3",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-10T23:08:36+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://gizmodo.com/whales-radiate-heat-from-their-flippers-and-tails-to-keep-cool-2000851543",
+    "title": "Scientists Discover How Whales Stay Cool—and It Involves Unexpected Body Parts",
+    "description": "A new finding may finally answer the question of how large whales stay cool in some of the world’s warmest waters.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T23:00:25+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/humpback-whales-pair-in-hawaii-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-10-the-adult-piano-method",
+    "title": "There’s still time to gift piano lessons for just $35 with this extended Cyber Monday deal",
+    "description": "Give the gift of a fun new hobby with The Adult Piano Method, on sale now for $34.99.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T23:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06rmED3jQRlcYyEiVTCEZPv/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/",
     "title": "New Apple TV holiday video is packed with Easter eggs from 30 shows and movies",
     "description": "Apple TV’s YouTube channel published a lovely holiday video today that takes viewers on a tour of a handcrafted miniature winter village filled with nods to some of its most popular series and films. Watch it below.\n\n\n\n more…",
@@ -20,6 +54,20 @@
     "pub_date": "2026-12-10T22:56:36+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+    "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+    "description": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-10T22:50:58+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.techmeme.com/261210/p51#a261210p51",
@@ -310,7 +358,7 @@
   {
     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "description": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
     "categories": [
       "AI & Machine Learning",
       "Breaking News"
@@ -344,8 +392,8 @@
   },
   {
     "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-    "description": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+    "description": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
     "categories": [
       "Breaking News",
       "Business & Startups"
@@ -394,6 +442,7 @@
     "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
     "description": "Three days after its EU rollout, Meta’s Muse has climbed to the top of the App Store’s free iPhone apps chart in all 27 member states. Here are the details.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T21:01:41+00:00",
@@ -2275,53 +2324,5 @@
     "pub_date": "2026-12-10T15:43:58+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/04v00QIrZcOFyt9HuOk4CtV/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/intel-expects-pc-demand-to-slump-in-2027-as-server-cpu-demand-outstrips-its-manufacturing-capacity",
-    "title": "Intel expects PC demand to slump in 2027 as server CPU demand outstrips its manufacturing capacity",
-    "description": "A bleak outlook has been shared by a key Intel executive, who predicts a downtick in the PC market, an increase in server CPU demand, and a chip share impacted by Nvidia’s success",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T15:41:05+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/v8tRsecrndtcqHVMwd8ACj-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261210/p29#a261210p29",
-    "title": "Amazon secures 70+ rocket launches from Eric Schmidt's Relativity Space in a \"significant multibillion-dollar commitment\", as it diversifies its rocket partners (Annie Palmer/CNBC)",
-    "description": "Annie Palmer / CNBC:\nAmazon secures 70+ rocket launches from Eric Schmidt's Relativity Space in a “significant multibillion-dollar commitment”, as it diversifies its rocket partners  —  Amazon said Thursday it signed a deal with Eric Schmidt's startup Relativity Space to buy more than 70 rocket launches …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T15:40:00+00:00",
-    "image_url": "http://www.techmeme.com/261210/i29.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox/",
-    "title": "A new Gmail app for iPhone and iPad wants to calm your inbox",
-    "description": "It’s been a while since a new email app landed on the iPhone and iPad. The latest is a Gmail client that wants to change how you approach your inbox.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T15:38:42+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sunflower.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-ipo-2027-greg-brockman-fortune-meta-muse",
-    "title": "Greg Brockman tells Fortune an OpenAI IPO is most likely in 2027",
-    "description": "OpenAI president Greg Brockman said on Tuesday that 2027 is the most likely year for the company to go public. He was speaking to editor-in-chief Alyson Shontell in the closing session of Fortune Brainstorm AI in San Francisco, Fortune reported. “But I think we’ve also said that 2027 is kind of the area that we",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-10T15:34:05+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/greg-brockman-onstage-techcrunch-disrupt-2019.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
