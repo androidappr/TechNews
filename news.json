@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/google-takes-on-muse-and-dots-with-gemini-minis-little-ai-coworkers-for-your-team/",
+    "title": "Google takes on Muse and Dots with Gemini minis, little AI coworkers for your team",
+    "description": "Google is giving its Gemini agent a crew of mini AI coworkers that take recurring chores off your plate.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T02:25:59+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-gemini-agentic-workforce.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
     "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
@@ -83,9 +95,8 @@
   {
     "link": "https://www.techmeme.com/261209/p53#a261209p53",
     "title": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing (Brody Ford/Bloomberg)",
-    "description": "Brody Ford / Bloomberg:\nNscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing  —  AI infrastructure provider Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC.",
+    "description": "Brody Ford / Bloomberg:\nNscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing  —  Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T00:45:02+00:00",
@@ -427,7 +438,8 @@
     "title": "Google Unveils ‘Minis,’ Its Response to Muse, Dots, and Grok Bot",
     "description": "The company has also upgraded its Gemini agent, and made it available to businesses worldwide.",
     "categories": [
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Breaking News"
     ],
     "pub_date": "2026-12-09T22:43:14+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/Pichai-1280x853.jpeg",
@@ -472,8 +484,7 @@
     "title": "Former product chief at X launches trust infrastructure startup called Foil",
     "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-09T22:26:39+00:00",
     "image_url": null,
@@ -485,7 +496,6 @@
     "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-09T22:19:32+00:00",
@@ -497,7 +507,6 @@
     "title": "Microsoft finally addresses years of complaints about Windows Search",
     "description": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-09T22:18:23+00:00",
@@ -978,7 +987,6 @@
     "title": "US data center construction spending topped $100 billion in October 2026",
     "description": "US data center construction spending exceeded $105 billion annually in October 2026, driving nonresidential growth as manufacturing and residential construction recorded mixed performances.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-09T20:30:00+00:00",
@@ -2280,16 +2288,5 @@
     "pub_date": "2026-12-09T16:53:10+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/hX2uDFV5Uyn7RhSCAgz6BA-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://gizmodo.com/meta-muse-apple-carplay-app-2000850741",
-    "title": "Meta Is Blanketing the Earth (and Your Car) With Muse",
-    "description": "Meta's Muse AI agent now has an official Apple CarPlay app, in case you were getting lonely in your vehicle.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-09T16:50:17+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/muse-carplay-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
