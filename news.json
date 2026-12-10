@@ -1,5 +1,63 @@
 [
   {
+    "link": "https://gizmodo.com/the-nsa-would-really-like-the-guys-building-doomsday-machines-to-lock-their-doors-2000851372",
+    "title": "The NSA Would Really Like the Guys Building Doomsday Machines to Lock Their Doors",
+    "description": "AI companies say their models could pose catastrophic risks, but national security officials are reportedly alarmed by how casually they protect them.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T20:30:10+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/NSA-Encryption-1280x831.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261210/p46#a261210p46",
+    "title": "ZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February (Chris Metinko/Axios)",
+    "description": "Chris Metinko / Axios:\nZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February  —  ZaiNar, which uses existing internet infrastructure to support physical AI, raised $190 million at a $3.5 billion post-money valuation …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T20:25:02+00:00",
+    "image_url": "http://www.techmeme.com/261210/i46.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/phones/huawei-pura-x-max-global-launch/",
+    "title": "Huawei’s passport-style Pura X Max foldable finally reaches global markets to take on the Duo",
+    "description": "Passport-style foldable phones are officially in fashion, with Samsung’s Galaxy Z Fold 8 and Apple’s iPhone Duo both embracing the shorter and wider design this year. Huawei happens to have its own contender, the Pura X Max, which actually made its debut in China back in April, well before either of them. Now, Huawei is",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T20:22:51+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Pura-X-Max-opened.jpeg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/amodei-libgen-torrenting-music-publishers-third-amended-complaint",
+    "title": "Publishers try again to hold Amodei personally liable for LibGen torrenting",
+    "description": "Dario Amodei admitted in discovery that he approved downloading the pirate library LibGen by torrenting, according to music publishers suing Anthropic. The claim is in a third amended complaint filed on 4 December in federal court in San Jose by Concord, Universal Music Publishing Group and ABKCO. The filing names Anthropic, Amodei and co-founder Benjamin",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-10T20:19:54+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email",
+    "title": "ZoomInfo buys Lavender to help its AI agents write sales emails",
+    "description": "ZoomInfo has acquired Lavender, a startup whose AI coaches salespeople on cold emails, for an undisclosed sum. Lavender will not stay a separate product; its models will feed ZoomInfo’s GTM One and the GTM.ai layer used by AI agents. It follows ZoomInfo’s purchase of agent startup DoubleO.ai in September. ZoomInfo has bought Lavender, a startup",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T20:15:07+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/three-men-cap-san-francisco-skyline-bay-bridge.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership",
     "title": "Nvidia will own the systems it supplies to stop chip diversion, Huang says",
     "description": "Jensen Huang apologised to the House Intelligence Committee on Thursday for his affair with Alice Huang and for how he handled his devices. In the same written statement, he set out a change to how Nvidia delivers its AI systems, aimed at stopping them from reaching China. CNBC obtained a copy of the testimony before",
@@ -12,6 +70,18 @@
     "pub_date": "2026-12-10T20:08:15+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/jensen-huang-nvidia-wef-davos-2026-arrival.avif",
     "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+    "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+    "description": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-10T20:04:46+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/l-intro-1796932893.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
@@ -1253,7 +1323,6 @@
     "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
     "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T16:30:00+00:00",
@@ -1356,7 +1425,6 @@
     "title": "California’s Torrential Rains Revive a Rare Death Valley Wonder",
     "description": "An El Nino-fueled storm dumped nearly a year’s worth of rain and brought back one of Death Valley’s most fleeting attractions.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T16:20:02+00:00",
@@ -2279,77 +2347,5 @@
     "pub_date": "2026-12-10T13:48:46+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/xiaomi-18.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends",
-    "title": "Nscale pauses work on Anthropic’s data centre and drops its Anyscale deal",
-    "description": "Nscale is pausing construction at the West Virginia campus it is building for Anthropic. The move came hours after it dropped its $1.65bn deal to buy Anyscale. Both moves come as the British AI cloud company runs short of cash. The company announced the pause on Wednesday in a statement first reported by WV MetroNews.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-10T13:44:43+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/nscale-billboard-mockup-ready-set-deploy.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/nothing-phone-3-gets-airdrop-support-ending-the-headache-of-sharing-photos-and-videos-with-iphone-users/",
-    "title": "Nothing Phone (3) gets AirDrop support, ending the headache of sharing photos and videos with iPhone users",
-    "description": "If you use an Android phone, you already know the struggle of trying to send photos and videos to a friend with an iPhone. Starting this week, a new update for the Nothing Phone (3) changes that by bringing built-in AirDrop support via Quick Share.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-10T13:44:05+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/07/Nothing-Phone-3-hands-on-65.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nhn-cloud-breach-nvidia-gpu-driver-korea-national-ai-data-centre",
-    "title": "South Korea’s national AI data centre hacked through an Nvidia GPU driver",
-    "description": "Hackers broke into South Korea’s national AI data centre through a flaw in an Nvidia GPU driver, NHN Cloud has disclosed. The breach reached some of the hypervisors that run customers’ virtual servers at its site in Gwangju. The company is still working out how far the attack went. In a notice on its website",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-10T13:37:18+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261210/p23#a261210p23",
-    "title": "Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs (Kari Soo Lindberg/Bloomberg)",
-    "description": "Kari Soo Lindberg / Bloomberg:\nSources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs  —  The Trump administration's latest push to prevent Chinese companies from accessing Nvidia Corp.'s advanced AI hardware has sent …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T13:35:04+00:00",
-    "image_url": "http://www.techmeme.com/261210/i23.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/james-pero-best-audio-gifts-2026-2000849105",
-    "title": "James Pero’s 8 Favorite Audio Gifts of 2026",
-    "description": "Gizmodo's audio expert picks out all of the headphones, earbuds, and speakers that he recommends for gifting.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T13:30:52+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/James-2-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/amazon-flash-sale-stocking-stuffers-2026",
-    "title": "Amazon has launched a huge flash sale with cheap stocking stuffers: Shop deals starting at $0.10",
-    "description": "Save cash for Christmas with Amazon's flash sale discounts. Bargain prices begin at 10¢.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T13:26:33+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/031tkLlByos1mdTcH9pgeGa/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
