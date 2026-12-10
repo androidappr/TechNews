@@ -1,5 +1,61 @@
 [
   {
+    "link": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership",
+    "title": "Nvidia will own the systems it supplies to stop chip diversion, Huang says",
+    "description": "Jensen Huang apologised to the House Intelligence Committee on Thursday for his affair with Alice Huang and for how he handled his devices. In the same written statement, he set out a change to how Nvidia delivers its AI systems, aimed at stopping them from reaching China. CNBC obtained a copy of the testimony before",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-10T20:08:15+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/jensen-huang-nvidia-wef-davos-2026-arrival.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+    "title": "The FCC has failed to whack DJI’s latest mole",
+    "description": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-10T20:00:01+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+    "title": "Is Nvidia Too Big to Fail?",
+    "description": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Cybersecurity & Privacy",
+      "Gadgets & Hardware",
+      "Government & Policy",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-10T19:58:19+00:00",
+    "image_url": "https://media.wired.com/photos/6b19f380219cec4e676ef772/master/pass/Uncanny-Valley-Jensen-Huang-Testifies-Business.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
+    "title": "AWS lets AI agents search SageMaker models alongside company data",
+    "description": "Amazon SageMaker AI now registers models, feature groups, evaluators and datasets in AWS Glue Data Catalog, with lineage from source data to deployment. Linked to AWS Context, the catalogue can be searched in plain language by coding agents such as Claude Code and Kiro through MCP. It can also show assets from Databricks and Snowflake",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-10T19:58:02+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.androidcentral.com/streaming-tv/amazon/amazon-seeks-several-mobile-devices-in-2027-and-alexa-is-at-the-heart-of-it-all",
     "title": "Amazon seeks several 'mobile devices' in 2027, and Alexa is at the heart of it all",
     "description": "An Amazon exec opens up about its plans for 2027, and it looks like a whole bunch of \"mobile devices\" with Alexa are coming.",
@@ -1334,7 +1390,6 @@
     "title": "Huawei’s new Watch Air is impossibly thin, but doesn’t skimp on battery life",
     "description": "Huawei has launched the Watch Air, its thinnest smartwatch to date, measuring just 6.9mm thick and weighing a mere 27 grams. The company has managed to squeeze a rather large display, a titanium body, and a host of health tracking features into that slim profile, alongside a battery that promises five days of use. For",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T16:14:04+00:00",
@@ -1358,7 +1413,6 @@
     "title": "Replica Spacesuit at Embassy of Italy",
     "description": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T16:12:40+00:00",
@@ -1370,8 +1424,7 @@
     "title": "How to make your own ChatGPT 2026 Recap",
     "description": "If you don't want to wait for OpenAI to release it's own AI Recap, here's how you can make once yourself.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-10T16:10:38+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/4rRtoxVgKK3YRcKdVHqAqS-1920-80.jpg",
@@ -1778,19 +1831,6 @@
     "source_name": "GIZMODO.COM"
   },
   {
-    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-    "title": "Meet the man who designed Anthropic’s wild corporate structure",
-    "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-10T15:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
     "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
     "description": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
@@ -1812,6 +1852,19 @@
     "pub_date": "2026-12-10T15:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/the-game-awards-2026-live/l-intro-1796867752.jpg",
     "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "title": "Meet the man who designed Anthropic’s wild corporate structure",
+    "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-10T15:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
@@ -2298,54 +2351,5 @@
     "pub_date": "2026-12-10T13:26:33+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/031tkLlByos1mdTcH9pgeGa/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261210/p22#a261210p22",
-    "title": "Time names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a \"perplexing paradox\" and \"reluctant businessman\" (Billy Perrigo/Time)",
-    "description": "Billy Perrigo / Time:\nTime names Dario Amodei as its Person of the Year, citing Anthropic's role in AI and $1.5T IPO, and calls him a “perplexing paradox” and “reluctant businessman”  —  Billy Perrigo … The Rosewood hotel on Sand Hill Road is one of Silicon Valley's classic haunts …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T13:25:01+00:00",
-    "image_url": "http://www.techmeme.com/261210/i22.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261210/p21#a261210p21",
-    "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics (Joel Khalili/Wired)",
-    "description": "Joel Khalili / Wired:\nGerman AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a “nine-figure sum” to form new division Black Forest Labs Robotics  —  Black Forest Labs made its name building AI models that generate images.  It's betting it can use that technology to power robots …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T13:20:01+00:00",
-    "image_url": "http://www.techmeme.com/261210/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/uipath-signs-agreement-with-dubai-health-to-automate-claim-denials",
-    "title": "UiPath signs agreement with Dubai Health to automate claim denials",
-    "description": "UiPath has signed a memorandum of understanding with Dubai Health, the emirate’s public academic health system, to bring AI agents into its finance and insurance claims operations. The two organisations signed the agreement this week at GITEX Global 2026, the technology show running at Expo City Dubai until 11 December. Karl Crowther, UiPath’s vice-president of",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-10T13:11:10+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/uipath-dubai-health-signing-gitex-2026.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261210/p20#a261210p20",
-    "title": "Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch)",
-    "description": "Jagmeet Singh / TechCrunch:\nConduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation  —  Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T13:10:01+00:00",
-    "image_url": "http://www.techmeme.com/261210/i20.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
