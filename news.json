@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://www.techmeme.com/261210/p9#a261210p9",
+    "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut (Reuters)",
+    "description": "Reuters:\nSources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut  —  Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims to file documents for the planned Shanghai listing …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T09:55:02+00:00",
+    "image_url": "http://www.techmeme.com/261210/i9.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/chatgpt-will-now-cut-off-users-who-fixate-on-violence-and-lock-their-accounts-for-24-hours/",
+    "title": "ChatGPT will now cut off users who fixate on violence and lock their accounts for 24 hours",
+    "description": "OpenAI is rolling out new guardrails for ChatGPT that step in when a user shows a persistent fixation on violence. Instead of waiting for a major rule violation, the chatbot will now issue in-chat warnings, shut down concerning conversations, and even lock accounts for 24 hours while pointing people toward crisis support.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-10T09:50:39+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/chatgpt-ai-assistant-on-phone.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/korean-publishers-ai-licensing-platform",
     "title": "Korean publishers build a joint platform to license books to AI firms",
     "description": "South Korea’s largest publishing association will launch a platform through which publishers can license their books to AI companies. The scheme is one of the first attempts anywhere to organise a national book industry around selling training data on its own terms. The Korean Publishers Association (KPA) described the plan in an interview with Reuters,",
@@ -376,7 +400,6 @@
     "title": "Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia (Wall Street Journal)",
     "description": "Wall Street Journal:\nSome Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia  —  Companies react to tighter U.S. rules that target Southeast Asian countries  —  Now that Washington is making it harder for Nvidia …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-10T05:50:01+00:00",
@@ -507,8 +530,8 @@
   },
   {
     "link": "https://www.techmeme.com/261209/p64#a261209p64",
-    "title": "Researchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress: 1,500+ servers at 1,400+ orgs have been impacted (David Jones/Cybersecurity Dive)",
-    "description": "David Jones / Cybersecurity Dive:\nResearchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress: 1,500+ servers at 1,400+ orgs have been impacted  —  Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.",
+    "title": "Researchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress says 1,500+ servers at 1,400+ orgs are impacted (David Jones/Cybersecurity Dive)",
+    "description": "David Jones / Cybersecurity Dive:\nResearchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress says 1,500+ servers at 1,400+ orgs are impacted  —  Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.",
     "categories": [
       "Tech News"
     ],
@@ -943,17 +966,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run",
-    "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
-    "description": "Canva AI 2.0 wasn't quite working for the Aussie tech firm, so it rearchitected the new Cora from the ground up and the results are unbelievable.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/2UN6MoawKTsvVqTvqNYbfZ-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever",
     "title": "'We had our biggest launch ever and we thought we totally crushed it': This is why Canva rolled back AI 2.0, and why Cora is better than ever",
     "description": "Canva admits that its next-generation AI wasn't quite up to scratch, so it pulled it. What we've been left with now, though, is even better.",
@@ -962,6 +974,17 @@
     ],
     "pub_date": "2026-12-10T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/kdYKPYpiHdCYd9joj38ut6-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/canva-launches-end-to-end-cora-ai-as-a-successor-to-canva-ai-2-0-and-its-95-percent-cheaper-to-run",
+    "title": "Canva launches end-to-end Cora AI as a successor to Canva AI 2.0, and it's 95% cheaper to run",
+    "description": "Canva AI 2.0 wasn't quite working for the Aussie tech firm, so it rearchitected the new Cora from the ground up and the results are unbelievable.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-10T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/2UN6MoawKTsvVqTvqNYbfZ-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2223,27 +2246,5 @@
     "pub_date": "2026-12-09T19:05:07+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/microsoft-logo-office-building.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261209/p41#a261209p41",
-    "title": "Sources: Anduril has been selected to build autonomous \"wingman\" drones for the British Army's Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)",
-    "description": "Sylvia Pfeifer / Financial Times:\nSources: Anduril has been selected to build autonomous “wingman” drones for the British Army's Apache helicopters, beating European rivals like BAE Systems  —  Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T19:00:53+00:00",
-    "image_url": "http://www.techmeme.com/261209/i41.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-russos-are-once-again-begging-you-not-to-spoil-avengers-doomsday-2000850829",
-    "title": "The Russos Are Once Again Begging You Not to Spoil ‘Avengers: Doomsday’",
-    "description": "The directors penned a letter to fans urging them not to reveal secrets from the Marvel film, out December 18.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-09T19:00:25+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Ian-McKellen-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
