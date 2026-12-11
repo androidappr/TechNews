@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+    "title": "OpenAI Really Wants You to Know Its New Model Doesn’t Suck",
+    "description": "The company is trying to regain users' trust after its previous model, GPT-6.2 Astra, received scathing early reviews.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-11T21:59:01+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/ChatGPT-Astra-6.3-1280x854.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261211/p32#a261211p32",
+    "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
+    "description": "Adam Kovac / Scientific American:\nCryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse  —  A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T21:55:03+00:00",
+    "image_url": "http://www.techmeme.com/261211/i32.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
+    "title": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
+    "description": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free this weekend, no subscription required. Here’s how to watch it.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T21:46:03+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/charlie-brown-christmas.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
     "title": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
     "description": "Impressive. Huawei seems to have gotten around to copying an Apple product that Apple itself hasn’t actually made yet. Should it?\n\n\n\n more…",
@@ -9,6 +43,17 @@
     "pub_date": "2026-12-11T21:41:50+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/watch-air.webp?w=1600",
     "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://mashable.com/article/easy-pranks",
+    "title": "20 pranks that are easy to pull off (and only slightly mean)",
+    "description": "In the market for an epic prank? Here are some easy pranks that are simple to pull off and also not terrible. Win-win!",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T21:33:17+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/01kTaFZROkhOPvlvAXMQ4Gs/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
@@ -2238,50 +2283,5 @@
     "pub_date": "2026-12-11T15:54:45+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/vectadd.gif?w=710",
     "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trigonometry/",
-    "title": "Basic Trigonometry",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Basic Trigonometry To better understand certain problems involving aircraft and propulsion it is necessary to use some mathematical ideas from trigonometry, the study of triangles. Most people are introduced to trigonometry in high school. There are many complex parts to trigonometry, but on this page we are concerned chiefly with definitions and",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:54:27+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/trig.gif?w=708",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ratios-in-triangles/",
-    "title": "Ratios in Triangles",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Ratios in Triangles To better understand certain problems involving aircraft and propulsion it is necessary to use some mathematical ideas from trigonometry, the study of triangles. On another page, we have introduced the trigonometric functions sine, cosine, and tangent of the angles of a right triangle and described how these functions relate the magnitude of the",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:53:59+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/trigratio.gif?w=709",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://thenextweb.com/news/principal-cyberattack-401k-blackout-amex-mccormick",
-    "title": "Principal cyberattack leaves Amex and McCormick staff locked out of 401(k)s",
-    "description": "Employees at American Express, McCormick, and other US companies still cannot manage their 401(k) retirement savings. More than a week has passed since Principal Financial Group took its systems offline after a cyberattack. In filings on Thursday, the companies said a “blackout period” on their retirement plans will last until Principal restores its systems, Bloomberg’s",
-    "categories": [
-      "Business & Startups",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-11T15:53:13+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/principal-financial-group-corporate-two-des-moines.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-11-coleman-6-person-skydome-camping-tent-deal",
-    "title": "Colemans 6-person Skydome tent is on sale for its lowest price of the year: Save $55 on Amazon",
-    "description": "The Coleman six-person Skydome Camping Tent is on sale for $124.99 on Amazon. That's 31% off its usual sticker price of $179.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:51:19+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04DLFYbh8dzoPUH5azQQlq8/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
