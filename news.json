@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-11T23:13:05+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261211/p36#a261211p36",
+    "title": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)",
+    "description": "John Hewitt Jones / Politico:\nSource: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices  —  The White House is reviewing a plan for technology companies to fund an independent institute that would set safety standards …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T23:00:44+00:00",
+    "image_url": "http://www.techmeme.com/261211/i36.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications",
+    "title": "HP is betting on the agentic PC, and it doesn’t seem to have minimum specifications",
+    "description": "HP’s next generation of AI PCs prioritizes user experience over raw specifications, but what actually defines an agentic PC remains unclear.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T23:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/CVes7q6zjoWryC9rhN3Y4e-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
     "title": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
     "description": "It’s not mandatory — you can switch back to a password if you want.",
@@ -724,7 +760,6 @@
     "title": "Tesla’s steering-wheel-free Cybercab starts giving rides in Miami",
     "description": "Tesla has launched rides in its Cybercab, a two-seat robotaxi with no steering wheel or pedals, in Miami, its third city after Austin and Dallas. Florida records show 215 Cybercabs registered. The cars can only use DC fast chargers, so staff plug them in by hand. Waymo has about 300 robotaxis in Miami, and Miami-Dade",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T19:10:41+00:00",
@@ -2231,39 +2266,5 @@
     "pub_date": "2026-12-11T16:05:27+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg?w=600",
     "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "categories": [
-      "AI & Machine Learning",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-11T16:05:06+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-11-anker-solix-s2000-portable-power-station-deal",
-    "title": "Keep the lights on and save $300 with this deal on the Anker Solix S2000 power station",
-    "description": "As of Dec. 11, shop the Anker Solix S2000 Portable Power Station for just $699.98. That saves you $300.01 (aka 30%) on Anker's list price of $999.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T16:00:51+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00a2GhXrkFMQ2H0SVjJfh6G/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/blk-dating-app-review",
-    "title": "I tried BLK, the dating app for Black singles. I’d rather use Hinge.",
-    "description": "A review of the BLK dating app for Black singles, which has corny prompts and aggressive upsells. Is it worth it?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T16:00:37+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/reviews/01YmNRIMguOFpLNazW2gJXf/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
