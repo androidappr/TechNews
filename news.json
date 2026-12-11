@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://www.techradar.com/pro/apple-notes-review",
+    "title": "Apple Notes review",
+    "description": "An in-depth review of Apple Notes, the native note-taking app offered on Apple devices, covering its features, ease of use, and other essential factors.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T13:25:40+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/6cm43Y7jxHLaCzLiW9CzHA-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/phones/motorola/pantone-just-revealed-its-color-of-the-year-heres-an-early-look-at-the-cool-hue-we-expect-to-see-on-motorola-phones-in-2027",
+    "title": "Pantone just revealed its Color of the Year – here's an early look at the cool hue we expect to see on Motorola phones in 2027",
+    "description": "Pantone has revealed its 2027 Color of the Year, and it's likely to appear on Motorola devices next year.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T13:18:24+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ALJDN8RkWGnXM3Zu7x8QpK-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2342107/block-someone-on-tiktok-how-to/",
+    "title": "How to block someone on TikTok",
+    "description": "Learn how to block or unblock someone on TikTok without alerting them, bulk-block accounts from your comments and use Restricted Mode to filter your feed.",
+    "categories": [
+      "Mobile & Telecom",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-11T13:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-to-block-someone-on-tiktok/l-intro-1796897825.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/apple-homeview-27-3-chatgpt-claude-gemini-apps",
     "title": "Apple’s HomeView 27.3 opens its screen to ChatGPT, Claude and Gemini",
     "description": "Apple released HomeView Software 27.3 on Thursday. It is the first update with new features since the smart display shipped in November. The two updates before it only fixed bugs. One line in Apple’s release notes opens the device to rival AI assistants. “Supported third-party voice-based conversation apps automatically appear on HomeView when connected to",
@@ -113,6 +147,50 @@
     "source_name": "THEVERGE.COM"
   },
   {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/",
+    "title": "Forces on a Baseball",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Forces on a Baseball When a baseball is thrown or hit, the resulting motion of the ball is determined by Newton’s laws of motion. From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces. A force, which is a vector quantity,",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:59:54+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/ballforce-600x387-1-1.jpg?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/",
+    "title": "Drag on a Baseball",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Drag on a Baseball As an object moves through the air, the air resists the motion of the object. This resistance is called aerodynamic drag. Drag is present on all objects moving through the air from airliners to baseballs. Drag is the component of the aerodynamic force that is aligned and opposite",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:58:56+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/balldrag-600x377-1.jpg?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/",
+    "title": "Fly Ball Results",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Speed Angle Locale Temp. Press. Wind Drag Dist. 100 45 — — — — 0 669 100 45 CLE 60 29 0 .3 378 100 45 CLE 90 29 0 .3 387 100 45 CLE 35 29 0 .3 370 100 45 CLE 60 28 0 .3 384 100 45 CLE",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:58:37+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/ballforce-600x387-1-1.jpg?w=300",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/",
+    "title": "Curveball Trajectory",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Curveball Trajectory All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is generated are fairly complex, but the magnitude of the force F depends on the radius of the ball b, the spin of the",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:58:20+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/btraj-600x382-1.jpg?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
     "link": "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai",
     "title": "14-year Google engineer resigns, saying Google broke its AI weapons promise",
     "description": "Jeff Klingner spent almost his entire Google career on the Translate team. On Thursday he set out why he had resigned, in a public letter on a website he called Why I Left Google. “I am alarmed about the reckless pace of AI development at Google and the other frontier labs,” Klingner wrote. He gave",
@@ -125,6 +203,17 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive/",
+    "title": "Baseball Motion Interactive Simulator",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Baseball Motion Interactive Simulator Curveball With this simulator you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the lift and drag of an aircraft wing. General Instructions This program is designed to be interactive, so you",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:57:12+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/03/curveball.jpg?w=619",
+    "source_name": "NASA.GOV"
+  },
+  {
     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/",
     "title": "Curve Ball Pitch Interactive",
     "description": "BEGINNER’S GUIDE TO AERONAUTICS Curve Ball Pitch Interactive With this simulation you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the lift of an aircraft wing. General Instructions This program is designed to be interactive. There are",
@@ -132,7 +221,7 @@
       "Tech News"
     ],
     "pub_date": "2026-12-11T12:56:51+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/hit.jpg?w=300",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/ballforce-600x387-1-1.jpg?w=300",
     "source_name": "NASA.GOV"
   },
   {
@@ -143,7 +232,7 @@
       "Tech News"
     ],
     "pub_date": "2026-12-11T12:56:33+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/foilsimb.jpg?w=300",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/ballforce-600x387-1-1.jpg?w=300",
     "source_name": "NASA.GOV"
   },
   {
@@ -1018,7 +1107,6 @@
     "title": "Fury vs Joshua LIVE: Build-up, round-by-round updates, boxing stream details and how to watch",
     "description": "All the ways to watch Fury vs Joshua from anywhere in the world with live updates of the biggest fight in British boxing history.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T09:30:00+00:00",
@@ -1247,7 +1335,6 @@
     "title": "The Game Awards: The most exciting announcements from the show",
     "description": "BioShock is back, Dead Rising returns and Hazelight has a new co-op game. Here are the biggest reveals from The Game Awards.",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-11T07:29:51+00:00",
@@ -1311,6 +1398,39 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
+    "link": "https://www.wired.com/story/priceline-promo-code/",
+    "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
+    "description": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/hotels-com-coupon/",
+    "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
+    "description": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/lego-promo-code/",
+    "title": "Lego Promo Code | 20% Off December 2026",
+    "description": "Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/hydrow-discount-code/",
     "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
     "description": "Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.",
@@ -1352,39 +1472,6 @@
     ],
     "pub_date": "2026-12-11T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/priceline-promo-code/",
-    "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
-    "description": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/hotels-com-coupon/",
-    "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
-    "description": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/lego-promo-code/",
-    "title": "Lego Promo Code | 20% Off December 2026",
-    "description": "Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
     "source_name": "WIRED.COM"
   },
   {
@@ -2181,94 +2268,5 @@
     "pub_date": "2026-12-10T22:10:00+00:00",
     "image_url": "http://www.techmeme.com/261210/i50.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-matrix-animatrix-the-wachowskis-anime-anthology-2000851513",
-    "title": "‘The Animatrix’ Is Still a High-Water Mark for Hollywood Anime Anthologies",
-    "description": "'The Matrix' anime anthology remains a masterclass in expanding a universe without diluting what made it special.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T22:05:57+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/The-Animatrix-Anime-Still-1280x854.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-    "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-    "description": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T22:01:48+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/odyssey_boat.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-10T21:59:56+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-    "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-    "description": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-10T21:58:08+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-    "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-    "description": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-10T21:57:50+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
-    "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-    "description": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-10T21:52:47+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://gizmodo.com/a-hunter-ate-undercooked-bear-meat-and-parasitic-worms-left-him-gasping-for-air-2000851386",
-    "title": "A Hunter Ate Undercooked Bear Meat—and Parasitic Worms Left Him Gasping for Air",
-    "description": "Cases of trichinellosis are typically caused by undercooked game meat.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:45:50+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Brown-Bear-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/google-makes-it-easier-automate-browser-tasks-with-ai-skills-in-chrome/",
-    "title": "Google makes it easier to automate browser tasks with AI skills in Chrome",
-    "description": "Now, Google is making it even easier to make skills and adding some extra tricks to the kit.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-10T21:43:28+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/12-1.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
