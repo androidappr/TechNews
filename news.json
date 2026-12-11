@@ -1,5 +1,42 @@
 [
   {
+    "link": "https://www.techradar.com/health-fitness/fitness-trackers/fitbit-air-owners-are-getting-a-big-free-december-update-google-says-it-boosts-accuracy-and-adds-12-new-workouts-including-pickleball",
+    "title": "Fitbit Airs are getting an update to improve accuracy and add more workouts",
+    "description": "There are some useful upgrades heading to Fitbit Air devices over the next few weeks, and we've got the details.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:21:01+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/KFTnGgT9Xc3A9hhJaHzmHR-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+    "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
+    "description": "OpenAI has set up its first company in mainland China, a Shanghai unit called Aolian (Shanghai) Supply Chain Management, Chinese business magazine Caijing reported on Friday, citing official registration records. An OpenAI spokesperson on Friday told Reuters that the unit was set up “to support supply chain operations”. ChatGPT and OpenAI’s models are still not",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-11T12:15:49+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
+    "title": "Raging against the machines: London protesters call to put AI privacy in the people's hands — not Meta, Google, or OpenAI's",
+    "description": "As hundreds marched from Portland Place to Whitehall, we joined the crowd to ask whether democratic assemblies can draw hard red lines around agentic surveillance and unconsented data scraping.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:14:11+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/7qkizuuvffhJvwvCKDiohi-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://mashable.com/tech/tesla-cybercab-miami",
     "title": "Tesla launches Cybercab robotaxi service in Miami",
     "description": "Tesla has launched its Cybercab robotaxi service in Miami, Florida.",
@@ -213,6 +250,7 @@
     "title": "OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
     "description": "Eduardo Baptista / Reuters:\nOpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics  —  ChatGPT maker OpenAI has established its first subsidiary in mainland China, as it expands into consumer electronics, an industry with supply chains …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T11:05:28+00:00",
@@ -719,8 +757,7 @@
     "title": "Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries",
     "description": "Claude Duet no longer has a waitlist, and after weeks of waiting, I finally have Anthropic's work agent on my iPhone.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-11T08:22:51+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-duet-icon-featured.jpg?resize=440%2C292&ssl=1",
@@ -2235,39 +2272,5 @@
     "pub_date": "2026-12-10T19:58:19+00:00",
     "image_url": "https://media.wired.com/photos/6b19f380219cec4e676ef772/master/pass/Uncanny-Valley-Jensen-Huang-Testifies-Business.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
-    "title": "AWS lets AI agents search SageMaker models alongside company data",
-    "description": "Amazon SageMaker AI now registers models, feature groups, evaluators and datasets in AWS Glue Data Catalog, with lineage from source data to deployment. Linked to AWS Context, the catalogue can be searched in plain language by coding agents such as Claude Code and Kiro through MCP. It can also show assets from Databricks and Snowflake",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-10T19:58:02+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/streaming-tv/amazon/amazon-seeks-several-mobile-devices-in-2027-and-alexa-is-at-the-heart-of-it-all",
-    "title": "Amazon seeks several 'mobile devices' in 2027, and Alexa is at the heart of it all",
-    "description": "An Amazon exec opens up about its plans for 2027, and it looks like a whole bunch of \"mobile devices\" with Alexa are coming.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T19:53:28+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/toNvbWnU2ksQjHdk3DpQGD-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261210/p45#a261210p45",
-    "title": "Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times)",
-    "description": "Financial Times:\nSources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed  —  Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T19:50:01+00:00",
-    "image_url": "http://www.techmeme.com/261210/i45.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
