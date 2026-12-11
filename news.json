@@ -1,5 +1,89 @@
 [
   {
+    "link": "https://thenextweb.com/news/apple-homeview-27-3-chatgpt-claude-gemini-apps",
+    "title": "Apple’s HomeView 27.3 opens its screen to ChatGPT, Claude and Gemini",
+    "description": "Apple released HomeView Software 27.3 on Thursday. It is the first update with new features since the smart display shipped in November. The two updates before it only fixed bugs. One line in Apple’s release notes opens the device to rival AI assistants. “Supported third-party voice-based conversation apps automatically appear on HomeView when connected to",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-11T13:14:14+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/apple-homeview-smart-home-hub-on-sideboard.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/salesforce-noma-security-talks-1-7bn-ai-agents",
+    "title": "Salesforce in talks to buy Noma Security for up to $1.7bn, CTech reports",
+    "description": "Salesforce is negotiating to buy Noma Security, an Israeli startup that protects companies’ AI systems and agents, Meir Orbach reported for CTech, the English site of Calcalist, on Thursday. The price is estimated at about $1.6bn to $1.7bn. The talks have not yet produced a deal, CTech reported, and its story carried no comment from",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-11T13:07:19+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/salesforce-office-dubai-internet-city.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/we-dont-want-to-change-the-essence-of-the-story-star-wars-knights-of-the-old-republic-remake-directors-share-their-goals-for-the-kotor-remake-what-the-legends-tale-means-for-canon-and-what-players-can-expect",
+    "title": "‘We don’t want to change the essence of the story’ — Star Wars: Knights of the Old Republic Remake directors share their goals for the KOTOR remake, what the Legends tale means for canon, and what players can expect",
+    "description": "Star Wars: Knights of the Old Republic Remake game directors Ivan Zorkic and Uros Banjesevic have revealed what players can expect from the narrative RPG.",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-11T13:06:51+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Qb7xWbDwYVXXDtLU6g4Pqe-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/david-jones-data-breach-customer-information",
+    "title": "Australian retailer David Jones reports breach of customer data system",
+    "description": "Australian department store chain David Jones said on Friday that an outside party had accessed one of its systems holding customer information. The incident is the latest in a wave of attacks across the region, which has also hit Changi Airport in Singapore. The information accessed includes customers’ names, email and postal addresses, phone numbers,",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-11T13:03:12+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/david-jones-store-sydney-rain.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/millions-locked-out-of-retirement-plans-as-principal-outage-stretches-into-second-week-2000851700",
+    "title": "Millions Locked Out of Retirement Plans as Principal Outage Stretches Into Second Week",
+    "description": "Principal Financial Group has explained only that it restricted external access due to \"suspicious activity in our technology environment.\"",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T13:00:42+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/principal-screenshot-1280x720.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://gizmodo.com/the-best-sci-fi-fantasy-and-horror-book-and-audiobook-gifts-of-2026-2000849952",
+    "title": "The Best Sci-Fi, Fantasy, and Horror Book and Audiobook Gifts of 2026",
+    "description": "If you've got a pop culture fan who loves to read on your holiday gift list, io9's got you covered with these suggestions.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T13:00:20+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/books-gift-guide-2-3-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://gizmodo.com/index-01-ring-review-2000850987",
+    "title": "Index 01 Review: Pebble Made an AI Gadget I Can Actually Enjoy",
+    "description": "The Index 01, from the people behind Pebble smartwatches, is a ring that will eventually die, but it will have a lot of utility before it does.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T13:00:14+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Index-01-ring-review-01-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
     "title": "Meta’s Muse Charm is a little too cute",
     "description": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't",
@@ -27,6 +111,18 @@
     "pub_date": "2026-12-11T13:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai",
+    "title": "14-year Google engineer resigns, saying Google broke its AI weapons promise",
+    "description": "Jeff Klingner spent almost his entire Google career on the Translate team. On Thursday he set out why he had resigned, in a public letter on a website he called Why I Left Google. “I am alarmed about the reckless pace of AI development at Google and the other frontier labs,” Klingner wrote. He gave",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-11T12:57:30+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/google-mountain-view-android-oreo-statue.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/",
@@ -160,6 +256,116 @@
     "pub_date": "2026-12-11T12:47:15+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/MQcRxxPYtSpbsg7nrXABvQ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/torque-equation-kites/",
+    "title": "Torque Equation (Kites)",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Torque Equation (Kites) Newton’s Law of Motion and Torque Newton’s first law of motion specifies that when all the external forces on an object are balanced, there is no net external force and the object moves at a constant velocity or remains at rest (velocity equals zero). This law holds for both linear",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:46:45+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-131011-600x375-1.png?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-kites/",
+    "title": "Lift Equation (Kites)",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Lift Equation (Kites) An excellent way for students to gain a feel for aerodynamic forces is to fly a kite. Kites fly because of forces acting on the parts of the kite. Though kites come in many shapes and sizes, the forces which act on the kite are the same for all kites. You can compare these forces to the forces that act",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:46:27+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-133938-600x377-1.png?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-equation-kites/",
+    "title": "Drag Equation (Kites)",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Drag Equation (Kites) An excellent way for students to gain a feel for aerodynamic forces is to fly a kite. Kites fly because of forces acting on the parts of the kite. Though kites come in many shapes and sizes, the forces which act on the kite are the same for all kites. You can compare these forces to the forces that act",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:46:08+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-135921-600x368-1.png?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inclination-effect/",
+    "title": "Inclination Effect (Kites)",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Inclination Effect (Kites) An excellent way for students to gain a feel for aerodynamic forces is to fly a kite. Kites fly because of forces acting on the parts of the kite. Though kites come in many shapes and sizes, the forces which act on the kite are the same for all kites. You can compare these forces to the forces that act",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:45:52+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-141021-600x381-1.png?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effect/",
+    "title": "Downwash Effect",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Downwash Effect An excellent way for students to gain a feel for aerodynamic forces is to fly a kite. Kites fly because of forces acting on the parts of the kite. Though kites come in many shapes and sizes, the forces which act on the kite are the same for all kites. You can compare these forces to the forces that act on",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:45:35+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-142549-600x383-1.png?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/density-effects-interactive/",
+    "title": "Density Effects Interactive",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Density Effects Interactive Lift and Drag Lift is created by deflecting a moving fluid (liquid or gas), and drag is generated on a body in a wide variety of ways. From Newton’s second law of motion, the aerodynamic forces on the body (lift and drag) are directly related to the change in momentum of the fluid with time.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:45:18+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/03/density-effects.jpg?w=620",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/velocity-effects-interactive/",
+    "title": "Velocity Effects Interactive",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Velocity Effects Interactive Aerodynamic Forces Lift is created by deflecting a flow of air and drag is generated on a body in a wide variety of ways. From Newton’s second law of motion, the aerodynamic forces on the body (lift and drag) are directly related to the change in momentum of the fluid with time. The fluid momentum is equal to the",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:45:02+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/03/velocity.jpg?w=702",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kite-modeler-interactive-simulator/",
+    "title": "Kite Modeler Interactive Simulator",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Kite Modeler Interactive Simulator Flight of a Kite With this software you can study the physics and math which describe the flight of a kite. You can choose from several types of kites and change the shape, size, and materials to produce your own design. You can change the values of different",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:44:43+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-131011-600x375-1.png?w=300",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kites/",
+    "title": "Kites",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Kites Flying An excellent way for students to gain a feel for aerodynamic forces is to fly a kite. While the forces on all kites are the same, each kite flies a little differently. Some kites are highly maneuverable and some kites are very stable. There are kites with multiple control lines that can perform",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:44:23+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-143905-600x353-1.png?w=600",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kite-construction/",
+    "title": "Kite Construction",
+    "description": "BEGINNER’S GUIDE TO AERONAUTICS Kite Construction An excellent way for students to gain a feel for aerodynamic forces is to fly a kite. Kite flying is fun when done safely and you can learn many of the fundamentals of airplane aerodynamics because a kite is very much like an airplane. In fact, the Wright brothers used kites and gliders to learn the fundamentals before",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T12:44:06+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-10-144646-600x365-1.png?w=600",
+    "source_name": "NASA.GOV"
   },
   {
     "link": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-could-ditch-snapdragon-in-galaxy-s28-phones-as-chip-costs-climb",
@@ -824,6 +1030,7 @@
     "title": "After five years of silence, the Star Wars: Knights of the Old Republic Remake finally makes an appearance",
     "description": "It has been five long years since we first heard about a remake for Star Wars: Knights of the Old Republic. Following studio shakeups and radio silence, fans finally got their first real look at the modernized game, complete with returning voice actors and multi-platform release.",
     "categories": [
+      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-11T09:26:53+00:00",
@@ -871,6 +1078,7 @@
     "description": "HomeView 27.3 lets Apple's smart display run chatbots such as Claude, ChatGPT and Gemini, and adds Soundscapes plus a Siri fix for smart locks.",
     "categories": [
       "AI & Machine Learning",
+      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-11T09:13:08+00:00",
@@ -882,7 +1090,6 @@
     "title": "TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia)",
     "description": "Cheng Ting-Fang / Nikkei Asia:\nTSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area  —  PHOENIX, Arizona — Jenny Huang worked as a display industry engineer in Taiwan before quitting to move to Arizona in early 2023 …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T09:10:00+00:00",
@@ -895,7 +1102,6 @@
     "description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-11T09:07:13+00:00",
@@ -1105,39 +1311,6 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
-    "link": "https://www.wired.com/story/priceline-promo-code/",
-    "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
-    "description": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/hotels-com-coupon/",
-    "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
-    "description": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/lego-promo-code/",
-    "title": "Lego Promo Code | 20% Off December 2026",
-    "description": "Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/hydrow-discount-code/",
     "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
     "description": "Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.",
@@ -1179,6 +1352,39 @@
     ],
     "pub_date": "2026-12-11T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/priceline-promo-code/",
+    "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
+    "description": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/hotels-com-coupon/",
+    "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
+    "description": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/lego-promo-code/",
+    "title": "Lego Promo Code | 20% Off December 2026",
+    "description": "Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
     "source_name": "WIRED.COM"
   },
   {
@@ -2064,210 +2270,5 @@
     "pub_date": "2026-12-10T21:43:28+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/12-1.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
-    "title": "Bitrig gives you another reason to team up with a Mac mini",
-    "description": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac, giving the Mac mini more work to do.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:37:35+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bTA5dy56ybcJeQNWn9C9MBmZ4Q.jpg.avif?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/10/happy-hour-620/",
-    "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
-    "description": "Benjamin and Chance talk about the latest round of 27.3 betas, including the latest policy decisions for the app activity indicators on macOS, and how it is still an over-reach. Also, the HomeView might be getting a new Soundscapes app, Mark Gurman questions whether iOS is ready for the AI era, and Apple is reportedly developing a new fake leather material to replace TechWoven.\n\n\n\nAnd in Happy Hour Plus, Chance talks about his new car. Subscribe at 9to5mac.com/join, and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1.\n\n\n\n\nSponsored by Quince: Give the gift of quality this holiday season. Visit quince.com/happyhour for free shipping on your order and 365-day returns.\n\n\n\nSponsored by Glean: The enterprise AI platform bringing context to your business. Visit glean.com/happyhour to unlock an exclusive offer just for Happy Hour listeners.\n\n\n\nSponsored by Proton VPN: Keep your online activity private and secure. Get 70% off a two-year plan at protonvpn.com/happyhour.\n\n\n\nSponsored by Framer: Build a production-ready website without the handoffs. Visit framer.com/happyhour for 30% off a Framer Pro annual plan.\n\n\n\n\n\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:33:20+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-10T21:28:16+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/home-theater/youtube-now-has-a-hub-for-books-too/",
-    "title": "YouTube now has a hub for books, too.",
-    "description": "Now, the video giant has announced its very own hub for books, launching as a dedicated page on YouTube.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:24:47+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/youtube-books1.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
-    "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-    "description": "A developer created a social media app for the teeny console.",
-    "categories": [
-      "Social & Media",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-10T21:23:25+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://mashable.com/life/gta6-leads-game-awards-nominations-how-to-watch",
-    "title": "How to watch The Game Awards 2026 live: GTA 6 leads with 9 nominations",
-    "description": "The Game Awards honor the best in video games, and 'Grand Theft Auto VI' is the top contender.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:20:17+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05FFRiduSkGXY5ZXlZOMmZz/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-10T21:20:03+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-10T21:14:59+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/changi-airport-hack-passport-data-1-7-million-passengers",
-    "title": "Changi Airport hack exposes passport data of 1.7 million passengers",
-    "description": "Singapore’s Changi Airport is warning travellers to watch for scams after hackers took their booking records, its operator said on Thursday. Changi Airport Group found the intrusion on 6 December. It went public four days later. The attackers got into one of the group’s cloud computing environments, which hosts support systems, the company said in",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-10T21:14:00+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/jewel-changi-airport-rain-vortex-singapore.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/kash-patel-bet-big-on-nvidia-as-the-fbi-investigated-nvidia-chip-smuggling-2000851439",
-    "title": "Kash Patel Bet Big on Nvidia as the FBI Investigated Nvidia Chip Smuggling",
-    "description": "The FBI director bought a triple-leveraged chip fund on the day Trump paused tariffs, then bought back in this summer as his agency helped investigate Nvidia chip smuggling.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-10T21:10:42+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2025/09/kash-patel-sept-16-2025-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-    "description": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-10T21:09:57+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-    "description": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-10T21:09:39+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/time-person-of-the-year-2026-dario-amodei/",
-    "title": "Dario Amodei Is Time’s Person of the Year Amid AI’s ‘Dizzying Moment’",
-    "description": "Nobody embodies the contradictions and conundrums of the AI revolution quite like the CEO of Claude maker Anthropic.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-10T21:09:28+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2305298604.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-    "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-    "categories": [
-      "Cybersecurity & Privacy",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-10T21:02:53+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/",
-    "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
-    "description": "Three days after its EU rollout, Meta’s Muse has climbed to the top of the App Store’s free iPhone apps chart in all 27 member states. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:01:41+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
-    "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
-    "description": "Apple Watch has picked up another AI app. Grok Bot is now available on Apple Watch (currently on sale from $199), bringing voice calls with your bot to your wrist.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:01:33+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/sundance-film-festival-2027-genre-movies-list-2000851449",
-    "title": "All the Awesome-Sounding Genre Films Coming to Sundance 2027",
-    "description": "Films starring Olivia Cooke, Camila Mendes, FKA twigs, and Guy Pearce are among the weird and creepy films coming to Boulder.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-10T21:00:49+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Sundance-2027-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
-    "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-    "description": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
-    "categories": [
-      "Business & Startups",
-      "Gadgets & Hardware",
-      "Mobile & Telecom"
-    ],
-    "pub_date": "2026-12-10T21:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/androids-quick-share-can-automatically-back-up-photos-to-windows-pcs/l-intro-1796899422.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
