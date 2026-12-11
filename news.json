@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techradar.com/entertainment/how-to-watch/what-to-watch-this-weekend-best-picks-on-netflix-prime-disney-and-more",
+    "title": "What to watch this weekend — best picks on Netflix, Prime, Disney+ and more",
+    "description": "Stuck on what to watch this weekend? Here's a few pointer that'll help you find the perfect movie or TV show, and a helpful guide on how to watch them from anywhere",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T22:00:03+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/fKvRZQPvPqYhpeg99mCDLU-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
     "title": "OpenAI Really Wants You to Know Its New Model Doesn’t Suck",
     "description": "The company is trying to regain users' trust after its previous model, GPT-6.2 Astra, received scathing early reviews.",
@@ -21,6 +32,17 @@
     "pub_date": "2026-12-11T21:55:03+00:00",
     "image_url": "http://www.techmeme.com/261211/i32.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+    "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+    "description": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
+    "categories": [
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-11T21:50:15+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
@@ -737,8 +759,7 @@
     "title": "Karman Industries raises $320M at $1.6B to cool data centres without water",
     "description": "Karman Industries has raised a $320M Series B at a $1.6B valuation, co-led by Interlagos and Riot Ventures, with Google, Microsoft and Vertiv investing. Its 10MW cooling unit runs carbon dioxide in a closed loop and uses no water. Karman says it has more than 3GW of customer demand, but first deliveries have slipped from",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-11T18:52:32+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/silver-industrial-cooling-units-concrete-pad-pipes.avif",
@@ -903,7 +924,6 @@
     "title": "This is Microsoft’s new Windows 11 wallpaper",
     "description": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-11T18:10:38+00:00",
@@ -915,7 +935,6 @@
     "title": "Sources: US officials and AI labs discuss \"soft nationalization\", like classifying frontier research, but many top researchers would struggle to get clearances (Axios)",
     "description": "Axios:\nSources: US officials and AI labs discuss “soft nationalization”, like classifying frontier research, but many top researchers would struggle to get clearances  —  Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T18:10:02+00:00",
@@ -927,7 +946,6 @@
     "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
     "description": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on. According to",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-11T18:09:24+00:00",
@@ -951,8 +969,7 @@
     "title": "Databricks builds a small AI model to search company data for its agents",
     "description": "Databricks has released Instructed-Retriever-2, a search model that its Genie agents call to find evidence in tables, documents and apps such as Slack and Jira. In Databricks’ own tests it beats GPT-6 Luna and Claude Haiku 5.5 at about half their latency, and with a new Wide & Deep mode it posts the top overall",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-11T18:05:36+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/databricks-data-ai-company-banner-cannes-lions-2026.avif",
@@ -963,7 +980,6 @@
     "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
     "description": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-11T18:02:18+00:00",
@@ -1993,7 +2009,6 @@
     "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-11T16:10:27+00:00",
@@ -2258,30 +2273,6 @@
     ],
     "pub_date": "2026-12-11T15:55:17+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/vectcomp.gif?w=708",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-components/",
-    "title": "Vector Components",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Vector Components Math and science were invented by humans to describe and understand the world around us. We observe that there are some quantities and processes in our world that depend on the direction in which they occur, and there are some quantities that do not depend on direction. Mathematicians and scientists call",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:55:01+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/vectpart.gif?w=710",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vector-addition/",
-    "title": "Vector Addition",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Vector Addition Math and science were invented by humans to describe and understand the world around us. We observe that there are some quantities and processes in our world that depend on the direction in which they occur, and there are some quantities that do not depend on direction. Mathematicians and scientists call",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:54:45+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/vectadd.gif?w=710",
     "source_name": "NASA.GOV"
   }
 ]
