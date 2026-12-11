@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techmeme.com/261211/p1#a261211p1",
+    "title": "The US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images (Matthew Green/@matthew_d_green)",
+    "description": "Matthew Green / @matthew_d_green:\nThe US House adds the STOP CSAM Act to the must-pass National Defense Authorization Act, potentially forcing cloud services to scan encrypted files and images  —  I realize everyone has bigger things to worry about right now. But while everyone was distracted, representatives in the House managed to sneak the entire STOP CSAM act into the FY2027 NDAA bill. This imposes a liability regime that will likely require scanning of all encrypted...",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T05:40:02+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/home-theater/gooogles-new-transcription-ai-models-will-make-sure-gemini-hears-you-right-and-youtubes-captions-arent-a-mess/",
     "title": "Google’s new transcription AI models will make sure Gemini hears you right, and YouTube’s captions aren’t a mess",
     "description": "Google unveiled two new transcription AI models–Gemini Transcribe 1 and Gemini Transcribe Live 1–that will improve the speech recognition within the Gemini AI and improve the accuracy of the YouTube captions (including shorts) by cutting the batch word error rates down to 2.2%. It supports up to 93 languages right out of the box and",
@@ -279,7 +290,6 @@
     "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
     "description": "Rebecca Bellan / TechCrunch:\nJeff Klingner, a Google engineer for 14 years, resigned from his role because he was “alarmed about the reckless pace of AI development” at the company  —  Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T01:45:01+00:00",
@@ -2259,16 +2269,5 @@
     "pub_date": "2026-12-10T16:45:58+00:00",
     "image_url": "http://www.techmeme.com/261210/i33.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems",
-    "title": "NemesIIS exploitation surges as attackers target vulnerable IIS systems",
-    "description": "NemesIIS exploitation surges as hackers target more than 2,200 servers running Microsoft's IIS software, stealing credentials and deploying malicious software.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-10T16:45:45+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/pVCXKrhThqmUjYVSZBjV5Z-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
