@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
+    "title": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
+    "description": "It’s not mandatory — you can switch back to a password if you want.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T22:47:44+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2306269555.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261211/p35#a261211p35",
     "title": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system (New York Times)",
     "description": "New York Times:\nMaryland Governor Wes Moore declares a state of emergency, saying a “coordinated, AI driven” cyberattack had caused outages in its unemployment benefits system  —  The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
@@ -10,6 +21,17 @@
     "pub_date": "2026-12-11T22:45:02+00:00",
     "image_url": "http://www.techmeme.com/261211/i35.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+    "description": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T22:44:19+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/11/apple-pay-dominos-pizza-35-percent-off/",
@@ -23,6 +45,18 @@
     "source_name": "9TO5MAC.COM"
   },
   {
+    "link": "https://www.cnet.com/tech/mobile/apple-four-iphone-pro-max-models-2027/",
+    "title": "Apple Might Have Four Pro Models Next Year, Some With Curved Displays",
+    "description": "One report says two of the phones will have quad-curved displays.",
+    "categories": [
+      "Breaking News",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-11T22:36:49+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2295914613.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.androidcentral.com/apps-software/android-auto/android-autos-big-redesign-is-rolling-out-in-beta-now-heres-how-to-get-it",
     "title": "Android Auto’s big redesign is rolling out in beta now — here’s how to get it",
     "description": "Google's Android Auto overhaul is here, and drivers are still waiting for widgets.",
@@ -33,6 +67,18 @@
     "pub_date": "2026-12-11T22:33:43+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/9CjKbkmiF9o3kcwsXYsbTd-1920-80.jpg",
     "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
+    "title": "Meta Will Start Blocking AI Agents From WhatsApp",
+    "description": "Agent apps like Instinct are already moving to other platforms.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-11T22:27:30+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/02becf02-6f98-48bc-82d0-4ea3b698fb2f.jpg",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://www.techmeme.com/261211/p34#a261211p34",
@@ -817,7 +863,6 @@
     "title": "The future of printing might not actually be printing – and HP knows it",
     "description": "HP head of print tells us how AI-powered scanning could bridge the gap between physical and digital as print evolves.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T19:00:00+00:00",
@@ -887,6 +932,7 @@
     "title": "Apple TV has two of its biggest hit shows returning early next year",
     "description": "Apple TV has a strong lineup of shows in early 2027, including the return of two of its biggest hit series. Here’s what’s coming.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T18:40:04+00:00",
@@ -2219,52 +2265,5 @@
     "pub_date": "2026-12-11T16:00:37+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/reviews/01YmNRIMguOFpLNazW2gJXf/hero-image.png",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261211/p13#a261211p13",
-    "title": "Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register)",
-    "description": "Joab Jackson / The Register:\nGoogle puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work  —  PyTorch is victorious  —  In case you need someone to call it: PyTorch just won the decade-long competitive battle with TensorFlow for the future of AI development.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T16:00:14+00:00",
-    "image_url": "http://www.techmeme.com/261211/i13.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/how-to-listen/fury-vs-joshua-bbc-radio-5-live",
-    "title": "How to listen to Fury vs Joshua on BBC Radio 5 Live from anywhere in the world",
-    "description": "Here's how you can listen to coverage of Fury vs Joshua from anywhere in the world on BBC Radio 5 Live.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/YQHLePZG7VkctFppeXq8Yk-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-    "title": "Jensen Huang had another bad day in Congress",
-    "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-11T15:59:27+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/cool-tech/editing-images-using-ai-can-change-your-memroy/",
-    "title": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences, warn researchers",
-    "description": "Every modern smartphone now boasts one or another iteration of AI photo and video editing tools on its device. While names could be different, the functionality is more or less the same: you take the photo, tap edit, and make photo bombers go away, add more clouds, or make yourself look flawless (which you already",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-11T15:57:31+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/samsung-galaxy-z-fold8-ultra-review-3-1.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
