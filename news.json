@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techmeme.com/261211/p37#a261211p37",
+    "title": "DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)",
+    "description": "Lindsey Wilkinson / FedScoop:\nDHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable  —  Its Continuous Diagnostics and Mitigation program supports 96 federal agencies by providing asset management, identity management and network security management tools.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T23:30:01+00:00",
+    "image_url": "http://www.techmeme.com/261211/i37.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
     "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including",
@@ -34,6 +45,18 @@
     "pub_date": "2026-12-11T23:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/CVes7q6zjoWryC9rhN3Y4e-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription",
+    "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal",
+    "description": "1min.AI gives you lifetime access to dozens of AI models for just $69.97",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T23:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/00LsmJavWojWujTZBw41vdS/hero-image.webp",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.cnet.com/tech/services-and-software/google-biometrics-default-buying-apps/",
@@ -678,7 +701,6 @@
     "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
     "description": "See where delivery drone noise is becoming a problem and how you can track it.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-11T19:25:36+00:00",
@@ -702,7 +724,6 @@
     "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
     "description": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-11T19:24:02+00:00",
@@ -714,7 +735,6 @@
     "title": "Historical Wind Tunnel Gallery",
     "description": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T19:22:28+00:00",
@@ -1327,7 +1347,6 @@
     "title": "Motorola's leaked camera-equipped earbuds might let its AI see what's going on",
     "description": "Camera-equipped open-earbuds could be what Motorola has up its sleeve next year. Rumors suggest an upcoming tech event could show us more.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T17:28:40+00:00",
@@ -2243,28 +2262,6 @@
     ],
     "pub_date": "2026-12-11T16:06:17+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/cruise.jpg?w=704",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
-    "title": "Range-Constant Velocity",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Range-Constant Velocity Speed As discussed on the airplane cruise slide, an airplane can maintain a constant speed and level flight, in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed as described",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T16:05:45+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/range-600x380-1.jpg?w=600",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/",
-    "title": "Maximum Flight Time",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Maximum Flight Time Aircraft Range An airplane can cruise at a constant speed and level flight in which the lift is equal to the weight, and the thrust is equal to the drag. Since there is no net external force on the aircraft, the aircraft maintains a constant airspeed, as described by Newton’s first law of",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T16:05:27+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg?w=600",
     "source_name": "NASA.GOV"
   }
 ]
