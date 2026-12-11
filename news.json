@@ -1,5 +1,38 @@
 [
   {
+    "link": "https://gizmodo.com/congress-hid-a-potential-encryption-killer-in-a-4110-page-defense-bill-2000851937",
+    "title": "Congress Hid a Potential Encryption Killer in a 4,110-Page Defense Bill",
+    "description": "Nothing says national defense like a new reason to scan your personal data.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T20:40:45+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/09/congress-technology-1280x858.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
+    "title": "This one macOS setting has made my Downloads folder much less cluttered",
+    "description": "Depending on what your workflow looks like, you might deal with large volumes of compressed files. This little-known macOS setting makes it much easier to handle them.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T20:36:55+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/zip-downloads.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://gizmodo.com/blue-eye-samurai-mizu-taigen-season-2-romance-ship-2000851826",
+    "title": "‘Blue Eye Samurai’ Should Leave This Ship Behind in Season 2",
+    "description": "Please stop trying to make Taigen and Mizu happen, Netflix.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-11T20:30:21+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/BLUE-EYE-SAMURAI-Taigen-Mizu-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
     "title": "iOS 27.3 launches next week: Here are my three favorite new features",
     "description": "iOS 27.3 is almost here, with a launch coming on iPhone in the next few days. Here are my three favorite new features after a month of testing.\n\n\n\n more…",
@@ -98,7 +131,6 @@
     "title": "The Verge’s 2026 holiday gift guide",
     "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-11T20:00:00+00:00",
@@ -1506,8 +1538,7 @@
     "title": "Cloudflare open-sources Infire, its AI engine, as new models outpace it",
     "description": "Cloudflare has open-sourced Infire, the Rust inference engine it built to get more out of each GPU, as a research reference under Apache 2.0. It says Infire beat SGLang in its own tests but is a generation behind on new models. It will not use Infire for new deployments and will build on SGLang and",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-11T16:43:12+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/glowing-globe-gpu-chip-server-isometric-illustration.avif",
@@ -1673,6 +1704,7 @@
     "title": "Antarctica’s Highest Mountains Were Once Connected to Texas, Scientists Say",
     "description": "“As we kept finding these pieces of evidence, we kept thinking to ourselves, ‘People are going to think we cooked the data.’”",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-11T16:30:50+00:00",
@@ -2255,39 +2287,6 @@
     ],
     "pub_date": "2026-12-11T15:36:02+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/realspec.gif?w=710",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/stagnation-temperature/",
-    "title": "Stagnation Temperature",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Stagnation Temperature As an object moves through a gas, the gas molecules near the object are disturbed and move around the object. Aerodynamic forces are generated between the gas and the object and the magnitude of these forces depend on many factors associated with the object and the gas. The speed of the object relative",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:35:46+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/07/stagtmp.gif?w=709",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-11-bose-sport-open-earbuds-deal",
-    "title": "The newly released Bose Sport Open earbuds are now $50 cheaper",
-    "description": "The Bose Sport Open earbuds are still on sale at Amazon for their Black Friday price. Save $50 on the new cuff-style open earbuds.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:33:57+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/00eNhNmpY4EStD25lzLTlEw/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-mass/",
-    "title": "Conservation of Mass",
-    "description": "BEGINNER’S GUIDE TO AERONAUTICS Solid Mechanics The conservation of mass is a fundamental concept of physics along with the conservation of energy and the conservation of momentum. Within some problem domain, the amount of mass remains constant–mass is neither created nor destroyed. This seems quite obvious, as long as we are not talking about black",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T15:33:55+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-23-095938.png?w=900",
     "source_name": "NASA.GOV"
   }
 ]
