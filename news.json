@@ -1,5 +1,77 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "description": "OpenAI reportedly missed most of its revenue targets in November.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-12T17:27:55+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://gizmodo.com/spider-verse-and-sonic-4-are-some-of-the-biggest-trailers-ever-2000852082",
+    "title": "‘Spider-Verse’ and ‘Sonic 4’ Are Some of the Biggest Trailers Ever",
+    "description": "Excited for 'Beyond the Spider-Verse' or 'Sonic 4'? Tracking metrics show you probably are, and by quite a lot.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-12T17:25:32+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Beyond-Spider-Verse-Trailer-14-1280x854.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-12T17:24:57+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+    "title": "Ledger tells Taproot users to move funds",
+    "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account",
+    "categories": [
+      "Breaking News",
+      "Crypto & Web3",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-12T17:20:14+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2337717/popular-gadgets-services-lost-support-2026/",
+    "title": "10 popular gadgets and services that lost support in 2026",
+    "description": "2026 brought a lot of changes to the tech landscape, including the sunsetting of various devices.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-12T17:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/10-popular-gadgets-and-services-that-lost-support-in-2026/l-intro-1796230518.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/",
+    "title": "These settings can help stop your smart TV from spying on you",
+    "description": "In the alleged name of better recommendations and targeted ads, your smart TV is probably spying on you. Here's how to cut that off in the settings.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-12T17:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/these-settings-can-help-stop-your-smart-tv-from-spying-on-you/l-intro-1796404926.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261212/p15#a261212p15",
     "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
     "description": "Eli Tan / New York Times:\nSome US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work  —  As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
@@ -21,6 +93,17 @@
     "pub_date": "2026-12-12T17:03:02+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-pay-pay-later-paypal.webp?w=1600",
     "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2337940/how-to-connect-bluetooth-headphones-nintendo-switch/",
+    "title": "How to connect your Bluetooth headphones to your Nintendo Switch",
+    "description": "Want to use Bluetooth headphones with your Nintendo Switch or Switch 2? Here's how to pair them, fix connection hiccups and work around mic and lag limits.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-12T17:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-to-connect-your-bluetooth-headphones-to-your-nintendo-switch/l-intro-1796407658.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.engadget.com/2337957/casting-vs-screen-mirroring-to-tv-differences/",
@@ -382,17 +465,6 @@
     "source_name": "THEVERGE.COM"
   },
   {
-    "link": "https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/",
-    "title": "What actually shows up on TSA's airport security body scanners?",
-    "description": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-12T14:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/what-actually-shows-up-on-tsas-airport-security-body-scanners/l-intro-1796411349.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors",
     "title": "Fake GTA VI PC installers seen distributing infostealers and backdoors",
     "description": "No, GTA VI is not out for PC yet - these are just criminals going after your passwords.",
@@ -402,6 +474,17 @@
     "pub_date": "2026-12-12T14:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/d6hyJSK4zeovfpUATgzRGZ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/",
+    "title": "What actually shows up on TSA's airport security body scanners?",
+    "description": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-12T14:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/what-actually-shows-up-on-tsas-airport-security-body-scanners/l-intro-1796411349.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
@@ -2152,83 +2235,5 @@
     "pub_date": "2026-12-11T19:49:32+00:00",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
     "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261211/p25#a261211p25",
-    "title": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)",
-    "description": "Axios:\nAnthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts  —  Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T19:45:01+00:00",
-    "image_url": "http://www.techmeme.com/261211/i25.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/unemployment-benefits-hack-what-to-know",
-    "title": "At least 17 state unemployment websites hacked: What you need to know",
-    "description": "Nearly two dozen states were affected by a cyberattack that exposed the personal information of those seeking unemployment assistance.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T19:44:47+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01YGxRKLamEpckwpb4E5zBK/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
-    "title": "ChatGPT gets a huge GPT 6.3 Astra upgrade that lets it understand audio, video, and work autonomously for a day",
-    "description": "One of the most notable capabilities of GPT-6.3 Astra is native understanding of audio and video.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-11T19:43:12+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/GPT-6.3-Astra.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
-    "title": "OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses",
-    "description": "OpenAI launched GPT-6.3 Astra on Friday. Its system card shows the model achieved code execution in Chrome’s renderer in 90% of tests on recent bugs, up from 60% for GPT-6.2 Astra. It meets OpenAI’s Critical cyber threshold, like its predecessors. OpenAI says it is more persistent, more likely to proceed without permission, and more likely",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-11T19:40:03+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261211/p24#a261211p24",
-    "title": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 (Anthropic)",
-    "description": "Anthropic:\nAnthropic study that includes “Model 7” data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028  —  Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we're likely only a few years away …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T19:40:01+00:00",
-    "image_url": "http://www.techmeme.com/261211/i24.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/children-of-blood-and-bone-red-carpet-livestream",
-    "title": "How to watch the star-studded Children of Blood and Bone red carpet show",
-    "description": "Here's how to watch the \"Children of Blood and Bone\" red carpet show from its historic Lagos premiere for free on YouTube, including the livestream start time.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T19:39:47+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01BnDUhqlwv57QFhteMz0cW/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/scientists-are-sounding-the-alarm-over-next-years-hurricane-season-you-can-guess-why-2000851832",
-    "title": "Scientists Are Sounding the Alarm Over Next Year’s Hurricane Season—You Can Guess Why",
-    "description": "The 2026 Atlantic hurricane season was remarkably calm, but next year could be a totally different story.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T19:35:49+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/04/Hurricane-Milton-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
