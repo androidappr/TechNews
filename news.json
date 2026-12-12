@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout,",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-12T19:13:02+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261212/p17#a261212p17",
+    "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
+    "description": "Dietrich Knauth / Reuters:\nCharacter.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog  —  Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty about the ages …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-12T19:00:01+00:00",
+    "image_url": "http://www.techmeme.com/261212/i17.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+    "title": "What does the toggle switch do on your GPU?",
+    "description": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-12T19:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/what-does-the-toggle-switch-do-on-your-gpu/l-intro-1796147370.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
     "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
     "description": "If you’re like me and bought an iPhone Duo, you’re likely a bit disappointed by the options on the market to prop it up on a table. Apple’s official $129 folio with kickstand is expensive, flimsy, and gets in the way of the outer display. MagSafe wallets that turn into kickstands are too tall for the back of the phone, and there aren’t many good third party cases yet.\n\n\n\nThat said, the perfect option for an iPhone Duo kickstand might’ve actually been hiding in plain sight all along.\n\n\n\n more…",
@@ -501,7 +537,6 @@
     "title": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)",
     "description": "Rachel Millard / Financial Times:\nThe UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites “remain safe and secure”  —  The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-12T15:10:46+00:00",
@@ -937,6 +972,17 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
+    "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+    "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+    "description": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-12T10:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c3c41068bd785f691179b/master/pass/My-Family-Has-Put-This-Blanket-Through-a-Year-of-Hard-Use.-I%E2%80%99d-Buy-It-Again.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
     "description": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
@@ -946,17 +992,6 @@
     ],
     "pub_date": "2026-12-12T10:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-    "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-    "description": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-12T10:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c3c41068bd785f691179b/master/pass/My-Family-Has-Put-This-Blanket-Through-a-Year-of-Hard-Use.-I%E2%80%99d-Buy-It-Again.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2206,38 +2241,5 @@
     "pub_date": "2026-12-11T20:46:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/congress-hid-a-potential-encryption-killer-in-a-4110-page-defense-bill-2000851937",
-    "title": "Congress Hid a Potential Encryption Killer in a 4,110-Page Defense Bill",
-    "description": "Nothing says national defense like a new reason to scan your personal data.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T20:40:45+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/09/congress-technology-1280x858.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
-    "title": "This one macOS setting has made my Downloads folder much less cluttered",
-    "description": "Depending on what your workflow looks like, you might deal with large volumes of compressed files. This little-known macOS setting makes it much easier to handle them.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T20:36:55+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/zip-downloads.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/blue-eye-samurai-mizu-taigen-season-2-romance-ship-2000851826",
-    "title": "‘Blue Eye Samurai’ Should Leave This Ship Behind in Season 2",
-    "description": "Please stop trying to make Taigen and Mizu happen, Netflix.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T20:30:21+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/BLUE-EYE-SAMURAI-Taigen-Mizu-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
