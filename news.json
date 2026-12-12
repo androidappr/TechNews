@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-12T20:50:56+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
+    "title": "What is considered a midrange graphics card?",
+    "description": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-12T20:45:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/what-is-considered-a-midrange-graphics-card/l-intro-1796669200.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
     "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
     "description": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
@@ -1135,17 +1158,6 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
-    "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-    "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-    "description": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-12T10:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c3c41068bd785f691179b/master/pass/My-Family-Has-Put-This-Blanket-Through-a-Year-of-Hard-Use.-I%E2%80%99d-Buy-It-Again.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
     "description": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
@@ -1155,6 +1167,17 @@
     ],
     "pub_date": "2026-12-12T10:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+    "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+    "description": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-12T10:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c3c41068bd785f691179b/master/pass/My-Family-Has-Put-This-Blanket-Through-a-Year-of-Hard-Use.-I%E2%80%99d-Buy-It-Again.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2225,27 +2248,5 @@
     "pub_date": "2026-12-11T21:59:23+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/1_c35ee6.jpg",
     "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
-    "title": "OpenAI Really Wants You to Know Its New Model Doesn’t Suck",
-    "description": "The company is trying to regain users' trust after its previous model, GPT-6.2 Astra, received scathing early reviews.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-11T21:59:01+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/ChatGPT-Astra-6.3-1280x854.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261211/p32#a261211p32",
-    "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
-    "description": "Adam Kovac / Scientific American:\nCryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse  —  A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-11T21:55:03+00:00",
-    "image_url": "http://www.techmeme.com/261211/i32.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
