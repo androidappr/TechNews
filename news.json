@@ -1,5 +1,93 @@
 [
   {
+    "link": "https://thenextweb.com/news/microsoft-365-outage-teams-azure-front-door-west-europe",
+    "title": "Microsoft 365 outage hits Teams and OneDrive in Europe after Azure failure",
+    "description": "Microsoft is investigating an outage that has cut some users, mostly in Europe, off from Teams, SharePoint, OneDrive and other Microsoft 365 services. It traced the problem to Azure Front Door in West Europe and has rerouted traffic, with early signs of recovery. It came hours after an 11-hour Azure Storage failure, and weeks after",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-14T18:41:22+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/smartphone-microsoft-teams-logo-wooden-desk.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
+    "title": "Apple just launched a revamped Health app – here’s what’s new",
+    "description": "Historically a rather bare-bones app, Health now has more actionable insights.",
+    "categories": [
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-14T18:40:41+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/john-ternus-siri-ai-omr-podcast-apple-passive",
+    "title": "Apple CEO John Ternus says he uses Siri AI ‘many times a day’",
+    "description": "Apple chief executive John Ternus says he uses Siri AI “many times a day”. He also rejected the idea that Apple has sat out the AI race. He made the comments on the German OMR Podcast, recorded during his first trip to Germany as CEO. Host Philipp Westermeyer, the founder of OMR, met Ternus at",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Mobile & Telecom",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-14T18:40:03+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/john-ternus-portrait-dark-shirt-smiling.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/ai-hackers-have-a-surprisingly-human-weakness-video-games-2000852361",
+    "title": "AI Hackers Have a Surprisingly Human Weakness: Video Games",
+    "description": "Turns out Claude is also all about gaming on company time.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T18:35:46+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/robot-on-couch-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261214/p40#a261214p40",
+    "title": "Apple delays the public release of Siri Recap and Live Rewind to \"refine them and address feedback\" following privacy concerns about the features (Victoria Song/The Verge)",
+    "description": "Victoria Song / The Verge:\nApple delays the public release of Siri Recap and Live Rewind to “refine them and address feedback” following privacy concerns about the features  —  The features were originally supposed to arrive this year. … Apple is delaying Siri Recap and Live Rewind …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T18:35:01+00:00",
+    "image_url": "http://www.techmeme.com/261214/i40.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.wired.com/review/tru-tone-christmas-lights/",
+    "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+    "description": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T18:32:41+00:00",
+    "image_url": "https://media.wired.com/photos/6b2033e903c664ea12417564/master/pass/Review--Tru-Tone-Christmas-Lights.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-14T18:32:19+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261214/p39#a261214p39",
     "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more (Zac Hall/9to5Mac)",
     "description": "Zac Hall / 9to5Mac:\nApple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more  —  Apple has released iOS 27.3 for iPhone.  Alongside the redesigned Health app and new Siri AI features, the update brings smaller changes …",
@@ -48,6 +136,17 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
+    "link": "https://www.cnet.com/tech/mobile/apple-gym-strength-fitness-plus-feature-review/",
+    "title": "Apple’s New Gym Strength Feature Pushes Me Harder Than I Push Myself",
+    "description": "I spent three weeks testing the new Fitness Plus feature to see if a strength training plan built around my schedule, equipment and abilities could turn this newbie into a gym rat.",
+    "categories": [
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-14T18:26:40+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/FitnessPlus.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
     "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
     "description": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI. Here are Apple’s full iOS 27.3 release notes.\n\n\n\n more…",
@@ -60,6 +159,19 @@
     "source_name": "9TO5MAC.COM"
   },
   {
+    "link": "https://thenextweb.com/news/instinct-ai-agent-booking-expedia-hotel-bookings",
+    "title": "Instinct’s AI agent can now book Booking.com and Expedia hotels by text",
+    "description": "Instinct has partnered with Booking.com and Expedia so its AI agent can book hotels directly for US users, Bloomberg reported. Travel is a third of what users spend through Instinct. The deals could let the free, invite-only service earn transaction fees. Meta’s Muse already books Expedia hotels, while ChatGPT and Claude plug-ins only search. Instinct,",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-14T18:25:05+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/nasa-probe-detects-giant-wispy-structure-at-the-edge-of-the-solar-system-2000852292",
     "title": "NASA Probe Detects Giant Wispy Structure at the Edge of the Solar System",
     "description": "\"We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like.\"",
@@ -70,6 +182,18 @@
     "pub_date": "2026-12-14T18:25:03+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/IMAP_Ribbon-1280x853.jpg",
     "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/akira-ransomware-takedown-europol-romania-arrest",
+    "title": "Police hit 300+ Akira ransomware servers and arrest a suspect in Romania",
+    "description": "Police in Europe, the US and Asia have seized or disrupted more than 300 servers and domains used by the Akira ransomware group. They also arrested one suspect in Romania. Europol and Eurojust, the EU’s police and judicial agencies, coordinated the action, which took place on 9 December. Europol announced the results on Monday and",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-14T18:23:08+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/swiss-federal-police-officer-search-europol-akira-action-day.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
@@ -87,6 +211,7 @@
     "title": "Apple releases macOS 27.3 Golden Gate, here’s everything new",
     "description": "Following three betas and one release candidate, Apple is now rolling out macOS 27.3 officially to all users. Here’s what’s new.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T18:18:46+00:00",
@@ -216,6 +341,7 @@
     "title": "HomePod 27.3 and visionOS 27.3 now available, here’s what’s new",
     "description": "Apple has released its full lineup of 27.3 software updates, including HomePod 27.3 and visionOS 27.3. Here’s what’s new.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T18:13:44+00:00",
@@ -227,6 +353,7 @@
     "title": "Apple releases iPadOS 27.3, here’s everything new for iPad",
     "description": "iPadOS 27.3 is available now for iPad users, and it’s packed with a variety of new features. Here’s what’s new.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T18:13:12+00:00",
@@ -297,7 +424,7 @@
   {
     "link": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
     "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
-    "description": "The internet is losing its mind over a blue five-gallon pail. The inventor spoke to WIRED about how his MultiPail became \"Bucket 2.\"",
+    "description": "The internet is losing its mind over a blue 5-gallon pail. The inventor spoke to WIRED about how his MultiPail became “Bucket 2.”",
     "categories": [
       "Gadgets & Hardware",
       "Social & Media"
@@ -443,6 +570,7 @@
     "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
     "description": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.",
     "categories": [
+      "Breaking News",
       "Business & Startups",
       "Cybersecurity & Privacy"
     ],
@@ -511,19 +639,6 @@
     "source_name": "9TO5MAC.COM"
   },
   {
-    "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-    "description": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-14T17:37:01+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://www.techmeme.com/261214/p34#a261214p34",
     "title": "Google announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages (Abner Li/9to5Google)",
     "description": "Abner Li / 9to5Google:\nGoogle announces new agentic capabilities for Gemini Live on Android and iOS, powered by its new Gemini 4 Live model, rolling out globally in 70+ languages  —  Besides the Gemini agent, Google is announcing agentic capabilities for Gemini Live on Android and iOS today.  —  Gemini Live",
@@ -562,7 +677,6 @@
     "title": "Samsung's 2TB 9100 Pro SSD gets a jaw-dropping $300 price cut",
     "description": "No, that's not a typo — Samsung's incredibly fast 2TB 9100 Pro SSD has dropped from $679.99 to just $379.99.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T17:31:03+00:00",
@@ -984,6 +1098,7 @@
     "title": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains (Greg Otto/CyberScoop)",
     "description": "Greg Otto / CyberScoop:\nEuropol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains  —  Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down.  —  Learn more.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T16:40:01+00:00",
@@ -1506,7 +1621,6 @@
     "title": "NASA Data to Discovery Challenge",
     "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T14:44:48+00:00",
@@ -1828,6 +1942,7 @@
     "title": "A massive Microsoft Azure outage saw hundreds of flights cancelled and businesses hit",
     "description": "Microsoft Azure services were impacted for up to 11 hours and 10 minutes after a bad configuration change impacted its software.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T13:05:00+00:00",
@@ -1985,7 +2100,6 @@
     "title": "The Pokémon TCG 30th Celebration Ultra-Premium Collection gets a price cut at Amazon: Shop for $374.99",
     "description": "Find the best Pokémon TCG deal. The Pokémon TCG 30th Celebration Ultra-Premium Collection is $374.99 at Amazon via Woot.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T12:43:38+00:00",
@@ -2231,107 +2345,5 @@
     "pub_date": "2026-12-14T11:36:16+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/xHBS5bqnPRLvifkuzjdknM-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261214/p16#a261214p16",
-    "title": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times)",
-    "description": "Cecilia Kang / New York Times:\nA UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations  —  The report is intended to guide the development of A.I. safety regulations for children.  —  A scientific panel commissioned …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T11:35:03+00:00",
-    "image_url": "http://www.techmeme.com/261214/i16.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/tablets/ereaders/theyre-losing-the-plot-xteink-has-just-teased-a-6-inch-kindle-rival-and-ereader-fans-have-mixed-feelings-about-it",
-    "title": "Xteink teases the X6 as a new 6-inch Kindle rival",
-    "description": "The Xteink X6 has a six-inch screen and runs the brand's own firmware, which could simultaneously help it stand out and hold it back.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T11:33:06+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Lmgj5EKYbpzxEo4mXPf48L-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/hackers-claim-to-have-hit-portugals-national-database-11-million-records-reportedly-for-sale-including-national-id-numbers-contact-details-and-more",
-    "title": "Hackers claim to have hit Portugal's national database — 11 million records reportedly for sale, including national ID numbers, contact details, and more",
-    "description": "There's no official confirmation on the authenticity just yet, but some leaked phone numbers have been confirmed as working.",
-    "categories": [
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-14T11:31:25+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/SEXM8ah9EKKpBKB22d7Ak3-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-    "description": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-14T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261214/p15#a261214p15",
-    "title": "A record super El Niño is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development (Owen Walker/Financial Times)",
-    "description": "Owen Walker / Financial Times:\nA record super El Niño is bringing heat and drought stress to Southeast Asia's data center boom, as Asia counts 1,500+ projects now operating or in development  —  Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T11:20:00+00:00",
-    "image_url": "http://www.techmeme.com/261214/i15.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/home/lg-cloid-robot-ai-safety-certification-ces-2027/",
-    "title": "LG takes a step toward safer robots ahead of its two-legged CLOiD reveal at CES",
-    "description": "LG has secured a world-first safety certification for its industrial robot AI software ahead of CES 2027, where the company will unveil a two-legged version of its CLOiD household robot.",
-    "categories": [
-      "AI & Machine Learning",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-14T11:12:45+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Robot-in-a-Warm-Modern-Interior.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/life/mcdonalds-free-home-alone-meal-collectibles-how-to-claim",
-    "title": "McDonald’s launches ‘Home Alone’ holiday meal: How to claim free collectible socks and pizza-inspired sides",
-    "description": "McDonald’s x ‘Home Alone’ collab launches nationwide starting Dec. 1. How to get collectible socks and pizza-flavored fries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T11:10:18+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05iGUG12qBIqoC2hv2iNafg/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/uk-customer-service-cant-rely-on-ai-to-solve-all-its-problems",
-    "title": "UK customer service can’t rely on AI to solve all its problems",
-    "description": "Why AI success depends on people, skills and accountability, not technology alone.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T11:07:16+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/bGwfWH6msj3nt7d7uk7oq6-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/robert-deniro-storms-off-snl-sketch",
-    "title": "Robert DeNiro storms off SNL midway through sketch",
-    "description": "Robert DeNiro starred in an \"SNL\" high school sketch that saw him storming off backstage.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T11:05:47+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/videos/0000h4uTAgY8kR3OpQ3K0pa/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
