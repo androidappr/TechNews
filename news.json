@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+    "title": "Kodiak launches daily driverless freight runs in Texas",
+    "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone,",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T22:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/googles-new-gemini-agent-turns-its-suite-of-apps-into-one-continuous-conversation-2000852562",
+    "title": "Google’s New Gemini Agent Turns Its Suite of Apps Into ‘One Continuous Conversation’",
+    "description": "Like Meta’s Muse and OpenAI’s Dots, the new agent is being sold as an always-on digital assistant that knows how to balance being proactive with keeping quiet.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-14T21:53:05+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/SundarPichai-1280x853.jpeg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+    "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+    "description": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-14T21:43:22+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg",
+    "source_name": "ZDNET.COM"
+  },
+  {
     "link": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-agent-handles-your-errands-for-free-and-its-coming-for-chatgpt-and-claude",
     "title": "Google's new Gemini Agent handles your errands for free — and it's coming for ChatGPT and Claude",
     "description": "Gemini can now handle multi-step tasks across Google's apps, but its limited rollout and usage caps put some boundaries on the free upgrade.",
@@ -1424,7 +1460,6 @@
     "title": "UBTech's new humanoid stars in 'rescue' mission video for trapped miners",
     "description": "Chinese robotics giant UBTech has released a video of its Walker S3 humanoid helping to rescue miners during a staged mission — and it's the kind of feel-good robot demo we need to see more of.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-14T18:00:18+00:00",
@@ -1449,7 +1484,6 @@
     "description": "Anthropic has launched Auto in beta for Claude Enterprise. It reads the first message of each chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level. The router is free, and Anthropic says it was roughly cost neutral in testing, with firms that defaulted to smaller models paying slightly more. Turning",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-14T17:57:02+00:00",
@@ -1473,7 +1507,6 @@
     "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
     "description": "The STOP CSAM Act, attached to a defense bill the House hopes to pass this week, would let survivors sue platforms for reckless conduct but may also push companies to scan encrypted files.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Government & Policy"
     ],
@@ -1523,7 +1556,6 @@
     "title": "Patreon CEO Jack Conte says the company has paid out $13B+ to musicians, podcasters, and other creatives since it launched in 2013, up from $10B in August 2025 (Todd Spangler/Variety)",
     "description": "Todd Spangler / Variety:\nPatreon CEO Jack Conte says the company has paid out $13B+ to musicians, podcasters, and other creatives since it launched in 2013, up from $10B in August 2025  —  Patreon, the monetization platform that hosts more than 300,000 creators, says it has paid out more than $13 billion to musicians …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T17:50:01+00:00",
@@ -1676,7 +1708,6 @@
     "title": "Project Vellum was Metas plan to buy and destroy 20 million books, report says",
     "description": "Meta's \"Project Vellum\" planned to buy and scan millions of books for AI training after a ruling against using pirated copies.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T17:25:38+00:00",
@@ -2332,38 +2363,5 @@
     "pub_date": "2026-12-14T15:45:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/dont-replace-your-slow-laptop-yet-do-this-instead/l-intro-1796747253.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
-    "title": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
-    "description": "AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-14T15:41:05+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg",
-    "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/attackers-use-artex-to-crack-microsoft-iis-zero-day-and-access-us-government-servers",
-    "title": "Attackers use ARTEX to crack Microsoft IIS zero day and access US government servers",
-    "description": "As exploitation of NemesIIS continues, hackers find more similar bugs.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-14T15:40:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/X5DPDeFcG3TSkqdJMgSU3U-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-    "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-    "description": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-14T15:38:29+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp",
-    "source_name": "ARSTECHNICA.COM"
   }
 ]
