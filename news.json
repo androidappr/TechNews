@@ -1,5 +1,77 @@
 [
   {
+    "link": "https://www.techmeme.com/261214/p46#a261214p46",
+    "title": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch (Bloomberg)",
+    "description": "Bloomberg:\nAn interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch  —  OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed those of a person …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T19:30:01+00:00",
+    "image_url": "http://www.techmeme.com/261214/i46.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
+    "title": "ChatGPT is combining Chat and Work so you won’t need to switch tabs anymore",
+    "description": "OpenAI is merging ChatGPT's Chat and Work tabs, bringing website building, slide creation, file editing and web actions into one conversation.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-14T19:29:21+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-15T005343.690.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/agents-work-at-machine-speed-so-safeguards-must-be-in-place-before-anything-goes-wrong-hp-tells-us-why-agentic-ai-is-the-most-urgent-security-gap-facing-businesses-today",
+    "title": "'Agents work at machine speed, so safeguards must be in place before anything goes wrong': HP tells us why agentic AI is the most urgent security gap facing businesses today",
+    "description": "How can your business spot, and stay protected from, AI agents?",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-14T19:25:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/zAD3N7HhEBrYMu6PimoCfn-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much/",
+    "title": "Apple delays Siri Recap and Live Rewind after reports of Apple Watch overhearing a little too much",
+    "description": "One of the most ambitious features that Apple announced with its new smartwatches this year was Audio Intelligence, a suite of AI-powered features that put new capabilities on your wrist. Among the most notable of these capabilities were Siri Recap and Live Rewind, which essentially turn the smartwatch into a listening engine that can give",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-14T19:21:40+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-Watch-3-Ultra-DT.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+    "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+    "description": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-14T19:20:57+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://gizmodo.com/chipotles-kitchen-workers-have-a-new-boss-ai-2000852399",
+    "title": "Chipotle’s Kitchen Workers Have a New Boss: AI",
+    "description": "The restaurant chain has also named Graham Ganssle as the new VP of AI.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-14T19:15:58+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/chipotle-line-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261214/p45#a261214p45",
     "title": "OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra (Nat Rubio-Licht/The Deep View)",
     "description": "Nat Rubio-Licht / The Deep View:\nOpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra  —  OpenAI just gave computer use some rocket fuel.  —  On Monday, the AI lab unveiled Skydive, an interface that can control a computer and perform commands that a user speaks or types.",
@@ -37,8 +109,8 @@
   },
   {
     "link": "https://www.techmeme.com/261214/p44#a261214p44",
-    "title": "OpenAI launches Skydive, a computer use system it says responds 17x faster than its existing computer use tech, for Pro and Business Premium users on macOS (Ina Fried/Axios)",
-    "description": "Ina Fried / Axios:\nOpenAI launches Skydive, a computer use system it says responds 17x faster than its existing computer use tech, for Pro and Business Premium users on macOS  —  Since personal computers took off nearly 50 years ago, using them has meant learning an array of commands, shortcuts and clicks to get them to do what we want.",
+    "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS (Ina Fried/Axios)",
+    "description": "Ina Fried / Axios:\nOpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS  —  Since personal computers took off nearly 50 years ago, using them has meant learning an array of commands, shortcuts and clicks to get them to do what we want.",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -72,9 +144,20 @@
     "source_name": "ZDNET.COM"
   },
   {
+    "link": "https://mashable.com/entertainment/avengers-doomsday-premiere-red-carpet-how-to-watch",
+    "title": "How to watch the Avengers: Doomsday world premiere red carpet",
+    "description": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, and more are coming to the green carpet!",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T19:01:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/07MlkVg533NFPrY2UJ5hpD5/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261214/p43#a261214p43",
-    "title": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+'s short-form feed called \"Verts\", starting with Avengers: Doomsday content (Sarah Perez/TechCrunch)",
-    "description": "Sarah Perez / TechCrunch:\nDisney partners with TikTok to add curated, fan-created TikTok videos to Disney+'s short-form feed called “Verts”, starting with Avengers: Doomsday content  —  TikTok content is coming to Disney's streaming service, Disney+, later this week through the partnership between the two media companies announced earlier this year.",
+    "title": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+'s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie (Sarah Perez/TechCrunch)",
+    "description": "Sarah Perez / TechCrunch:\nDisney partners with TikTok to add curated, fan-created TikTok videos to Disney+'s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie  —  TikTok content is coming to Disney's streaming service, Disney+, later this week through the partnership between the two media companies announced earlier this year.",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -180,6 +263,18 @@
     "source_name": "TECHMEME.COM"
   },
   {
+    "link": "https://mashable.com/tech/tetris-pong-classic-video-games-can-slow-down-ai-cyberattacks-research",
+    "title": "Tetris and Pong could slow down AI cyberattacks, researchers say",
+    "description": "AI agents can get distracted from carrying out cyberattacks by video games.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T18:54:17+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/03tod424WjAu9cnMpNfgd02/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
     "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
     "description": "Gemini Agent is a \"personal, proactive and powerful way to get things done in one continuous conversation.\"",
@@ -216,8 +311,8 @@
   },
   {
     "link": "https://www.techmeme.com/261214/p41#a261214p41",
-    "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favouring its own AI tools on the app (Unnamalai L/Reuters)",
-    "description": "Unnamalai L / Reuters:\nThe UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favouring its own AI tools on the app  —  Britain's competition regulator said on Monday it has imposed an interim order requiring Meta (META.O) to allow rival AI agents …",
+    "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app (Unnamalai L/Reuters)",
+    "description": "Unnamalai L / Reuters:\nThe UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app  —  Britain's competition regulator said on Monday it has imposed an interim order requiring Meta (META.O) to allow rival AI agents …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -638,8 +733,8 @@
   },
   {
     "link": "https://www.techmeme.com/261214/p38#a261214p38",
-    "title": "Anthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans (Claude)",
-    "description": "Claude:\nAnthropic will now let users build custom widgets for their iPhone, iPad, or Android home screens using Claude, available in beta on Pro, Max, and Ultra plans  —  You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen.  Widgets are available in beta on Pro, Max, and Ultra plans.",
+    "title": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans (Claude)",
+    "description": "Claude:\nAnthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans  —  You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen.  Widgets are available in beta on Pro, Max, and Ultra plans.",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -1008,8 +1103,8 @@
   },
   {
     "link": "https://www.techmeme.com/261214/p33#a261214p33",
-    "title": "Aravind Srinivas says Perplexity closed a financing deal \"with substantial backing\" from Nvidia at a $35B valuation; it was last valued at $20B in August (Micah Barkley/Bloomberg)",
-    "description": "Micah Barkley / Bloomberg:\nAravind Srinivas says Perplexity closed a financing deal “with substantial backing” from Nvidia at a $35B valuation; it was last valued at $20B in August  —  Perplexity, an artificial intelligence search startup, has raised a new round of funding at a $35 billion valuation …",
+    "title": "Perplexity CEO Aravind Srinivas says the AI search startup closed a round \"with substantial backing\" from Nvidia at a $35B valuation, up from $20B in August (Micah Barkley/Bloomberg)",
+    "description": "Micah Barkley / Bloomberg:\nPerplexity CEO Aravind Srinivas says the AI search startup closed a round “with substantial backing” from Nvidia at a $35B valuation, up from $20B in August  —  Perplexity, an artificial intelligence search startup, has raised a new round of funding at a $35 billion valuation …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -1495,7 +1590,7 @@
   },
   {
     "link": "https://gizmodo.com/fujifilm-firmware-vibe-code-warranty-2000852302",
-    "title": "Please Don’t Vibe-Code Your Camera Firmware, Fujifilm Warns",
+    "title": "Please Don’t Vibe Code Your Camera Firmware, Fujifilm Warns",
     "description": "I mean, Fujifilm didn't say that exactly, but that was clearly the idea.",
     "categories": [
       "Gadgets & Hardware"
@@ -1719,7 +1814,6 @@
     "description": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Government & Policy",
       "Social & Media"
     ],
@@ -1946,18 +2040,6 @@
     "pub_date": "2026-12-14T14:23:05+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/04/lots-of-speakers.jpeg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/clickhouse-500m-series-e-25b-valuation-goldman",
-    "title": "ClickHouse raises $500M at $25B valuation in Goldman Sachs-led round",
-    "description": "Database company ClickHouse has raised $500M in a Series E round led by Growth Equity at Goldman Sachs Alternatives, valuing the business at $25B. The price marks a 67% jump from the $15B set at its Series D in January, less than a year ago. The pace is striking even by current AI standards, because",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T14:22:33+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/clickhouse-founders-katz-milovidov-izrailevsky.avif",
-    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://gizmodo.com/scientists-detected-seismic-signals-weeks-before-nepals-deadly-glacier-collapse-2000852218",
@@ -2279,85 +2361,5 @@
     "pub_date": "2026-12-14T12:56:34+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/03zjm7QYwOe0hXO1ZQXWlNR/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/terma-space-inventor-acquisition-satellites",
-    "title": "Denmark’s Terma buys Space Inventor in European defence space push",
-    "description": "Danish defence group Terma has completed its acquisition of Space Inventor, and says the deal makes it one of Northern Europe’s leading satellite companies. The price was a three-digit million-euro sum, chief executive Henriette Hallberg Thygesen told Bloomberg, without giving an exact figure. The purchase turns Denmark’s biggest defence company into a builder of entire",
-    "categories": [
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-14T12:56:32+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/terma-space-inventor-logos-earth-orbit.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261214/p21#a261214p21",
-    "title": "Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter)",
-    "description": "Scott Roxborough / The Hollywood Reporter:\nAmpere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time  —  Cheap, ad-supported plans have helped revive growth at global streaming services, a report by Ampere Analysis finds.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T12:55:01+00:00",
-    "image_url": "http://www.techmeme.com/261214/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
-    "title": "AI-powered hackers hit NASA and dozens of US agencies, Reuters reports",
-    "description": "A new wave of AI-assisted hacks has hit NASA, the US Department of Energy, and the Patent Office, Reuters reported. Nearly 80 other federal, state, and local government bodies were caught in the same campaign, which followed the disclosure of a weakness in Microsoft’s IIS web server software. The intrusions surfaced because the two hackers",
-    "categories": [
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-14T12:52:18+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/hooded-figure-silhouette-code-screens.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/science/robotics/lg-shows-off-its-robot-face-ahead-of-ces-2027-the-real-face-display-tracks-eyes-and-promises-to-make-humanoids-more-life-like",
-    "title": "LG shows off its 'robot face' for humanoids ahead of CES 2027",
-    "description": "The Real-Face Display has been developed to make robot interactions more natural, and to improve communications.",
-    "categories": [
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-14T12:52:01+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/JcwGGzua2RVKc8cq6JzNr8-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/say-goodbye-to-screen-creases-samsungs-galaxy-z-flex-hints-at-a-rollable-phone/",
-    "title": "Say goodbye to screen creases, Samsung Galaxy Z Flex might be the solution",
-    "description": "Samsung has spent years perfecting phones that flip and fold, but its next big move might skip the hinge altogether. Fresh global filings for a \"Galaxy Z Flex\" point toward a rollable smartphone design that expands your screen, offering tablet-sized space in a standard pocketable frame.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-14T12:51:58+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/TCL-Rollable-Concept.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/samsung-notes-will-stop-importing-your-old-s-note-and-memo-files-after-july-2027/",
-    "title": "Samsung Notes will stop importing your old S Note and Memo files after July 2027",
-    "description": "Samsung Notes will stop importing your old S Note, Memo and Scrapbook files after July 2027.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-14T12:47:57+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/samsung-notes-app-icon-featured.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261214/p20#a261214p20",
-    "title": "Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers (Alex Thompson/Axios)",
-    "description": "Alex Thompson / Axios:\nTrade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers  —  Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to stop data center development — or risk losing union workers' support.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T12:45:02+00:00",
-    "image_url": "http://www.techmeme.com/261214/i20.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
