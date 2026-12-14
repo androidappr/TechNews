@@ -34,10 +34,9 @@
   },
   {
     "link": "https://www.techmeme.com/261213/p22#a261213p22",
-    "title": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (Simon Sharwood/The Register)",
-    "description": "Simon Sharwood / The Register:\nAn Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it “found no evidence of a cybersecurity event”  —  Looks like a bad update is the cause rather than an AI-powered cyberattack  —  Microsoft's Azure storage service …",
+    "title": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with \"no evidence of a cybersecurity event\" (Simon Sharwood/The Register)",
+    "description": "Simon Sharwood / The Register:\nAn Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with “no evidence of a cybersecurity event”  —  Microsoft's Azure storage service is in trouble and causing widespread failures for some users.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T01:07:46+00:00",
@@ -207,8 +206,7 @@
     "title": "How to get better results from Claude",
     "description": "With these tips, you'll be a Claude pro before long.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-13T22:15:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/how-to-get-better-results-from-claude/l-intro-1796670324.jpg",
