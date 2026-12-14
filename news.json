@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://www.digitaltrends.com/phones/apple-health-app-redesign-health-age-ai-insights/",
+    "title": "Apple Health gets a major makeover with AI insights and a new Health Age feature",
+    "description": "Apple's redesigned Health app brings AI-powered health summaries, a new Health Age metric, physical assessments, and lab testing integration.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-14T20:13:51+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Apple-iOS-27.3-Redesigned-Health-App-featured-official.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
+    "title": "WhatsApp is getting a useful new calendar integration on iOS",
+    "description": "Users who rely on WhatsApp for work-related calls will soon be able to schedule them directly from select calendar platforms. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T20:06:02+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/what-should-it-decision-makers-consider-when-choosing-business-laptops-a-practical-guide-for-growing-organizations/",
+    "title": "What should IT decision-makers consider when choosing business laptops? A practical guide for growing organizations",
+    "description": "This post is brought to you in paid partnership with HP Selecting the right commercial hardware fleet is no longer a simple tactical exercise focused solely on hardware specifications and unit prices. For growing mid-market organizations – typically ranging from 250 to 999 employees – IT managers, heads of IT, and CIOs face a complex",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T20:03:40+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/DT-2026-11-12T211357.762.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
     "title": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
     "description": "Apple released iOS 27.3 today with many new features for iPhone, but also a huge list of security fixes. Here’s what’s fixed in iOS 27.3.\n\n\n\n more…",
@@ -22,6 +57,18 @@
     "pub_date": "2026-12-14T19:54:51+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/03/DT-2026-03-27T030008.727.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+    "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+    "description": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-14T19:51:45+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice",
@@ -62,7 +109,7 @@
   },
   {
     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-    "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+    "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
     "description": "Tooling and permissions issues led to a delay in automated recovery.",
     "categories": [
       "Breaking News",
@@ -680,6 +727,7 @@
     "title": "Apple’s New Gym Strength Feature Pushes Me Harder Than I Push Myself",
     "description": "I spent three weeks testing the new Fitness Plus feature to see if a strength training plan built around my schedule, equipment and abilities could turn this newbie into a gym rat.",
     "categories": [
+      "Breaking News",
       "Mobile & Telecom"
     ],
     "pub_date": "2026-12-14T18:26:40+00:00",
@@ -2322,52 +2370,6 @@
     ],
     "pub_date": "2026-12-14T14:00:06+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/bloom-security-team-tel-aviv-rooftop.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/movie-theaters-are-dunesday-prepping-as-best-they-can-2000852206",
-    "title": "Movie Theaters are ‘Dunesday’ Prepping as Best They Can",
-    "description": "Days to go until 'Dunesday' and other big movies lead to a flood of customers, and theater workers are feeling the pressure.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T14:00:00+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/11/Dunesday-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261214/p22#a261214p22",
-    "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
-    "description": "Interconnects AI:\nDeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models  —  DeepSeek-V4.1-Flash-1214 dropped today (X thread), with the usual open licensed (MIT) 550B parameter MoE architecture …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T13:56:47+00:00",
-    "image_url": "http://www.techmeme.com/261214/i22.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
-    "title": "Apple to release three new MacBook Pro models next year, per report",
-    "description": "It’s been an exciting year for the MacBook Pro. Earlier this year, Apple unveiled the M5 Pro and M5 Max MacBook Pro models. More recently, it introduced a new M6-powered base model, along with the high-end models with OLED and touchscreens.\n\n\n\nAccording to a new report, the MacBook Pro fun isn’t stopping anytime soon, with Apple setting an aggressive schedule for 2027.\n\n\n\n\n\n\n\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\n\n\n\n\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T13:50:13+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-hero-angle-2.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/monzo-500m-funding-9-4b-valuation-europe",
-    "title": "Monzo raises $500M at a $9.4B valuation to fund its European push",
-    "description": "British digital bank Monzo has raised $500M at a $9.4B valuation, and the money is pointed at Europe. The round, announced today and led by D.E. Shaw Ventures with participation from Amex Ventures, lifts the neobank’s price tag by roughly 60% from the $5.9B set in October 2024. The round mixes fresh capital with the",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T13:48:13+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/monzo-coral-card-contactless-payment-terminal.avif",
     "source_name": "THENEXTWEB.COM"
   }
 ]
