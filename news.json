@@ -1,5 +1,62 @@
 [
   {
+    "link": "https://www.techmeme.com/261214/p50#a261214p50",
+    "title": "Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended (Reuters)",
+    "description": "Reuters:\nSources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended  —  British AI cloud company Nscale explored a merger with data-center partner Ionic Digital (IOND.O) to gain a backdoor stock market listing …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T22:30:01+00:00",
+    "image_url": "http://www.techmeme.com/261214/i50.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
+    "title": "In SCOTUS reply, Apple argues Epic injunction never barred its 27% commission",
+    "description": "Apple today filed its reply brief with the Supreme Court as part of its attempt to overturn a civil contempt ruling in its fight against Epic Games. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T22:29:32+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/claude-custom-iphone-widgets",
+    "title": "You can now use Claude to make custom iPhone widgets",
+    "description": "Claude subscribers can now create personal custom iPhone, iPad, and Android widgets.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T22:18:04+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04iHOrjcQKkhd5x9d2pab9t/hero-image.png",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/the-us-moves-one-step-closer-to-bringing-back-commercial-supersonic-flights-2000852524",
+    "title": "The US Moves One Step Closer to Bringing Back Commercial Supersonic Flights",
+    "description": "The U.S. senate passed a bill to lift a 50-year-old ban on supersonic flight over land.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T22:15:15+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/09/nasas-x-59-supersonic-jet-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://gizmodo.com/sam-altman-thinks-openai-just-had-its-iphone-moment-2000852534",
+    "title": "Sam Altman Thinks OpenAI Just Had Its iPhone Moment",
+    "description": "And if it doesn't land, \"Skydive\" is a great name for a feature that crashes and burns.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-14T22:15:09+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/skydive-macos-dock-hover-e1797285683509-1280x852.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261214/p49#a261214p49",
     "title": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates (Jordan Novet/CNBC)",
     "description": "Jordan Novet / CNBC:\nOracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates  —  Oracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period.  The stock rose about 6% in extended trading.",
@@ -1172,7 +1229,6 @@
     "title": "iPhone Handoff now rolling out on Verizon for $10 per month",
     "description": "Apple’s clever new iPhone Handoff features is now available on Verizon. Verizon marks the second carrier in the United States to support the feature, following T-Mobile, which has supported iPhone Handoff since launch.\n\n\n\n\n\n\n\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\n\n\n\n\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T18:29:50+00:00",
@@ -1222,7 +1278,6 @@
     "description": "Instinct has partnered with Booking.com and Expedia so its AI agent can book hotels directly for US users, Bloomberg reported. Travel is a third of what users spend through Instinct. The deals could let the free, invite-only service earn transaction fees. Meta’s Muse already books Expedia hotels, while ChatGPT and Claude plug-ins only search. Instinct,",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-14T18:25:05+00:00",
@@ -1234,7 +1289,6 @@
     "title": "NASA Probe Detects Giant Wispy Structure at the Edge of the Solar System",
     "description": "\"We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like.\"",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T18:25:03+00:00",
@@ -1970,7 +2024,7 @@
   {
     "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "description": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company",
+    "description": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
     "categories": [
       "AI & Machine Learning",
       "Business & Startups"
@@ -2305,63 +2359,5 @@
     "pub_date": "2026-12-14T16:15:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/you-can-make-your-macbook-pointer-easier-to-see-with-just-a-few-clicks/l-intro-1796747924.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/14/two-new-macbooks-will-launch-early-next-year-heres-whats-coming/",
-    "title": "Two new MacBooks will launch early next year, here’s what’s coming",
-    "description": "Apple has new updates for its popular MacBook Neo and MacBook Air set to launch early next year, here’s what’s coming.\n\n\n\n more…",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T16:13:01+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/01/m2-macbook-air-purple.jpeg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/cool-tech/apple-could-unveil-smart-glasses-and-much-more-in-2027/",
-    "title": "We could get our first look at Apple’s smart glasses this summer, but you’ll wait until late 2027 to buy them",
-    "description": "After smartphones, if there’s one piece of technology that has the potential to be part of our everyday essentials, it’s smart glasses. We had our first taste of the screenless wearable future with Ray-Ban’s Meta glasses, followed by Samsung’s recently released Google-powered glasses. And to join the mix, Apple is also reportedly set to give",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-14T16:12:45+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Ray-Ban-Meta-smart-glasses-scaled.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techradar.com/vpn/vpn-services/expressvpn-adds-13-new-virtual-server-locations-to-its-network",
-    "title": "ExpressVPN adds 13 new virtual server locations to its network",
-    "description": "ExpressVPN grows its network of VPN server locations, adding 13 more options to its already impressive list of 227 servers in 126 different countries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T16:12:44+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/mSEVrAs4FJf4mcddGkJZLH-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/phones/honor-phones/honor-magic-9-pro-max-review",
-    "title": "Honor Magic 9 Pro Max review: lights, camera, battery!",
-    "description": "With the Magic 9 Pro Max, Honor has mixed up its flagship design and gone big with video and battery life.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-14T16:10:27+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/hk6DwgoNpFznzWFEbgyFR9-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new/",
-    "title": "iOS 27.3 upgrades Apple Music in two ways, here’s what’s new",
-    "description": "Apple Music gets two upgrades in iOS 27.3, here’s what’s new and improved in the latest iPhone update.\n\n\n\n more…",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T16:02:49+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-rebrand-logo-new.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
