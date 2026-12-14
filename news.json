@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+    "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
+    "description": "South Korea will switch on a free, government-backed AI service on Tuesday morning, pitched as a homegrown alternative to foreign products such as OpenAI’s ChatGPT, Reuters reported. The science ministry previewed the service, called “AI for All”, at an event in Seoul on Monday. The ministry is rolling it out with telecoms firms SK Telecom",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-14T07:46:46+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/bae-kyung-hoon-korea-central-asia-ai-ministerial.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/phones/android-18-could-stop-streaming-videos-from-going-blurry-every-time-your-signal-dips/",
     "title": "Android 18 could stop streaming videos from going blurry every time your signal dips",
     "description": "Android 18 Beta 1 code adds early AV2 file recognition, including HDR10+ profiles, though Google hasn't added a decoder to play the videos yet",
@@ -350,7 +362,6 @@
     "title": "Tapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue (Clinton Nwachukwu/Ventureburn)",
     "description": "Clinton Nwachukwu / Ventureburn:\nTapstitch, which is building an AI-powered fashion-on-demand platform, raised a $42M Series A, and says it surpassed $150M in annualized revenue  —  Tapstitch Raises $42M to Expand Fashion Commerce  —  Fashion technology startup Tapstitch has secured $42 million in Series A funding, announced December 9, 2026.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T04:00:14+00:00",
@@ -2220,16 +2231,5 @@
     "pub_date": "2026-12-13T06:23:28+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/07AJuygELJFBgKeMmeho9fD/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261213/p4#a261213p4",
-    "title": "Nord Quantique, which is building qubit-level error correction tech, raised a $34M Series A extension, bringing its total Series A to $64M at a $1.4B valuation (Madison McLauchlan/BetaKit)",
-    "description": "Madison McLauchlan / BetaKit:\nNord Quantique, which is building qubit-level error correction tech, raised a $34M Series A extension, bringing its total Series A to $64M at a $1.4B valuation  —  As encryption threats grow, Québec quantum company lands industry partner in Bell Ventures.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-13T06:20:14+00:00",
-    "image_url": "http://www.techmeme.com/261213/i4.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
