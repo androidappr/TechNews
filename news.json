@@ -1,8 +1,78 @@
 [
   {
+    "link": "https://www.digitaltrends.com/phones/apples-push-to-make-iphones-in-india-is-raising-the-ghost-of-delays-and-rising-costs/",
+    "title": "Apple’s push to make iPhones in India is raising the ghost of delays and rising costs",
+    "description": "A fierce hiring battle between Tata Electronics and Foxconn in india is testing Apple's push to move production away from china, raising questions about supply delays, rising labor costs, and how fast new manufacturing hubs can match decades of factory know how.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-14T14:10:18+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2019/10/iphone-manufacture-cost-1.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261214/p23#a261214p23",
+    "title": "DeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs (Saritha Rai/Bloomberg)",
+    "description": "Saritha Rai / Bloomberg:\nDeepSeek says it trained V4.1-Flash-1214 using a hybrid setup of unnamed Nvidia chips and domestic Huawei Ascend 950DT GPUs, as the US expands its curbs  —  Chinese artificial intelligence firm DeepSeek has upgraded its most advanced model using Nvidia Corp. and Huawei Technologies Co. chips …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T14:10:08+00:00",
+    "image_url": "http://www.techmeme.com/261214/i23.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/jobhunters-stay-quiet-after-falling-for-online-scams-but-speaking-up-could-actually-have-a-huge-effect",
+    "title": "Jobhunters stay quiet after falling for online scams — but speaking up could actually have a huge effect",
+    "description": "One in two workers feel embarrassed to admit they've fallen victim, but recruiters like to see applicants verify legitimacy.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-14T14:10:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/7Vczav8AQoqH6XSmxvG2vS-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/g20-ai-rules-without-us-china",
+    "title": "Europe and allies start writing AI rules while the US and China stall",
+    "description": "The world’s two AI superpowers arrived at the G20 in Miami with little to offer each other on AI safety. Yet, the rest of the table has decided to write the rules anyway, and the vehicle is the UK’s year at the head of the G20, which begins when this summit closes. The G20 is",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-14T14:03:47+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/trump-xi-handshake-great-hall-beijing.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/bloom-atlas-report-ai-agents-enterprise-endpoints",
+    "title": "Bloom’s Atlas report finds AI agents running on 94% of enterprise endpoints",
+    "description": "Bloom, a security company whose technology protects enterprise endpoints, has released “Bloom’s Atlas: A Guide to the Uncharted Workspace.” It is a data-driven report on how artificial intelligence (AI) agents, add-ons and employee-built software now behave on corporate workstations. The report draws on anonymized data from more than 10,000 enterprise endpoints protected by Bloom and",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T14:00:06+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/bloom-security-team-tel-aviv-rooftop.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/movie-theaters-are-dunesday-prepping-as-best-they-can-2000852206",
+    "title": "Movie Theaters are ‘Dunesday’ Prepping as Best They Can",
+    "description": "Days to go until 'Dunesday' and other big movies lead to a flood of customers, and theater workers are feeling the pressure.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T14:00:00+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/11/Dunesday-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261214/p22#a261214p22",
     "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
-    "description": "Interconnects AI:\nDeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models  —  155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy …",
+    "description": "Interconnects AI:\nDeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models  —  DeepSeek-V4.1-Flash-1214 dropped today (X thread), with the usual open licensed (MIT) 550B parameter MoE architecture …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -1247,7 +1317,7 @@
   {
     "link": "https://thenextweb.com/news/meta-outage-down-worldwide",
     "title": "Instagram, WhatsApp, and Facebook disrupted by a global Meta outage",
-    "description": "Update Meta’s apps are working again for most users, and the company’s status page shows services restored, several hours after problem reports began on Sunday night. Advertising performance reporting came back at 1:54am ET, its business status page showed. Meta also acknowledged the outage while it was running, and has still not said what caused",
+    "description": "Update 2:08 pm GMT | Outage resolved and cause addressed Meta says the outage was a technical issue and not a cyberattack, the company’s communications director Andy Stone said in a post on X, after services returned through the morning. The company has not said what the technical issue was. Earlier today, a technical issue in",
     "categories": [
       "Social & Media"
     ],
@@ -2190,71 +2260,5 @@
     "pub_date": "2026-12-13T18:20:55+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/hE5iq4Gjsdc4KTBKmzb6oZ-1920-80.png",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
-    "title": "Some older Android phones just lost Android Auto privileges",
-    "description": "You'll need Android 11 or higher to use Android Auto.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-13T18:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/some-older-android-phones-just-lost-android-auto-privileges/l-intro-1796596977.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/dji-china-headquarters-sky-city/",
-    "title": "This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look",
-    "description": "DJI’s Sky City stands out against the Shenzhen skyline. What’s inside is even more interesting.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-13T18:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_1256.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/phones/motorola-phones/motorola-edge-70-plus-review",
-    "title": "Motorola Edge 70 Plus review: a solid mid-ranger with a curved display",
-    "description": "Motorola’s new affordable phone has an ‘extreme’ curved AMOLED display and massive battery life, but is it actually worth buying?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-13T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/mivAQxJaJ6qCrSpCvbUGyP-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
-    "title": "TEAC has two new turntables with a 'knife-edge' tonearm — pick between direct drive or belt-driven",
-    "description": "TEAC is launching two new turntables, the direct drive TN-4DX and the belt-driven TN-3BX. Both feature a specially designed \"knife-edge\" tonearm",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-13T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Avk2mY7J9gm8ew3GNXri8W-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/science/engineering/its-physics-inside-the-remarkable-real-time-rendering-technology-disney-world-uses-to-bring-cinderella-castle-to-life",
-    "title": "‘It’s physics’ — inside the remarkable technology powering Disney World’s nighttime spectaculars",
-    "description": "We went behind the scenes at Walt Disney World with Disney Live Entertainment’s John Blair and Ali Cutaio to explore how real-time rendering, game engine technology, and the physics of light and color help Disney’s artists bring Cinderella Castle to life — all without leaving their desks.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-13T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/VDpJF8GWUFECdERJiTrPjZ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178",
-    "title": "Is This the First AI-Generated Video Game That’s Actually Fun?",
-    "description": "Don't think about your qualms with AI. Just blow up buildings.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-13T17:45:00+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/blow-up-building-aftershock-1280x801.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
