@@ -1,5 +1,76 @@
 [
   {
+    "link": "https://gizmodo.com/stormy-weather-may-impact-holiday-travel-across-the-central-and-eastern-us-next-week-2000852736",
+    "title": "Stormy Weather May Impact Holiday Travel Across the Central and Eastern US Next Week",
+    "description": "Forecasters are monitoring a risk of heavy precipitation and thunderstorms in the days leading up to Christmas.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T16:10:06+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/flight-disruptions-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+    "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+    "description": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+    "categories": [
+      "Gadgets & Hardware",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-15T16:07:47+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261215/p30#a261215p30",
+    "title": "SentiLink, which helps 14 of the 15 largest US banks flag identity theft and other fraud, hit a $1B valuation in a $70M secondary sale, up from $430M in 2021 (Jeff Kauflin/Forbes)",
+    "description": "Jeff Kauflin / Forbes:\nSentiLink, which helps 14 of the 15 largest US banks flag identity theft and other fraud, hit a $1B valuation in a $70M secondary sale, up from $430M in 2021  —  SentiLink serves 14 of the 15 largest U.S. banks and has surpassed $100 million in annualized revenue.  Now it's taking on the credit bureaus.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T16:05:02+00:00",
+    "image_url": "http://www.techmeme.com/261215/i30.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/resetting-the-password-is-not-enough-this-new-phishing-kit-can-hijack-microsoft-accounts-in-as-little-as-18-seconds",
+    "title": "'Resetting the password is not enough': This new phishing kit can hijack Microsoft accounts in as little as 18 seconds",
+    "description": "Hostile Harbor can create a new MFA device in 18 seconds, granting attackers persistent access to email inboxes.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-15T16:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/wBA63zhGK4GEWGaAEY7UHd-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "title": "Public’s new trading platform is built around AI",
+    "description": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-15T16:03:16+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/",
+    "title": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+    "description": "iOS 27.3 launched this week with a pair of Apple Music upgrades, including the new Selfie Sing feature. But as Apple notes in a press release today, Selfie Sing has a fairly strict hardware requirement.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T16:02:24+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/selfie-sing-apple-music-ios-27-3.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://gizmodo.com/8bitdo-riviera-keyboard-mouse-2000852746",
     "title": "8BitDo’s New Retro Keyboard Is Pure Nostalgia for the Coolest Car You Never Owned",
     "description": "Seriously, when’s the last time you thought about the 1950s-era Riviera or famed designer Hartmut Esslinger?",
@@ -10,6 +81,18 @@
     "pub_date": "2026-12-15T16:00:03+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/8BitDo-Riviera-Keyboard-and-Mouse-Set-1-e1797343158549-1280x853.jpg",
     "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/science-corp-living-brain-implant/",
+    "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+    "description": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-15T16:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/master/pass/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif",
+    "source_name": "WIRED.COM"
   },
   {
     "link": "https://mashable.com/life/heytea-pop-mart-skullpanda-collab-how-to-buy",
@@ -1219,8 +1302,7 @@
     "title": "HBO Max lands three AI-films, and it’s a brazen test of how much slop us viewers can stomach",
     "description": "HBO Max has picked up exclusive Turkish streaming rights to three english-language, AI-generated films from Istanbul studio Spongeworthy, bringing synthetic storytelling into a big-name streaming ecosystem and raising sharp questions about creative respect and audience appetite.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-15T12:03:42+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/hbo-max.jpg?resize=440%2C292&ssl=1",
@@ -2232,82 +2314,5 @@
     "pub_date": "2026-12-15T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/tomb-raider-legacy-of-atlantis-art-director-confirms-croft-manor-will-feature-new-elements-and-new-places-as-the-team-needed-to-adapt-to-the-gameplay-elements-that-are-new-for-this-adventure-in-the-present-day-storyline",
-    "title": "Tomb Raider: Legacy of Atlantis art director confirms Croft Manor will feature ‘new elements and new places’ as the team needed to ‘adapt to the gameplay elements that are new for this adventure’ in the present-day storyline",
-    "description": "Flying Wild Hog has confirmed that Tomb Raider: Legacy of Atlantis' Croft Manor has been updated to reflect the new present-day storyline.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/e9hAK6gb8bugGJsb8ZBSXR-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/design-within-reach-promo-code/",
-    "title": "Design Within Reach Promo Codes: 30% Off | December 2026",
-    "description": "Get 30% off, 20% off, and free shipping with our Design Within Reach coupon codes, plus up to 50% off furniture with these special discounts.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/hr-block-coupon/",
-    "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
-    "description": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/legalzoom-promo-code/",
-    "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
-    "description": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/litter-robot-promo-code/",
-    "title": "Litter-Robot Promo Codes: Up to $150 Off",
-    "description": "Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/altra-promo-code/",
-    "title": "Altra Running Promo Codes: 10% Off December 2026",
-    "description": "Score big savings on Altra Running shoes with up to 50% off sale styles, 20% off select models, 10% off your first order when you sign up, plus free standard delivery on every purchase.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261215/p3#a261215p3",
-    "title": "NYC-based NetBox Labs, which provides open-source software for managing data center networks, raised an $85M Series C led by Lead Edge Capital (Maria Deutscher/SiliconANGLE)",
-    "description": "Maria Deutscher / SiliconANGLE:\nNYC-based NetBox Labs, which provides open-source software for managing data center networks, raised an $85M Series C led by Lead Edge Capital  —  NetBox Labs Inc., a provider of open-source software for managing data center networks, today disclosed that it has raised $85 million in funding.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T05:55:00+00:00",
-    "image_url": "http://www.techmeme.com/261215/i3.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
