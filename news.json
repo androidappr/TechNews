@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
+    "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
+    "description": "In addition to releasing the first developer betas of iOS 27.4 and its counterparts, Apple also rolled out firmware updates to several Mac accessories. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T22:44:13+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Magic-Keyboard-Mouse-Trackpad.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261215/p44#a261215p44",
+    "title": "Anthropic details seven principles for laws requiring embedded evaluators at frontier AI companies, including letting governments act on evaluators' findings (Anthropic)",
+    "description": "Anthropic:\nAnthropic details seven principles for laws requiring embedded evaluators at frontier AI companies, including letting governments act on evaluators' findings  —  As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T22:40:03+00:00",
+    "image_url": "http://www.techmeme.com/261215/i44.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/nvidia-and-amd-gpus-can-now-share-memory-inside-one-pc-thanks-to-an-open-source-hack-but-the-real-gains-are-narrower-than-they-look",
+    "title": "Nvidia and AMD GPUs can now share memory inside one PC thanks to an open source hack, but the real gains are narrower than they look",
+    "description": "A tiny kernel module lets a Radeon write straight into a GeForce's VRAM, but so far it is Linux-only and tested on a single rig.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T22:35:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Sy6GkXbkuncWPoCdtGJQaW-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://mashable.com/tech/motorola-teases-iphone-duo-style-foldable-ces-2027",
     "title": "Motorola teases iPhone Duo-style foldable to debut at CES 2027",
     "description": "Motorola is teasing a foldable phone that resembles Apple’s iPhone Duo ahead of Lenovo Tech World at CES 2027 on Jan. 6.",
@@ -391,7 +426,6 @@
     "title": "This $430 rugged smartphone can measure distances over a kilometer away — and packs a huge 11,000mAh battery",
     "description": "Ulefone's rugged Armor 35 Pro Android smartphone doubles as a laser rangefinder, camping light and power bank",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T20:40:00+00:00",
@@ -1668,7 +1702,6 @@
     "title": "Don’t let a dead battery ruin your next adventure. These rugged chargers can help",
     "description": "These six rugged power banks offer portable charging for camping, hiking, and travel, led by INIU's discounted 20,000mAh model with 65W charging and IP67 protection.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T16:35:00+00:00",
@@ -2264,41 +2297,5 @@
     "pub_date": "2026-12-15T14:31:10+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/sharp-kameyama-plant-aerial-view.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/apple-ios-27-3-siri",
-    "title": "iOS 27.3 is here. Apple says it makes Siri AI more useful.",
-    "description": "With iOS 27.3, the focus is on Siri, at least judging by Apple's press release announcing the update.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T14:30:37+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07jvHJjuq3SjBKKfkk4Ojco/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-    "title": "MetLife confirms data breach after November cyberattack",
-    "description": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-15T14:28:43+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-    "title": "Apple begins shipping Mac Minis assembled in Houston",
-    "description": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud",
-    "categories": [
-      "Breaking News",
-      "Business & Startups",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-15T14:27:48+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
