@@ -1,5 +1,18 @@
 [
   {
+    "link": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments",
+    "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
+    "description": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, Reuters reports. The pause is a sharp reversal of the chipmaker’s long-held strategy of selling China as much as the rules allow. Two people familiar with the matter described the pause to Reuters without saying why",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-15T09:25:36+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/nvidia-logo-sign-building-exterior-trees.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
     "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
     "description": "Anthropic has signed a 15-year lease to become the sole tenant of a Sydney data centre expected to cost about A$1.1bn ($709.5mn) to build, Reuters reports. The announcement on Tuesday sent shares in the facility’s owner, Macquarie Technology, up as much as 26%, towards their biggest intraday gain in nearly 18 years. Under the deal,",
@@ -2223,18 +2236,5 @@
     "pub_date": "2026-12-14T18:32:41+00:00",
     "image_url": "https://media.wired.com/photos/6b2033e903c664ea12417564/master/pass/Review--Tru-Tone-Christmas-Lights.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "title": "Apple’s iOS 27.3 update expands Siri AI",
-    "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-14T18:32:19+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
