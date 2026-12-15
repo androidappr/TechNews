@@ -1,5 +1,91 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-15T12:41:58+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techradar.com/phones/ios/psa-ios-27-3-has-reportedly-broken-icloud-private-relay",
+    "title": "iCloud Private Relay bug returns with the release of iOS 27.3",
+    "description": "iCloud Private Relay is reportedly now leaking the IP addresses of users who've updated to iOS 27.3.",
+    "categories": [
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-15T12:40:34+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/hq8dB5952PqZEJMSkKHFp-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261215/p20#a261215p20",
+    "title": "Anthropic details its internal agents: ~43K in October, compared to ~5,300 staff, with 72% collaborating in teams of 10+; many are focused on open-ended tasks (Anthropic)",
+    "description": "Anthropic:\nAnthropic details its internal agents: ~43K in October, compared to ~5,300 staff, with 72% collaborating in teams of 10+; many are focused on open-ended tasks  —  For most of history, scientists mapped the unknown only as fast as they could explore it themselves.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T12:40:01+00:00",
+    "image_url": "http://www.techmeme.com/261215/i20.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt/it-responds-to-commands-faster-than-a-human-with-a-mouse-could-openais-new-skydive-ai-can-control-your-computer-in-real-time-and-its-blowing-peoples-minds",
+    "title": "OpenAI's new Skydive AI can control your Mac in real time",
+    "description": "OpenAI's new Skydive AI lets you control your Mac with your voice at remarkable speeds — and early users are seriously impressed.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-15T12:38:53+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Ayp45bFV93kdDJ24c3WxbL-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/cool-tech/ai-hacking-agents-gets-stuckes-with-the-retro-games-which-can-benefit-us/",
+    "title": "AI hackers have a surprisingly human weakness. Something as simple as a fun retro game can derail their nuisance",
+    "description": "The key to safeguard ourselves from AI hackers might be the broken retro games we played for hours as a child.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-15T12:37:28+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/ai-agents.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://gizmodo.com/small-gift-ideas-for-the-aches-and-pains-of-modern-office-workers-2000837809",
+    "title": "Small Gift Ideas for the Aches and Pains of Modern Office Workers",
+    "description": "One small habit a day can make a huge difference.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T12:30:47+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Gayoungs-science-gift-guide-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/gifts-for-friends/",
+    "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
+    "description": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T12:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b207279f60c7c4b261cadc9/master/pass/Be-the-Friend-Who-Gives-the-Good-Gifts.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261215/p19#a261215p19",
     "title": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)",
     "description": "Axios:\nOpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety  —  OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump administration …",
@@ -75,6 +161,7 @@
     "title": "iCloud Private Relay privacy failure is back in iOS 27.3",
     "description": "Back in August, security researchers discovered that Apple’s iCloud Private Relay feature had a serious flaw, leading it to reveal your real IP address to many websites. That led to a class action lawsuit against Apple for “fraud.”\n\n\n\nWhile Apple subsequently fixed the privacy flaw, one of the same security researchers says that the bug has returned in iOS 27.3 …\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T12:18:56+00:00",
@@ -1064,7 +1151,6 @@
     "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)",
     "description": "Gabrielle Ng / Bloomberg:\nOpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs  —  OpenAI pledged to help Australia battle a spate of cyberattacks, telling Prime Minister Anthony Albanese that it's reviewing …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T06:35:05+00:00",
@@ -1103,6 +1189,28 @@
     "pub_date": "2026-12-15T06:05:01+00:00",
     "image_url": "http://www.techmeme.com/261215/i4.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/valvoline-coupons/",
+    "title": "Valvoline Coupons and Promo Codes for December 2026",
+    "description": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/canon-promo-code/",
+    "title": "30% Off Canon Promo Codes | December 2026",
+    "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+    "source_name": "WIRED.COM"
   },
   {
     "link": "https://www.wired.com/story/google-workspace-promo-code/",
@@ -1160,17 +1268,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/canon-promo-code/",
-    "title": "30% Off Canon Promo Codes | December 2026",
-    "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/columbia-promo-code/",
     "title": "Columbia Promo Codes: 15% Off | December 2026",
     "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
@@ -1179,17 +1276,6 @@
     ],
     "pub_date": "2026-12-15T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/valvoline-coupons/",
-    "title": "Valvoline Coupons and Promo Codes for December 2026",
-    "description": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
     "source_name": "WIRED.COM"
   },
   {
@@ -2172,83 +2258,5 @@
     "pub_date": "2026-12-14T21:43:22+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg",
     "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-agent-handles-your-errands-for-free-and-its-coming-for-chatgpt-and-claude",
-    "title": "Google's new Gemini Agent handles your errands for free — and it's coming for ChatGPT and Claude",
-    "description": "Gemini can now handle multi-step tasks across Google's apps, but its limited rollout and usage caps put some boundaries on the free upgrade.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-14T21:37:13+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/JBcFX6i3UMvG2GgzggTPkk-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-    "title": "Claude can build widgets for iOS and Android devices",
-    "description": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-14T21:21:53+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-    "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-    "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
-    "categories": [
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-14T21:18:21+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
-    "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
-    "description": "iOS 27.3 just launched with several exciting changes for iPhone Duo, here’s what’s new for Apple’s foldable model.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T21:18:16+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-18.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/gaming/five-gaming-deals-that-are-worth-a-place-on-your-holiday-wishlist/",
-    "title": "Five gaming deals that are worth a place on your holiday wish list",
-    "description": "From high-refresh-rate gaming monitors to wireless controllers and essential PC accessories, these five gaming deals offer a chance to upgrade your setup without paying full price.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-14T21:18:05+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/TCL-Gaming-Setup-Showcase.png?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261214/p48#a261214p48",
-    "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business (David Zimmermann/Washington Examiner)",
-    "description": "David Zimmermann / Washington Examiner:\nSource: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business  —  Nvidia CEO and President Jensen Huang is noticeably absent from the guest list for President Donald Trump's Monday dinner at his Mar-a-Lago resort …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T21:15:01+00:00",
-    "image_url": "http://www.techmeme.com/261214/i48.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/tuta-takes-on-google-drive-and-microsoft-onedrive-with-quantum-resistant-cloud-storage-backed-by-german-government-funding",
-    "title": "Tuta takes on Google Drive and Microsoft OneDrive with quantum-resistant cloud storage, backed by German government funding",
-    "description": "Tuta Drive is now available as a public beta for existing subscribers, promising the post quantum cryptography advised by the US government.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T21:15:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/d4oN2QTeNf8QYJDmjZnAKE-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
