@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+    "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago",
+    "description": "Ars Technica reports that several developers who left Russia years ago have had their Apple Developer accounts suspended as part of the company’s efforts to comply with new European Union sanctions. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T03:01:19+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/Apple-reportedly-broke-the-law-by-ignoring-US-sanctions-on-apps.png?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/phones/apple-fitness-is-getting-a-glp-1-workout-plan-and-as-a-mounjaro-user-i-wish-it-had-arrived-sooner/",
+    "title": "Apple Fitness+ is getting a GLP-1 workout plan, and as a Mounjaro user, I wish it had arrived sooner",
+    "description": "Being on Mounjaro for six months has changed the way I think about fitness. The number on the weighing scale is still difficult to ignore, but it is no longer the only metric I care about. I want to know whether I am getting stronger, how consistently I am exercising, and whether I am doing",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T02:50:46+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-15T081526.216.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261214/p56#a261214p56",
     "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO (Maggie Miller/Politico)",
     "description": "Maggie Miller / Politico:\nResearchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO  —  Hackers exploited a serious Microsoft vulnerability in recent days, targeting more than 80 federal, state and municipal government agencies …",
@@ -10,6 +33,18 @@
     "pub_date": "2026-12-15T02:45:01+00:00",
     "image_url": "http://www.techmeme.com/261214/i56.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+    "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+    "description": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-15T02:44:35+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.digitaltrends.com/cool-tech/androids-arent-dreaming-of-electric-sheep-just-yet-but-real-sheep-have-learned-to-follow-drones-in-search-of-food/",
@@ -388,7 +423,6 @@
     "title": "Florida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta (Wendy Davis/MediaPost)",
     "description": "Wendy Davis / MediaPost:\nFlorida AG Uthmeier launches an investigation into Muse over allegations that it accesses info, like private messages, users had not intended to share with Meta  —  Florida Attorney General James Uthmeier has launched an investigation into Meta's AI agent, Muse, over allegations …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T23:01:12+00:00",
@@ -445,7 +479,6 @@
     "title": "Apple delays Watch AI features that listen to conversations indefinitely",
     "description": "Apple is indefinitely delaying Siri Recap and Live Rewind, two AI features that let its smartwatches listen to conversations and make sense of them, after controversy over their privacy implications, Bloomberg reported. The pair was supposed to ship in the watchOS 27.3 update that went out the same day. The features turn the watch into",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-14T22:56:21+00:00",
@@ -503,7 +536,6 @@
     "description": "Meta's Project Vellum, per unsealed court documents, aimed to scan up to 20 million books to train Muse Spark AI.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-14T22:40:11+00:00",
@@ -696,8 +728,7 @@
     "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
     "description": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-14T21:43:22+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg",
@@ -732,6 +763,7 @@
     "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
     "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
     "categories": [
+      "Breaking News",
       "Gadgets & Hardware",
       "Government & Policy"
     ],
@@ -789,7 +821,6 @@
     "title": "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac",
     "description": "OpenAI's Skydive lets ChatGPT see your Mac screen and click, type, and navigate apps at high speed. What it does and who gets it.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T21:02:50+00:00",
@@ -867,7 +898,6 @@
     "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
     "description": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
     "categories": [
-      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-14T20:55:53+00:00",
@@ -879,7 +909,6 @@
     "title": "Apple Delays Its Always-Listening Siri Recap and Live Rewind Features",
     "description": "The AI memory-jogging features for are a no-show in today’s iOS 27.3 release, but you can still try them in public and dev betas.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T20:50:47+00:00",
@@ -926,7 +955,6 @@
     "title": "OpenAI’s Skydive is so much more than voice control for your Mac — and its demo nearly brought me to tears",
     "description": "OpenAI unveils Skydive, a natural-language, voice-controlled AI for your Mac, with some major accessibility implications.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T20:47:24+00:00",
@@ -2258,38 +2286,5 @@
     "pub_date": "2026-12-14T17:31:57+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/00sJwdZCAHa7JBAxKIwB2JY/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/data-intrusion-network-phishing-comcast-business",
-    "title": "Where data intrusions actually begin — evidence from a year of network traffic",
-    "description": "Phishing hasn’t gone away, but it’s no longer the biggest data breach contributor.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-14T17:31:48+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/8ERGNCSGUZzKANzxFZU8Vb-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/i-couldnt-believe-my-eyes-when-i-spotted-this-deal-samsungs-superfast-2tb-9100-pro-ssd-is-usd300-off",
-    "title": "Samsung's 2TB 9100 Pro SSD gets a jaw-dropping $300 price cut",
-    "description": "No, that's not a typo — Samsung's incredibly fast 2TB 9100 Pro SSD has dropped from $679.99 to just $379.99.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T17:31:03+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/jZJtHaUt8fr3shyaBKKtvL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/home/smart-home/stuck-on-what-to-buy-this-christmas-smart-home-gadgets-make-brilliant-thoughtful-gifts-here-are-my-favorite-picks-from-colorful-govee-lights-to-handy-amazon-echo-dots",
-    "title": "Stuck on what to buy this Christmas? Smart home gadgets make brilliant, thoughtful gifts — here are my favorite picks, from colorful Govee lights to handy Amazon Echo Dots",
-    "description": "Need festive gift inspiration fast? Check out my selection of smart home gifts that'll brighten anyone's Christmas.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-14T17:30:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/BoDuXtCZufmBbhJ6TfPkP-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
