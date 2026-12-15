@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techradar.com/pro/t-create-expert-p34f-portable-ssd-review",
+    "title": "The T-Create Expert P34F features a built-in Apple AirTag tracker, so I’ll never lose another portable SSD",
+    "description": "This is the first time I've seen a small portable SSD with integrated Apple Find My technology, so you'll never lose your drive again.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T23:25:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/s9yjZYGgdWLVYvs5FYhZEN-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
+    "title": "Trump Rejects Global AI ‘Overregulation,’ but Joint AI Guardrails With China Still on Table",
+    "description": "The President said he will talk about AI regulation tonight with China's Xi Jinping.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-15T23:19:01+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/trump-g20-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/putin-proposes-building-russian-ai-data-centers-in-abandoned-arctic-coal-mines-and-he-wants-the-us-to-help",
     "title": "Putin proposes building Russian AI data centers in abandoned Arctic coal mines — and he wants the US to help",
     "description": "Russia sees Vorkuta's abandoned mines as potential AI infrastructure, with Arctic temperatures offering cooling advantages and American cooperation remaining uncertain.",
@@ -44,6 +67,28 @@
     "pub_date": "2026-12-15T23:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
     "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/avengers-doomsday-review-spoiler-free",
+    "title": "Avengers: Doomsday ruins Endgames legacy",
+    "description": "\"Avangers: Doomsday\" is a muddled mess that wrecks the MCU's most emotionally satisfying film.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T23:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05UiCIAKZWHzsXHWKzlkOfD/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-15-tidy-my-mac-lifetime-subscription",
+    "title": "This 3-in-1 lifetime subscription has a file cleaner, antivirus, and VPN for $40",
+    "description": "Tidy My Mac cleans up your Mac and protects it from malware, and a lifetime subscription is $39.99.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T23:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/00pUbJldUvJHi5Ex7lP155G/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://mashable.com/life/mrbeast-watchtime-studios-tastebuds-youtube",
@@ -240,7 +285,7 @@
       "Breaking News"
     ],
     "pub_date": "2026-12-15T21:45:14+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
   },
   {
@@ -830,7 +875,6 @@
     "title": "Which Android phones are most similar to the Motorola Signature 27?",
     "description": "Motorola's Signature 27 is a true-blue flagship with the specs to match. Are there any Android phones that can come close to Moto's latest offering?",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T19:30:00+00:00",
@@ -886,7 +930,6 @@
     "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
     "description": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T19:03:50+00:00",
@@ -1436,7 +1479,6 @@
     "title": "Tesla wins preliminary approval to deploy assisted driving in the EU",
     "description": "The software could start showing up in cars next month.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T17:36:52+00:00",
@@ -1481,7 +1523,6 @@
     "title": "Tesla gets green light to sell its assisted-driving software across the EU",
     "description": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T17:25:56+00:00",
@@ -1493,7 +1534,6 @@
     "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes (Frederic Lardinois/The New Stack)",
     "description": "Frederic Lardinois / The New Stack:\nNvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes  —  Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small (at 8B), fast, and accurate.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T17:25:00+00:00",
@@ -2243,51 +2283,5 @@
     "pub_date": "2026-12-15T14:57:35+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-    "title": "The satellite launch market is broken—how might we fix it?",
-    "description": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-    "categories": [
-      "Business & Startups",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-15T14:55:42+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261215/p28#a261215p28",
-    "title": "The G20 communique refers to AI as \"Super Intelligence\"; a footnote says it adopted the terminology \"out of respect for the US presidency\" (Alberto Nardelli/Bloomberg)",
-    "description": "Alberto Nardelli / Bloomberg:\nThe G20 communique refers to AI as “Super Intelligence”; a footnote says it adopted the terminology “out of respect for the US presidency”  —  The most notable part of the G20 communique can be found in a footnote, which says that “out of respect for the US presidency” …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T14:55:01+00:00",
-    "image_url": "http://www.techmeme.com/261215/i28.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation",
-    "title": "AI testing lab Irregular more than triples its valuation to $1.5bn",
-    "description": "Irregular, a Tel Aviv lab that tests AI models before release, has raised a $200mn Series B led by Greenoaks, the company announced on Tuesday. Thrive Capital, Sequoia Capital, Redpoint Ventures, Swish Ventures, other funds, and angel investors also took part. Its clients include OpenAI, Anthropic, Google, and Meta. The round values Irregular at $1.5bn,",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-15T14:51:52+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "description": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T14:49:30+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
   }
 ]
