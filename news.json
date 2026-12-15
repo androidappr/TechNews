@@ -1,5 +1,87 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
+    "title": "You can now doodle your way through Apple’s SF Symbols library",
+    "description": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T20:58:28+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sf-symbols-doodle.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/phones/motorola/motorola-gives-its-razr-flex-27-foldable-another-official-tease-ahead-of-ces",
+    "title": "Motorola gives its Razr Flex 27 foldable another official tease ahead of CES",
+    "description": "Motorola is slowly pulling back the curtain on its first wide foldable, but the January launch still leaves plenty of questions unanswered.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T20:54:32+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/riTEC4E6RjvbUX5BHBr8Tj-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-gave-chatgpt-skydive-control-of-my-mac-and-used-photoshop-without-touching-my-keyboard-it-was-as-wild-as-it-sounds",
+    "title": "I gave Skydive control of my Mac and used Photoshop without touching my keyboard — game changer",
+    "description": "I took ChatGPT's Skydive for a test drive, or more accurately, it drove me through a handful of Mac tasks, and I am thoroughly blown away by its simplicity, power, and ability to get things done.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-15T20:54:31+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/w4ZxPPue3cEMSEY2JQLDkD-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
+    "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+    "description": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T20:52:43+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/notes-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261215/p40#a261215p40",
+    "title": "Sources: a Microsoft exec told staff that Copilot now has 80M+ weekly commercial users across paid and free tiers, more than double the figure from a year ago (Brody Ford/Bloomberg)",
+    "description": "Brody Ford / Bloomberg:\nSources: a Microsoft exec told staff that Copilot now has 80M+ weekly commercial users across paid and free tiers, more than double the figure from a year ago  —  Microsoft Corp.'s Copilot AI assistant now has over 80 million commercial users per week, an executive said during an internal meeting …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T20:50:04+00:00",
+    "image_url": "http://www.techmeme.com/261215/i40.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "description": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-15T20:49:47+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/contributor-content/how-blockchain-could-support-open-source-software-development/",
+    "title": "How Blockchain Could Support Open-Source Software Development",
+    "description": "Open-source software allows developers to work on the same codebase without needing to belong to the same company or even know one another personally. Most of this work happens through shared online platforms, where contributors submit changes and maintainers decide what becomes part of the project. Blockchain is attracting interest as a way to support",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T20:48:44+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/blockchain-network-1350x810-1.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/phone-communications/this-usd430-rugged-smartphone-can-measure-distances-over-a-kilometer-away-and-packs-a-huge-11-000mah-battery",
     "title": "This $430 rugged smartphone can measure distances over a kilometer away — and packs a huge 11,000mAh battery",
     "description": "Ulefone's rugged Armor 35 Pro Android smartphone doubles as a laser rangefinder, camping light and power bank",
@@ -10,6 +92,17 @@
     "pub_date": "2026-12-15T20:40:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/ufzbRukUZNfT5ZdK7ZPHCV-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/tv-brands-gaming-quality-tests-based-on-rtings-reviews",
+    "title": "Review site RTINGS accuses TV companies like Samsung and LG of gaming its tests",
+    "description": "Some TV brands are reportedly gaming review tests, according to an RTINGS investigation.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T20:39:11+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/032LE5RwlBzSDWH1DTh5cWa/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://gizmodo.com/scientists-discover-the-first-new-land-mammal-in-the-us-in-88-years-2000852928",
@@ -1161,8 +1254,7 @@
     "title": "Fujifilm is warning photographers to stop playing around with vibe-coded camera software",
     "description": "Photographers are using AI coding tools to unlock hidden features on their Fujifilm cameras, but the company is stepping in with a blunt warning: unofficial software mods could permanently ruin your gear and void your warranty.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-15T17:00:31+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/Fujifilm-camera-scaled.jpg?resize=440%2C292&ssl=1",
@@ -1173,7 +1265,6 @@
     "title": "I tried Apple’s new indoor security camera",
     "description": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door lock, and thermostat to start pairing directly to Apple",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-15T17:00:20+00:00",
@@ -1185,7 +1276,6 @@
     "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
     "description": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T16:50:53+00:00",
@@ -1197,7 +1287,6 @@
     "title": "Qualcomm buys aiMotive as Stellantis hands off its self-driving tech",
     "description": "Qualcomm has completed its acquisition of aiMotive, the Budapest-based self-driving software and simulation company, from Stellantis, without disclosing a price. aiMotive joins Qualcomm’s Snapdragon Ride platform, while Stellantis keeps access to its tools. Stellantis bought aiMotive in 2022 for its own driving platform, which will now run Wayve’s AI. Qualcomm has completed its purchase of",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T16:48:27+00:00",
@@ -2216,97 +2305,5 @@
     "pub_date": "2026-12-15T13:26:38+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/aerial-data-centre-coleraine-northern-ireland.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "description": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T13:25:33+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&h=2048&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
-  },
-  {
-    "link": "https://thenextweb.com/news/italy-backs-iceye-avio-bid-leonardo-stake",
-    "title": "Italy backs Iceye’s €2bn Avio bid as Leonardo moves to raise its stake",
-    "description": "Italy has given its blessing to Iceye’s €2bn takeover of rocket maker Avio. Industry minister Adolfo Urso said on Tuesday that the deal, paired with a bigger stake for defence group Leonardo, will leave Avio better placed to secure Europe’s independent route to orbit, Reuters reported. He was speaking at a European Space Agency gathering",
-    "categories": [
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-15T13:23:33+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/iceye-avio-logos-vega-launch-satellite.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees",
-    "title": "Anthropic now runs 43,000 AI agents at once, eight for every employee",
-    "description": "In October, Anthropic had about 43,000 AI agents running at once on its most-used internal platform. Its workforce is about 5,300 people. In August the peak was about 30,000. The figures come from a report the company’s research arm, the Anthropic Institute, published on Tuesday. Zhengdong Wang, Marina Favaro and Jack Clark wrote the paper,",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-15T13:15:26+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261215/p23#a261215p23",
-    "title": "Analysis: global shipments of smartphones with recycled or refurbished memory are set to grow from ~20M units in 2026 to 50M+ in 2027 amid the memory crunch (Counterpoint Research)",
-    "description": "Counterpoint Research:\nAnalysis: global shipments of smartphones with recycled or refurbished memory are set to grow from ~20M units in 2026 to 50M+ in 2027 amid the memory crunch  —  - Smartphones shipped with recycled (refurbished) memory are forecast to more than double from around 20 million units in 2026 …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T13:15:01+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android/",
-    "title": "How to schedule texts on iPhone and Android so you never miss a birthday again",
-    "description": "Scheduling a message so it's delivered at just the right time, even if you won't be available then.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T13:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-to-schedule-texts-on-iphone-and-android-so-you-never-miss-a-birthday-again/l-intro-1796761416.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/pope-leo-ban-autonomous-weapons-ai-rules",
-    "title": "Pope Leo calls for a ban on autonomous weapons and binding AI rules",
-    "description": "Pope Leo has called for a ban on lethal autonomous weapons and for binding international rules on AI, warning that systems which choose their own targets could drag the world into unending war. The appeal came on Tuesday in his message for the Catholic Church’s World Day of Peace on 1 January, Reuters reported. “It",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-15T13:12:54+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/pope-leo-media-audience-vatican.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/narnia-magicians-nephew-trailer-greta-gerwig",
-    "title": "Greta Gerwigs new Narnia: The Magicians Nephew trailer gives us a major look at Aslan",
-    "description": "Greta Gerwig's adaptation of \"Narnia: The Magician's Nephew\" has a new trailer — with a look at Aslan.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T13:03:24+00:00",
-    "image_url": "https://cdn.ex.co/transformations-account/production/a0be6317-e085-43f9-8cb5-7b125d25af4b/c0526e43-3ffd-4752-ac61-8d0653768b2b/master.m3u8",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261215/p22#a261215p22",
-    "title": "Source: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware (The Guardian)",
-    "description": "The Guardian:\nSource: Demis Hassabis privately urged the UK to expand its AI use in defense, arguing it will likely be more resilient in future wars than military hardware  —  Exclusive: Nobel prize winner raises issue amid growing concerns over technology's use in cyber-attacks and biological weapons",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T13:00:57+00:00",
-    "image_url": "http://www.techmeme.com/261215/i22.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
