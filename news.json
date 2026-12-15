@@ -69,6 +69,30 @@
     "source_name": "GIZMODO.COM"
   },
   {
+    "link": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
+    "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
+    "description": "The iPhone’s latest update breaks the security of Apple’s paid network service.",
+    "categories": [
+      "Breaking News",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-14T23:44:55+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/icloud-private-relay-phone.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
+    "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
+    "description": "The wave of hacks comes right as G20 leaders gather to debate limits on AI.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-14T23:42:39+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2309749823.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/cool-tech/this-camera-gives-up-seeing-the-whole-picture-to-keep-your-privacy-intact-and-it-doesnt-even-need-a-battery/",
     "title": "This camera gives up seeing the whole picture to keep your privacy intact, and it doesn’t even need a battery",
     "description": "Columbia built a ball-shaped camera that runs on the light it measures, with no battery, but it needs bright light.",
@@ -104,7 +128,7 @@
   },
   {
     "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-    "title": "States sue to block rule that would allow sports betting on prediction markets",
+    "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
     "description": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC)",
     "categories": [
       "Breaking News",
@@ -794,7 +818,6 @@
     "title": "Now Playing on Pixels could bring a 'Deep Dive' that's giving me nothing but Spotify vibes",
     "description": "Now Playing on Pixels could expand with a \"Deep Dive\" update that breaks down a song's details with concert dates and more.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-14T20:15:02+00:00",
@@ -832,7 +855,6 @@
     "title": "The looming shortage of astronaut transportation is no longer theoretical",
     "description": "Only Vast Space has secured transportation for its mission to the ISS.",
     "categories": [
-      "Breaking News",
       "Business & Startups",
       "Science & Environment"
     ],
@@ -2309,29 +2331,5 @@
     "pub_date": "2026-12-14T17:00:04+00:00",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
     "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "description": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-14T17:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "description": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "categories": [
-      "AI & Machine Learning",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-14T17:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
   }
 ]
