@@ -1,5 +1,66 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "title": "Gemini’s computer use is now free on Mac",
+    "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-15T21:45:14+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261215/p42#a261215p42",
+    "title": "Ex-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot (Emma Roth/The Verge)",
+    "description": "Emma Roth / The Verge:\nEx-Microsoft executive Joe Belfiore and his son launch a beta of Galileo, an AI chat app that organizes chats imported from ChatGPT, Claude, Gemini, and Copilot  —  There's a new AI chat app on the scene — but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-15T21:40:00+00:00",
+    "image_url": "http://www.techmeme.com/261215/i42.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-15T21:34:10+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/mobile/budget-phones-increased-demand-recycled-memory/",
+    "title": "Long Live Budget Smartphones! Demand for Recycled Memory Is Booming",
+    "description": "A new forecast says 5% of all smartphones globally will use recycled memory in 2027.",
+    "categories": [
+      "Breaking News",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-15T21:30:10+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/65b23221-d943-4e27-81d7-e19163ffaee5.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+    "title": "You can now edit your Bluesky posts",
+    "description": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
+    "categories": [
+      "Breaking News",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-15T21:26:22+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/nightmare-eclipse-the-prolific-researcher-who-spent-2026-dropping-windows-zero-days-on-microsoft-has-reportedly-died-heres-what-we-actually-know",
     "title": "Nightmare Eclipse, the prolific researcher who spent 2026 dropping Windows zero-days on Microsoft, has reportedly died — here's what we actually know",
     "description": "Nightmare Eclipse, the ex-Microsoft researcher behind a year of Windows zero-days, has reportedly died; here's what is and isn't confirmed",
@@ -9,6 +70,18 @@
     "pub_date": "2026-12-15T21:25:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/dxc8o2pvkUKaYuAaAwVUG6-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+    "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+    "description": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-15T21:23:38+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg",
+    "source_name": "ZDNET.COM"
   },
   {
     "link": "https://mashable.com/ad/life/pro-install-or-diy-home-security-heres-how-to-pick-the-adt-setup-that-actually",
@@ -1193,9 +1266,10 @@
   },
   {
     "link": "https://www.techmeme.com/261215/p34#a261215p34",
-    "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes (Frederic Lardinois/The New Stack)",
-    "description": "Frederic Lardinois / The New Stack:\nNvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model built on Mistral with a 128K-token context window and fast and accurate modes  —  Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small (at 8B), fast, and accurate.",
+    "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes (Frederic Lardinois/The New Stack)",
+    "description": "Frederic Lardinois / The New Stack:\nNvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes  —  Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small (at 8B), fast, and accurate.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T17:25:00+00:00",
@@ -1716,7 +1790,6 @@
     "title": "The simplest way to move your Android Auto taskbar anywhere you want",
     "description": "Your Android Auto taskbar is stuck on the bottom or the side, and there's no setting to move it. A few quirks decide which one you get and how to switch.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T15:45:00+00:00",
@@ -1739,7 +1812,6 @@
     "title": "The NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts (A.J. Katz/TheWrap)",
     "description": "A.J. Katz / TheWrap:\nThe NYT strikes an AI licensing deal with Google; source: the multiyear deal lets Google train models on NYT text and show real-time summaries and excerpts  —  The agreement expands the companies' existing commercial partnership as Google grows its AI licensing program",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T15:40:00+00:00",
@@ -2234,75 +2306,5 @@
     "pub_date": "2026-12-15T14:00:14+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/featured-img-4824-2-0FF551A0.webp?w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/data-center-bans-may-do-more-harm-to-communities-than-good-study-suggests-2000852365",
-    "title": "Banning Data Centers Can Backfire on Power Bills, Economists Say",
-    "description": "Single-state bans can shift development to places with expensive, dirty energy mixes, raising utility bills and emissions on a national scale.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T14:00:10+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/data-center-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-15T14:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2346239/apple-home-collection-available/",
-    "title": "The Apple Home Collection will be available on December 16",
-    "description": "You can now buy Apple's lineup of smart home devices by LG and Schneider Electric.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-15T14:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/the-apple-home-collection-is-now-available/l-intro-1797321072.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/vilo-smart-ring-launch-specs-price",
-    "title": "The stylish Vilo Smart Ring is coming — be among the first to try it when you buy now",
-    "description": "Vilo is a jewelry-inspired smart ring with an AI-driven operating system to help make sense of your health data. Order it by March 2027 for access to the full suite of features.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T14:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04N6s4GmbkQwcLwGGzBzNvq/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/best-last-minute-christmas-apple-deals-2026",
-    "title": "The best Apple deals in Amazons last-minute Christmas sale: AirPods, Apple Watches, and more with fast delivery",
-    "description": "Early deals in Amazon's last-minute Christmas sale. Save $45 on AirPods, $500 on a MacBook, and $150 on an iPad.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-15T13:54:11+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/006hFjiZ0AuXHliLo9Yb8SL/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/gaming/latest-report-reveals-lenovos-intel-powered-legion-go-gen-2-before-its-official-debut/",
-    "title": "Lenovo may walk out on AMD for Intel for its next Legion Go handheld",
-    "description": "A fresh leak points to Lenovo releasing a refreshed Legion Go Gen 2 with an Intel Arc G3 Extreme processor instead of AMD, promising over 50% faster graphics performance alongside upgraded TMR joysticks.",
-    "categories": [
-      "Gaming",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-15T13:52:47+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/12/Legion-Go-Gen-2.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
