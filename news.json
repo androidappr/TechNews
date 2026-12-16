@@ -539,7 +539,6 @@
     "title": "Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again",
     "description": "Some of the bugs patched could allow a malicious actor to take control of your data.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T21:59:26+00:00",
@@ -574,7 +573,6 @@
     "title": "Researchers Tested Chesapeake Bay for Microplastics. The Findings Are Scary",
     "description": "A recent survey highlights contamination found across the largest estuary in the United States.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-15T21:50:31+00:00",
@@ -824,7 +822,7 @@
   {
     "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "title": "A new kind of cyberattack is targeting coding agents",
-    "description": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "description": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
     "categories": [
       "AI & Machine Learning"
     ],
