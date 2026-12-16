@@ -1,5 +1,70 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-16T18:30:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-16T18:20:59+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+    "title": "Google limits its Gemini Titanium hacking model to vetted defenders",
+    "description": "Google has launched Gemini Titanium, a cybersecurity model that finds, exploits and patches software flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100 zero-days, and Chrome’s team found 140 unknown bugs, Google says. It costs $6 per million input tokens and is not planned as a mainstream",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-16T18:15:17+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/gemini-titanium-wordmark-blue-shield.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
+    "title": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
+    "description": "Adobe has put one tick box in charge of every generative AI tool in Photoshop and Lightroom. Called “Enable generative AI features”, it sits in Preferences, and users can untick it, or tick it again, at any time. Illustrator and InDesign get it in January, with Premiere and After Effects in the spring. The setting",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-16T18:09:02+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/adobe-generative-ai-setting-toggle-hero.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/qmill-uk-london-fabriq-iqm-quantum-hannu-kauppinen",
+    "title": "QMill CEO says AI could bring Q-day sooner as the start-up enters the UK",
+    "description": "QMill, a Finnish quantum software start-up, is hiring its first UK staff. They will work from the London area. Chief executive Hannu Kauppinen told TNW the team will focus on finance, logistics, telecoms, and defence. QMill has also joined FabriQ, an IQM-led group building a 150-qubit quantum testbed for the UK government. “We’re now recruiting",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-16T18:08:56+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/hannu-kauppinen-qmill-ceo-portrait.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
     "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
     "description": "It will also let parents and schools use its search engine without Gemini and overviews.",
@@ -1024,6 +1089,7 @@
     "title": "Meta’s Weirdly Realistic Hologram Calling Begins Rolling Out on Its Smart Glasses",
     "description": "Some Early Access users can now utilize a \"hologram\" of themselves to video call on WhatsApp if they own the Meta Ray-Ban Display.",
     "categories": [
+      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-16T15:30:56+00:00",
@@ -1420,8 +1486,7 @@
     "title": "OpenAI has merged ChatGPT Work and Chat usage, angering subscribers",
     "description": "OpenAI has combined ChatGPT's Work and Chat usage quotas into a single pool, and users are burning through their tokens quicker than ever before.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-16T14:26:42+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/fv8W2d6Rxo8NR4CZZc4zmX-1920-80.jpg",
@@ -1598,6 +1663,28 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
+    "link": "https://www.cnet.com/tech/gaming/my-favorite-little-weird-game-handheld-got-a-price-drop-whats-next-for-playdate/",
+    "title": "My Favorite Weird Game Handheld Got a Price Drop. What’s Next for the Playdate?",
+    "description": "The Panic Playdate is back to $199 with free shipping. I talked to Panic’s co-founder about what’s on deck.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-16T14:00:00+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/199-wide.png",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+    "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+    "description": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-16T14:00:00+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg",
+    "source_name": "ZDNET.COM"
+  },
+  {
     "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
     "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
     "description": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and",
@@ -1619,28 +1706,6 @@
     "pub_date": "2026-12-16T14:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/my-favorite-little-weird-game-handheld-got-a-price-drop-whats-next-for-playdate/",
-    "title": "My Favorite Weird Game Handheld Got a Price Drop. What’s Next for the Playdate?",
-    "description": "The Panic Playdate is back to $199 with free shipping. I talked to Panic’s co-founder about what’s on deck.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-16T14:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/199-wide.png",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-    "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-    "description": "AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-16T14:00:00+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg",
-    "source_name": "ZDNET.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/",
@@ -2264,60 +2329,5 @@
     "pub_date": "2026-12-16T12:00:42+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/samsung-galaxy-zflip-using-dexIMG_5380-scaled.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes",
-    "title": "ChatGPT reconstructed 4 shredded documents from a pile of paper fragments",
-    "description": "A demonstration of OpenAI's GPT-6.3 Astra reconstructing four shredded documents in just 20 minutes raises some uncomfortable questions about the security of our personal information.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-16T12:00:05+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ZuWSNprVDj6ysGaiLvP33G-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://gizmodo.com/backbone-neo-review-2000852930",
-    "title": "Backbone Neo Review: PlayStation Branding Is More Than a Coat of Paint",
-    "description": "Combine the Backbone Neo with a PlayStation headset, console, PC, and phone, and you have the best-of-all-worlds mobile device available.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-16T12:00:02+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Backbone-Neo-review-10-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-    "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-    "description": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-16T12:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/wearables/ultrahuman/ultrahuman-brings-the-spice-with-dune-3-tie-in-ring-pro-fitness-wearable",
-    "title": "Ultrahuman brings the spice with Dune 3 tie-in Ring Pro fitness wearable",
-    "description": "Ultrahuman strikes Desert Gold with a Ring Pro collaboration that brings the spice with Dune: Part Three and Warner Bros. Pictures.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-16T12:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/rqLVbCrUwYDbP8Eox69Pbf-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/i-rode-a-20000-prototype-electric-motorcycle-straight-out-of-a-sci-fi-movie/",
-    "title": "I Rode a $20,000 Prototype Electric Motorcycle Straight Out of a Sci-Fi Movie",
-    "description": "Real Motors’ Project ARES looks like it came from the future but takes an old-school approach to riding. I got some seat time at the Brooklyn Navy Yard ahead of its 2027 launch.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-16T12:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/26.10.23_NAVY_YARDS_P1-7-1.jpeg",
-    "source_name": "CNET.COM"
   }
 ]
