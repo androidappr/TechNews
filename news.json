@@ -1,5 +1,43 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-17T18:53:08+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/mark-zuckerberg-third-richest-larry-page-forbes",
+    "title": "Mark Zuckerberg is worth $243bn, $12.5bn more than Larry Page, says Forbes",
+    "description": "Mark Zuckerberg is the world’s third-richest person, ahead of Google co-founder Larry Page. That is the order on the Forbes Real-Time Billionaires list. At 1:30pm New York time on Thursday, Forbes put the Meta chief at $243bn. Page stood at $230.5bn. Zuckerberg first moved into third place last Friday, 11 December, Zachary Folk reported for",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-17T18:52:23+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/mark-zuckerberg-on-stage-meta-connect-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+    "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+    "description": "French AI company Mistral released two new models today, Mistral 5 Nano and Mistral 5 Flash, as open-weight previews developed with Nvidia. The pair opens the company’s fifth model generation and is built to match far larger rivals at a fraction of the running cost. Nano carries 95 billion parameters, of which 7 billion are",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-17T18:52:07+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/mistral-logo-orange-red-white-pixel-grid.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
     "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
     "description": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
@@ -1447,7 +1485,6 @@
     "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Social & Media",
       "Software & Apps"
@@ -1553,7 +1590,7 @@
   {
     "link": "https://www.techmeme.com/261217/p35#a261217p35",
     "title": "In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration (Alicia Diaz/Bloomberg)",
-    "description": "Alicia Diaz / Bloomberg:\nIn his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration  —  Commerce Secretary Howard Lutnick struck a combative tone in defending his department's efforts to enforce export restrictions …",
+    "description": "Alicia Diaz / Bloomberg:\nIn his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration  —  Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent and other Trump administration officials for gaps …",
     "categories": [
       "Tech News"
     ],
@@ -1576,7 +1613,7 @@
   {
     "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
     "title": "Spotify now lets users upload and stream their own audio across devices",
-    "description": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+    "description": "With this update, Spotify is playing catch-up with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
     "categories": [
       "Breaking News",
       "Social & Media",
@@ -2116,7 +2153,6 @@
     "title": "Excel now lets you undo individual Copilot edits instead of rolling back the whole batch",
     "description": "Excel's new Review edits feature lets you undo the Copilot changes you don't like and keep the ones you do.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T12:59:13+00:00",
@@ -2317,38 +2353,5 @@
     "pub_date": "2026-12-17T12:15:24+00:00",
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg",
     "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/luxury-watch-brand-omega-hit-by-data-breach-says-customers-information-could-be-affected",
-    "title": "Luxury watch brand OMEGA hit by data breach, says customers information could be affected",
-    "description": "A third-party software component carried an exploitable vulnerability which allowed attackers to exfiltrate customer data.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-17T12:15:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/TWkP7ZurZMY6uepDxsK6Ha-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-17-pokemon-tcg-30th-delta-reign-elite-trainer-box-deal",
-    "title": "Pokémon TCGs Delta Reign Elite Trainer Box is under market price — save over $75 at Walmart",
-    "description": "Grab the Pokémon TCG Delta Reign Elite Trainer Box for just $62 at Walmart, saving 56% and beating market price by over $7.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T12:13:18+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/075PBdCSgpC3kljXyS4nv6i/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/website-hosting/inmotion-vps-hosting-review",
-    "title": "InMotion VPS hosting review",
-    "description": "Generous resources, fast US networking and excellent WordPress results make InMotion Hosting’s self-managed VPS a capable choice for experienced administrators.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T12:10:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/tH66gYc9v6JQVn64tsE2sK-1920-80.png",
-    "source_name": "TECHRADAR.COM"
   }
 ]
