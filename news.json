@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+    "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+    "description": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-17T15:41:55+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261217/p38#a261217p38",
+    "title": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (Anhata Rooprai/Reuters)",
+    "description": "Anhata Rooprai / Reuters:\nMicron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031  —  Micron Technology (MU.O) on Thursday said it would invest $25 billion to build its first US advanced packaging facility for high-bandwidth memory chips in Marcy, New York.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-17T15:41:08+00:00",
+    "image_url": "http://www.techmeme.com/261217/i38.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261217/p37#a261217p37",
+    "title": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)",
+    "description": "The Information:\nSource: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April  —  OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company's long-awaited first hardware device.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-17T15:35:01+00:00",
+    "image_url": "http://www.techmeme.com/261217/i37.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/newsweek-openai-class-action-ai-training",
     "title": "Newsweek files class action against OpenAI over training",
     "description": "Newsweek and three affiliated companies sued OpenAI in Manhattan federal court today. Their proposed class action covers newspaper, magazine, and other periodical publishers whose work was allegedly copied to train the company’s large language models. The complaint, first reported by Reuters, brings three counts: direct copyright infringement, vicarious infringement, and the removal of copyright management",
@@ -395,8 +429,8 @@
   },
   {
     "link": "https://thenextweb.com/news/senators-lutnick-nvidia-chip-smuggling-hearing",
-    "title": "Senators demand Nvidia export freeze as Lutnick faces smuggling hearing",
-    "description": "US Commerce Secretary Howard Lutnick faces public questioning from the Senate Banking Committee on Thursday over the smuggling of Nvidia’s AI chips into China, and whether his department is doing enough to stop it. The hearing arrives with a demand already on his desk, as in a letter sent on Monday, Elizabeth Warren, the committee’s",
+    "title": "Lutnick says Nvidia chip licences were cleared despite internal objections",
+    "description": "US Commerce Secretary Howard Lutnick told the Senate Banking Committee today that export licences for Nvidia’s AI chips were approved despite objections from the Bureau of Industry and Security, its own export-control arm. “Look, smuggling happens,” Lutnick told senators questioning him over how restricted chips reached China. He also said he had never spoken with",
     "categories": [
       "Breaking News",
       "Gadgets & Hardware",
@@ -609,8 +643,8 @@
   },
   {
     "link": "https://www.techmeme.com/261217/p31#a261217p31",
-    "title": "Sources: Alibaba, ByteDance, and Tencent are trying to reduce committed volumes and lower prices on multiyear DRAM and NAND contracts with Samsung and SK Hynix (Qianer Liu/The Information)",
-    "description": "Qianer Liu / The Information:\nSources: Alibaba, ByteDance, and Tencent are trying to reduce committed volumes and lower prices on multiyear DRAM and NAND contracts with Samsung and SK Hynix  —  China's biggest buyers of AI servers are trying to back away from their memory chip purchase commitments, potentially signaling …",
+    "title": "Sources: Alibaba, ByteDance, and Tencent are trying to cut their agreed-upon amounts and prices in multiyear DRAM and NAND contracts with Samsung and SK Hynix (Qianer Liu/The Information)",
+    "description": "Qianer Liu / The Information:\nSources: Alibaba, ByteDance, and Tencent are trying to cut their agreed-upon amounts and prices in multiyear DRAM and NAND contracts with Samsung and SK Hynix  —  China's biggest buyers of AI servers are trying to back away from their memory chip purchase commitments, potentially signaling …",
     "categories": [
       "Breaking News",
       "Tech News"
@@ -1286,7 +1320,6 @@
     "title": "The risks threatening the UK’s AI infrastructure ambitions",
     "description": "Can the UK power its AI future, or will grid delays and contracts derail everything?",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T11:45:29+00:00",
@@ -1298,7 +1331,6 @@
     "title": "Gmail is closing access to rival Inboxes on the web, though your phone is safe",
     "description": "Gmail wants to end the use of its inbox to send or receive from other email addresses",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T11:45:10+00:00",
@@ -1334,7 +1366,6 @@
     "description": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-17T11:45:00+00:00",
@@ -1413,6 +1444,7 @@
     "title": "Microsoft Teams will soon let you push your least favorite coworkers into the background on calls",
     "description": "Users will soon be able to arrange their Microsoft Teams call view however they like.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T11:25:00+00:00",
@@ -1652,6 +1684,7 @@
     "title": "Sources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval (Ana Swanson/New York Times)",
     "description": "Ana Swanson / New York Times:\nSources: Howard Lutnick repeatedly slowed actions that could stymie Nvidia chip sales to China; officials were barred from contacting Nvidia without approval  —  Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T10:45:00+00:00",
@@ -2293,38 +2326,5 @@
     "pub_date": "2026-12-17T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/dermstore-promo-code/",
-    "title": "Dermstore Coupons: 25% Off for December 2026",
-    "description": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/abt-promo-code/",
-    "title": "ABT Promo Codes & Discounts for December 2026",
-    "description": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261217/p2#a261217p2",
-    "title": "PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)",
-    "description": "Naureen S Malik / Bloomberg:\nPJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand  —  PJM Interconnection LLC is looking to overhaul how it lines up power capacity in a bid to meet surging demand from data centers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T05:45:02+00:00",
-    "image_url": "http://www.techmeme.com/261217/i2.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
