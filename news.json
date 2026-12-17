@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techmeme.com/261216/p72#a261216p72",
+    "title": "Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China (Wall Street Journal)",
+    "description": "Wall Street Journal:\nSources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China  —  Commerce secretary is set to testify Thursday before Congress, where he will face questions about his department's handling of chip exports",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-17T02:20:00+00:00",
+    "image_url": "http://www.techmeme.com/261216/i72.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/samsung-squeezed-a-70b-ai-model-onto-a-usd249-gpu-with-a-catch-it-now-predicts-text-worse-than-an-uncompressed-7b-model",
+    "title": "Samsung squeezed a 70B AI model onto a $249 GPU with a catch — it now predicts text worse than an uncompressed 7B model",
+    "description": "70B parameters, 5.75GB, 20 tokens per second on an RTX 3050: impressive engineering, but nobody is posting the quality cost.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-17T02:20:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/YMkhZcZQMcQ6CmL7V3MhvF-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689",
     "title": "Senate Passes Its Own Version of Chinese Car Ban",
     "description": "We're one step closer to a ban on Chinese cars until 2042.",
@@ -414,7 +437,6 @@
     "title": "Google backtracks on its controversial AI policy for schools",
     "description": "Google is reversing one of its most controversial AI decisions.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-16T22:30:22+00:00",
@@ -662,8 +684,7 @@
     "title": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
     "description": "You can create your own custom “show” that includes music and more.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-16T21:14:22+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Gemini-Notebook-Immersive-AOs.png",
@@ -918,7 +939,6 @@
     "description": "Google has launched Immersive Audio Overviews in beta for Gemini Notebook, formerly NotebookLM. The new format turns a notebook’s sources into a show with music, sound effects and several voices, styled by the user’s prompts. It is rolling out over the coming weeks to users aged 18 and over. People have made more than 250M",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-16T20:27:16+00:00",
@@ -952,7 +972,6 @@
     "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
     "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-16T20:21:56+00:00",
@@ -2247,28 +2266,5 @@
     "pub_date": "2026-12-16T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/Dp2VMGiEopPoAhBKfcUeVn-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-    "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-    "description": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. Although the",
-    "categories": [
-      "Gadgets & Hardware",
-      "Gaming"
-    ],
-    "pub_date": "2026-12-16T16:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://mashable.com/science/most-chemically-primitive-galaxy-discovered",
-    "title": "Heres why this newly discovered galaxy is like a virgin",
-    "description": "Astronomers have discovered a chemically primitive galaxy, offering rare clues to how the first stars formed after the Big Bang.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-16T16:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/077qJG4YUbb8msGlmxCnkBA/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
