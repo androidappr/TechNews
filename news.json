@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://www.techradar.com/pro/ai-demand-sends-global-server-revenues-booming-with-gpu-accelerated-systems-accounting-for-over-half",
+    "title": "AI demand sends global server revenues booming — with GPU-accelerated systems accounting for over half",
+    "description": "Server revenue nearly doubled to a record $227.6 billion in Q3, but IDC says rising prices did most of the work",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T21:20:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/EXMLBYo5k7EwcuyYg9vmmM-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/mobile/google-pixel-11a-store-display-reddit-report/",
+    "title": "What Will Google’s Pixel 11A Bring? A Store Display May Have Spilled the Beans",
+    "description": "A Reddit user spotted what seems to be an electronics store display showing off the forthcoming phone.",
+    "categories": [
+      "Breaking News",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-18T21:17:49+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/c85a9ee1-a6bd-4d20-abed-a9e702883468.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.cnet.com/home/internet/tp-link-arqorem-fcc-router-ban-new-name/",
+    "title": "Can a New Name Get TP-Link Past the FCC’s Router Ban?",
+    "description": "New name, same routers: TP-Link becomes Arqorem as it fights to sell new models in the US.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T21:06:55+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/472d3884-af88-416f-8ec2-cfdd12bff2f5.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
     "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
@@ -953,7 +988,6 @@
     "title": "Governments confirm NemesIIS break-ins, from Luxembourg to the US",
     "description": "Governments are starting to confirm what attackers did with NemesIIS. The critical flaw in Microsoft’s IIS web server software was patched on 8 December. Luxembourg says an attacker used it to break into a state server and move deeper into government systems. Austria says AI-generated attacks on Microsoft web technology reached part of its domestic",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-18T17:28:46+00:00",
@@ -965,7 +999,6 @@
     "title": "‘James Bond will return’ — IO Interactive announces 007 First Light sequel as it’s ‘ready to take Bond’s adventure in gaming even further'",
     "description": "IO Interactive has announced that a sequel to 007 First Light is now in development in collaboration with Amazon MGM Studios.",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-18T17:27:41+00:00",
@@ -1520,6 +1553,17 @@
     "source_name": "TECHRADAR.COM"
   },
   {
+    "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "title": "EIC: Earth Science Technology Office",
+    "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T16:00:00+00:00",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip",
+    "source_name": "SCIENCE.NASA.GOV"
+  },
+  {
     "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android",
     "title": "ChatGPT just got a new voice model that can see, listen, and speak",
     "description": "OpenAI's new GPT-Live-1.2 voice model combines real-time video and natural conversation, while introducing 15 new voices to ChatGPT.",
@@ -1530,17 +1574,6 @@
     "pub_date": "2026-12-18T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/DdFiKDa7bX3aLw4iDKNfG-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-    "title": "EIC: Earth Science Technology Office",
-    "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T16:00:00+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
   },
   {
     "link": "https://www.techradar.com/ai-platforms-assistants/let-them-eat-compute-sam-altmans-idea-of-giving-everyone-ai-tokens-instead-of-cash-has-resurfaced-and-the-internet-isnt-impressed",
@@ -1712,7 +1745,6 @@
     "title": "007 First Light is officially getting a sequel, and it already sold over 5 million copies",
     "description": "James Bond’s big gaming comeback is getting a sequel, and IO Interactive’s first game isn’t even done updating while Switch 2 gamers still waiting for the first experience.",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-18T15:29:46+00:00",
@@ -1813,7 +1845,6 @@
     "title": "Google’s surprise got ruined yet again as Pixel 11a shows up at a retail store months before the official launch",
     "description": "The unannounced Google Pixel 11a showed up on a retail display screen in Australia, offering an early look at upgrades like Tensor G6 chip, a 3,300-nit display, and over 36 hours of battery life.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-18T15:21:54+00:00",
@@ -1872,7 +1903,6 @@
     "title": "007 First Light is getting a sequel",
     "description": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-18T15:18:04+00:00",
@@ -2289,40 +2319,5 @@
     "pub_date": "2026-12-18T13:54:09+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2024/01/waymo-freeway.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://gizmodo.com/man-sets-lego-star-wars-world-record-against-zero-competition-2000853815",
-    "title": "Man Sets LEGO Star Wars World Record Against Zero Competition",
-    "description": "It's a very specialized world record, but it's a world record nonetheless.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T13:45:42+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/LEGO-Star-Destroyer-record-e1797600883860-1280x852.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261218/p13#a261218p13",
-    "title": "TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers (Jess Weatherbed/The Verge)",
-    "description": "Jess Weatherbed / The Verge:\nTP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers  —  It's keeping the TP-Link branding on products, however.﻿ … TP-Link Systems has changed its corporate name to Arqorem in an attempt …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T13:45:00+00:00",
-    "image_url": "http://www.techmeme.com/261218/i13.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261218/p12#a261218p12",
-    "title": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
-    "description": "CNBC:\nDocuments: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream  —  In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T13:40:01+00:00",
-    "image_url": "http://www.techmeme.com/261218/i12.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
