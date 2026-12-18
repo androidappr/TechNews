@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962",
+    "title": "Nvidia’s Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
+    "description": "You can thank Secretary of Commerce Howard Lutnick for that.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T00:48:46+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/jensen-testifies-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/movies/netflix-puts-the-fifa-world-cup-behind-a-paywall-as-it-secures-exclusive-streaming-rights-until-2034/",
     "title": "Netflix puts the FIFA World Cup behind a paywall as it secures exclusive streaming rights until 2034",
     "description": "With the deal, Netflix is officially putting the marquee football tournament behind a paywall for its US audience.",
@@ -618,7 +630,6 @@
     "title": "I’ve tested many Switch 2 controllers, and these are the best",
     "description": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Gaming"
     ],
@@ -643,7 +654,6 @@
     "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-17T20:58:38+00:00",
@@ -655,7 +665,6 @@
     "title": "HeyOpen brings 200+ AI models and privacy by choice to one platform",
     "description": "Launched by OpenLedger, HeyOpen is building a single point of access to more than 200 AI models, designed around what people intend to achieve rather than what they know how to ask. The defining technologies of the past fifty years each reached their full audience only when access to them was redesigned. Computing went mainstream",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T20:58:31+00:00",
@@ -681,7 +690,6 @@
     "title": "Celebrate the holidays with this nanoscale Christmas tree",
     "description": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-17T20:51:14+00:00",
@@ -883,7 +891,6 @@
     "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
     "description": "Robert Hart / The Verge:\nViral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more  —  Can OpenAI's flagship model be used to recover shredded documents, guess passwords, and read people's lips?  Our results were mixed but concerning.﻿",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T20:01:08+00:00",
@@ -1107,7 +1114,6 @@
     "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
     "description": "Mistral Blog:\nMistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed “NemoChonks” and developed with Nvidia, claiming Flash beats US open models  —  Introducing the NemoChonks  —  Worth the weight.  —  We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T19:10:01+00:00",
@@ -1210,7 +1216,6 @@
     "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-17T18:53:08+00:00",
@@ -1234,8 +1239,7 @@
     "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
     "description": "French AI company Mistral released two new models today, Mistral 5 Nano and Mistral 5 Flash, as open-weight previews developed with Nvidia. The pair opens the company’s fifth model generation and is built to match far larger rivals at a fraction of the running cost. Nano carries 95 billion parameters, of which 7 billion are",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-17T18:52:07+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/mistral-logo-orange-red-white-pixel-grid.avif",
@@ -2299,16 +2303,5 @@
     "pub_date": "2026-12-17T16:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/meta-quest-headsets-are-getting-more-3d-movies-from-peacock/l-intro-1797466140.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
-    "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
-    "description": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:00:00+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg",
-    "source_name": "ZDNET.COM"
   }
 ]
