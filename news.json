@@ -1,5 +1,53 @@
 [
   {
+    "link": "https://www.techmeme.com/261217/p65#a261217p65",
+    "title": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+    "description": "Gina Heeb / Wall Street Journal:\nSources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel  —  Attackers appear to largely be seeking intelligence on the U.S. financial system, people familiar with the matter say",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T01:15:01+00:00",
+    "image_url": "http://www.techmeme.com/261217/i65.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems",
+    "title": "Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide \"integrated computer systems\"",
+    "description": "Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T01:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/D9pZcgdPinp5ty7pPDjKeY-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-18T01:02:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/mice/razer-deathadder-v4-pro-carbon-fiber-edition-review",
+    "title": "Razer DeathAdder V4 Pro Carbon Fiber Edition review: a seriously capable and seriously expensive gaming mouse",
+    "description": "Razer’s DeathAdder V4 Pro gets a carbon-fiber upgrade — but is it enough to justify its eye-watering price tag?",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T01:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/oRpFKGQ69c4dZiWALsEC6j-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962",
     "title": "Nvidia’s Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
     "description": "You can thank Secretary of Commerce Howard Lutnick for that.",
@@ -261,7 +309,6 @@
     "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
     "description": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T22:38:11+00:00",
@@ -583,7 +630,6 @@
     "title": "Anthropic asks scientists to put Claudes biology ideas to the test",
     "description": "Anthropic launched Claude Conjectures with 270 biology research leads and is offering up to $100 million in grants for scientists to test them.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T21:10:01+00:00",
@@ -595,8 +641,7 @@
     "title": "I asked ChatGPT, Claude, Gemini, and Muse what they wanted for Christmas and — good news — none asked for world domination",
     "description": "We know AI has helped you shop for gifts, but do you ever wonder what it wants for Christmas?",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-17T21:07:12+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/7bwb6hvu3U4LwWDqJLX4w6-1920-80.jpg",
@@ -1091,7 +1136,6 @@
     "title": "Android 17 QPR3 Beta 6 rolls out — here's what Google fixed and what you'll find for Gemini",
     "description": "Pixel testers receive a light Android 17 QPR3 Beta 6 this week, but several notification shade fixes and a new toggle make up for it.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T19:13:15+00:00",
@@ -1125,8 +1169,7 @@
     "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
     "description": "Chat with Claude in more languages or quickly dictate text in this update.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-17T19:05:41+00:00",
     "image_url": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg",
@@ -1946,18 +1989,6 @@
     "source_name": "ARSTECHNICA.COM"
   },
   {
-    "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-    "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-    "description": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-    "categories": [
-      "Business & Startups",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-17T17:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
     "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
     "description": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
@@ -1968,6 +1999,18 @@
     "pub_date": "2026-12-17T17:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
     "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+    "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+    "description": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+    "categories": [
+      "Business & Startups",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-17T17:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
   },
   {
     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
@@ -2258,50 +2301,5 @@
     "pub_date": "2026-12-17T16:09:33+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/jensen-huang-stanford-talk-leather-jacket.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/ardian-major-cybersecurity-incident-trustview",
-    "title": "French investment firm Ardian reports major cybersecurity incident",
-    "description": "French investment manager Ardian said on Thursday it is responding to a major cybersecurity incident affecting some of its internal systems, Reuters reports, and the firm’s Trustview investor platform is unavailable until further notice. “Protecting the data of our investors and partners is a top priority. We have taken immediate steps to address the incident",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-17T16:05:04+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/ardian-red-logo-plaque-office-entrance.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261217/p40#a261217p40",
-    "title": "Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was \"identical in effect\" to Commerce's Entity List; senators in both parties disagree (Axios)",
-    "description": "Axios:\nLutnick says Nvidia's internal no-sale list, which included Megaspeed, was “identical in effect” to Commerce's Entity List; senators in both parties disagree  —  Commerce Secretary Howard Lutnick engaged in a fiery back-and-forth with senators Thursday as they demanded answers …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:05:02+00:00",
-    "image_url": "http://www.techmeme.com/261217/i40.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/17/weather-apps-for-carplay/",
-    "title": "Eight CarPlay apps to check the weather ahead on your next road trip",
-    "description": "Apple’s Weather app is still missing from the CarPlay Home Screen. You can ask Siri for the forecast or add a Weather widget, but what if you want to see where it’s raining along your route?\n\n\n\nHere are eight weather apps for CarPlay, including a few that put radar on your dashboard for free.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:02:46+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/carplay-weather-apps.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/",
-    "title": "Meta Quest headsets are getting more 3D movies from Peacock",
-    "description": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/meta-quest-headsets-are-getting-more-3d-movies-from-peacock/l-intro-1797466140.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
