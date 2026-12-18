@@ -1,5 +1,38 @@
 [
   {
+    "link": "https://mashable.com/entertainment/dune-part-three-ending-explainer-why-does-paul-walk-into-the-desert",
+    "title": "Dune: Part Three ending, explained: Why does Paul walk into the desert?",
+    "description": "\"Dune: Part Three\" ends with Paul Atreides walking into the desert of Arrakis. Why? Let's turn to \"Dune Messiah\" to find out.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T02:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02xLVxv5grebSo5D7CBabec/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/dune-part-three-duncan-idaho-hayt-ghola-bene-tleilax-explainer",
+    "title": "Dune: Part Three gholas, explained: How, exactly, is Duncan Idaho back?",
+    "description": "\"Dune: Part Three\" leaves out some gnarly details about Duncan Idaho's resurrection. Here's how, exactly, the ghola Hayt exists.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T02:00:00+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/03J0yXp9vt7npgQWNTRlBsq/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013",
+    "title": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
+    "description": "Or they just get ahead of the problem and shut them off now.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-18T01:59:16+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/data-center-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
     "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
@@ -143,18 +176,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-17-december-2026",
-    "title": "NYT Connections hints and answers for Thursday, December 17 (game #1285)",
-    "description": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
-    "categories": [
-      "Breaking News",
-      "Gaming"
-    ],
-    "pub_date": "2026-12-18T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/RCGfdf3yhQ9W3MHbTRT6yk-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-17-december-2026",
     "title": "NYT Strands hints and answers for Thursday, December 17 (game #1019)",
     "description": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
@@ -164,6 +185,18 @@
     ],
     "pub_date": "2026-12-18T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-17-december-2026",
+    "title": "NYT Connections hints and answers for Thursday, December 17 (game #1285)",
+    "description": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-18T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/RCGfdf3yhQ9W3MHbTRT6yk-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -392,7 +425,6 @@
     "title": "Howard Lutnick says he expects a rule within weeks requiring chipmakers to add \"location verification software\" to chips and \"shut down\" chips that reach China (Reuters)",
     "description": "Reuters:\nHoward Lutnick says he expects a rule within weeks requiring chipmakers to add “location verification software” to chips and “shut down” chips that reach China  —  WASHINGTON - US Commerce Secretary Howard Lutnick on Thursday said his department is drafting a rule …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-17T22:05:05+00:00",
@@ -426,7 +458,6 @@
     "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
     "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Software & Apps"
     ],
@@ -487,7 +518,6 @@
     "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job,",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Government & Policy"
     ],
@@ -523,8 +553,7 @@
     "title": "Anthropic Is Betting $100 Million That AI Can Rewrite the Rules of Biology",
     "description": "Claude agents found hundreds of molecular biology theories, and Anthropic wants scientists to prove them.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-17T21:50:20+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/dario-amodei-1280x853.jpg",
@@ -977,7 +1006,6 @@
     "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups",
       "Gadgets & Hardware",
       "Government & Policy"
@@ -1191,17 +1219,6 @@
     "source_name": "TECHMEME.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone",
-    "title": "Wikipedia owner says AI caused its hardware bills to triple in a year — Wikimedia now says it's spending millions 'on hardware purchases alone'",
-    "description": "Wikimedia says it is struggling to procure vital hardware, cites price rises driven by AI data centers and provisions to deter AI bots for its hardware bills tripling",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T19:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/c1565c14ad2d165648de124a3366cc3c-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/pro/security/were-living-on-borrowed-time-microsoft-president-brad-smith-doubles-down-on-warnings-that-ai-is-evolving-quicker-than-anyone-expected",
     "title": "'We're living on borrowed time': Microsoft President Brad Smith doubles down on warnings that AI is evolving quicker than anyone expected",
     "description": "Microsoft president Brad Smith warns that rapidly advancing AI, vulnerable infrastructure, and inadequate safeguards could increase the likelihood of devastating cyberattacks.",
@@ -1210,6 +1227,17 @@
     ],
     "pub_date": "2026-12-17T19:05:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/57DNg8mztjSPvkRJUrnpEk-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone",
+    "title": "Wikipedia owner says AI caused its hardware bills to triple in a year — Wikimedia now says it's spending millions 'on hardware purchases alone'",
+    "description": "Wikimedia says it is struggling to procure vital hardware, cites price rises driven by AI data centers and provisions to deter AI bots for its hardware bills tripling",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-17T19:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/c1565c14ad2d165648de124a3366cc3c-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2258,40 +2286,5 @@
     "pub_date": "2026-12-17T16:17:55+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/05yNqqGzpYBDPqHdbIcIWL1/hero-image.png",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261217/p41#a261217p41",
-    "title": "Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium (Stevie Bonifield/The Verge)",
-    "description": "Stevie Bonifield / The Verge:\nSpotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium  —  You can let up to ten other people stream your Spotify uploads and add them to public playlists.﻿",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:15:04+00:00",
-    "image_url": "http://www.techmeme.com/261217/i41.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-    "title": "Spotify will let you stream imported audio files on other devices",
-    "description": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:14:32+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/17/apple-sports-live-weather-college-football-playoff-bracket/",
-    "title": "Apple Sports gives college football fans two new reasons to open the app",
-    "description": "Apple Sports can now tell you how hard the wind is blowing when your team lines up for a 50-yard field goal. Today’s update also adds a College Football Playoff bracket just in time for Friday night’s kickoff.\n\n\n\n more…",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T16:10:46+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-sports.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
