@@ -1,5 +1,55 @@
 [
   {
+    "link": "https://thenextweb.com/news/anthropic-uk-staff-pay-1-2m-average-2025",
+    "title": "Anthropic reportedly paid its UK staff £1.2m each on average in 2025",
+    "description": "Anthropic paid its staff in the UK an average of about £1.2m each in 2025, almost double the year before. The company spent £120.8m on staff costs for the 103 people it employed in London, Lauren Almeida reported for The Guardian on Friday. The figures come from the accounts of Anthropic Limited, its UK company,",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-18T14:11:10+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes/",
+    "title": "RapidWeaver for Mac lets you add features to built-in components without writing code",
+    "description": "RapidWeaver Elements 4 is out this week with a clever use for AI. You can now ask Claude or Codex to add a feature to any of the Mac website builder’s built-in components.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T14:10:41+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elements.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+    "title": "Nvidia asks AI clouds to vet their customers’ customers, CNBC reports",
+    "description": "Nvidia wants the cloud companies that rent out its chips to report suspected export control breaches to it. CNBC has seen the compliance documents. The documents also ask these neoclouds to vet the companies that use their computing power further down the chain, beyond their direct customers. Neoclouds must give Nvidia records of those checks",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-18T14:05:10+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/nvidia-stand-gitex-global-2026-dubai.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261218/p14#a261218p14",
+    "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+    "description": "Wall Street Journal:\nSources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands  —  Not all of the hacks were successful, but some disrupted unemployment payments  —  A wave of cyberattacks has affected close …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T14:02:19+00:00",
+    "image_url": "http://www.techmeme.com/261218/i14.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://gizmodo.com/can-we-treat-ai-as-a-creative-collaborator-this-artist-found-out-2000853969",
     "title": "Can We Treat AI as a Creative Collaborator? This Artist Found Out",
     "description": "From conversations with a humanoid robot to composing music with ChatGPT, Stephanie Dinkins has spent more than a decade examining what artificial intelligence knows about us—and what it doesn’t.",
@@ -21,6 +71,17 @@
     "pub_date": "2026-12-18T14:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/php-security-fears-emerge-again-patch-these-five-critical-flaws-or-face-serious-consequences-experts-warn",
+    "title": "PHP security fears emerge again — patch these five critical flaws or face serious consequences, experts warn",
+    "description": "Four weeks after PHP2Shell, new critical flaws have been found and fixed.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-18T14:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/37uyEphcLreEFNUVCQzurn-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.techradar.com/computing/memory/there-are-tentative-signs-of-ram-and-ssd-prices-dropping-and-these-encouraging-hints-are-very-welcome-even-if-its-still-early-days",
@@ -70,8 +131,9 @@
   {
     "link": "https://www.techmeme.com/261218/p12#a261218p12",
     "title": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
-    "description": "CNBC:\nDocuments: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream  —  Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+    "description": "CNBC:\nDocuments: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream  —  In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T13:40:01+00:00",
@@ -1003,7 +1065,6 @@
     "title": "Boards need operational proof, not more AI promises",
     "description": "Boards need operational evidence to prove AI investments are delivering measurable business value.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T10:13:32+00:00",
@@ -1015,7 +1076,6 @@
     "title": "At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power (Theo Baker/The San Francisco Standard)",
     "description": "Theo Baker / The San Francisco Standard:\nAt least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power  —  Last spring, Arvind Narayanan, a noted researcher in machine learning at Princeton, was entering a particularly productive stretch with his three Ph.D. students.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T10:05:28+00:00",
@@ -1252,7 +1312,6 @@
     "title": "Galaxy S27 Pro’s newest leak could leave the standard S27 feeling dated before launch",
     "description": "Production CAD files suggest the Galaxy S27 Pro will have a 6.48-inch screen, sold as 6.5 inches, and a body sized between the Galaxy S27 and S27+.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-18T08:15:09+00:00",
@@ -2223,61 +2282,6 @@
     ],
     "pub_date": "2026-12-17T21:38:05+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Claude_Work_in_voice_mode.png",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261217/p59#a261217p59",
-    "title": "Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., net income up 801% YoY to $47.2B, and projects Q2 revenue above estimates (Katie Tarasov/CNBC)",
-    "description": "Katie Tarasov / CNBC:\nMicron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., net income up 801% YoY to $47.2B, and projects Q2 revenue above estimates  —  Micron reported earnings and revenue that topped estimates amid a continued surge in demand for memory chips.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T21:35:02+00:00",
-    "image_url": "http://www.techmeme.com/261217/i59.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/claude-gets-quick-write-letting-users-dictate-directly-into-almost-any-desktop-app/",
-    "title": "Claude gets Quick Write, letting users dictate directly into almost any desktop app",
-    "description": "Anthropic's Claude Quick Write lets users dictate, edit and rewrite text across desktop apps, putting AI voice tools like Wispr Flow on notice.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-17T21:33:54+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-18T025713.167.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://gizmodo.com/new-attack-on-titan-movie-may-actually-happen-with-jurassic-world-fallen-kingdom-director-2000853966",
-    "title": "New ‘Attack on Titan’ Movie May Actually Happen With ‘Jurassic World: Fallen Kingdom’ Director",
-    "description": "Hollywood has been trying to make its own live-action take on the popular manga turned anime series for nearly 10 years.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T21:30:06+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Attack_on_Titan-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/gaming/steam-winter-sale-2026-best-game-deals/",
-    "title": "Steam’s Winter Sale is absolutely stacked this year, and these are the 10 games I wouldn’t miss",
-    "description": "The Steam Winter Sale is upon us, and for those of us who have been putting off buying some of the more expensive games that came out this year, there are some rather good deals to be had. There are also a fair few games on sale that are getting new installments next year, so",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-17T21:27:36+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Steam-Winter-Sale-2026.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/ios-27-4-features/",
-    "title": "First iOS 27.4 Beta Brings New Ways to Search in Safari",
-    "description": "The first beta is pretty light on features, but it also includes code hinting at more to come.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-17T21:21:10+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-07.jpg",
     "source_name": "CNET.COM"
   }
 ]
