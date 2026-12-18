@@ -1,5 +1,50 @@
 [
   {
+    "link": "https://www.techradar.com/gaming/james-bond-will-return-io-interactive-announces-007-first-light-sequel-as-its-ready-to-take-bonds-adventure-in-gaming-even-further",
+    "title": "‘James Bond will return’ — IO Interactive announces 007 First Light sequel as it’s ‘ready to take Bond’s adventure in gaming even further'",
+    "description": "IO Interactive has announced that a sequel to 007 First Light is now in development in collaboration with Amazon MGM Studios.",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-18T17:27:41+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/RyqkWkzBHLgumPVLHJgU3Q-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
+    "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
+    "description": "Grok Bot now works with Apple CarPlay, a week after launching on Apple Watch. CarPlay support also means Grok Bot will now work with the new Apple HomeView. \n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T17:27:12+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "title": "Credit card skimmer attacks on e-commerce sites are back in a big way",
+    "description": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-18T17:23:52+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
+    "title": "Apple TV changes release schedule next week for three big finales",
+    "description": "Apple TV has three hit shows airing season finales next week, and those new episodes will arrive two days earlier than usual. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T17:23:47+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-tv-logo-ocean-sunset.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang",
     "title": "GPT-6.3 Astra helped find a theoretical attack on elliptic curve encryption",
     "description": "A mathematician at Tsinghua University says he used OpenAI’s GPT-6.3 Astra to find a new way to attack elliptic curve cryptography, the maths that protects much of the web’s traffic. Kaiyi Zhang described the work in a blog post on Wednesday and posted the paper on the preprint site Hexagon. He calls it a theoretical",
@@ -12,6 +57,18 @@
     "pub_date": "2026-12-18T17:11:31+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/blackboard-handwritten-maths-physics-equations.avif",
     "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+    "title": "Space Station Festivities",
+    "description": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T17:10:13+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
+    "source_name": "NASA.GOV"
   },
   {
     "link": "https://thenextweb.com/news/amazon-fauna-sprout-humanoid-hundreds-shipped-demo",
@@ -1325,7 +1382,6 @@
     "title": "Electricity blackouts could blight US cities in 2027 due to AI data centers",
     "description": "Electricity blackouts could blight US cities in summer 2027 due to AI data centers, operator warns.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T13:31:05+00:00",
@@ -1350,7 +1406,6 @@
     "title": "All life runs on this molecule. NASAs asteroid sample holds its pieces.",
     "description": "Rocks NASA brought back from asteroid Bennu hold phosphate chains like the ones cells use for energy, a first for any space material.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-18T13:30:00+00:00",
@@ -1824,7 +1879,6 @@
     "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
     "description": "Sand and water have more in common than you may think.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-18T11:30:00+00:00",
@@ -1906,7 +1960,6 @@
     "description": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-18T11:19:43+00:00",
@@ -2274,61 +2327,5 @@
     "pub_date": "2026-12-18T10:00:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/where-to-stream-every-first-round-game-of-the-2026-college-football-playoff/l-intro-1797585957.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-says-he-didnt-get-to-insist-on-how-his-score-was-used-by-ubisoft-massive-as-my-music-is-theirs-as-much-as-it-is-mine-were-all-contributing-our-respective-crafts-to-a-greater-piece-of-art",
-    "title": "The Division 2: Echoes of Central Park composer says he didn’t get to insist on how his score was used by Ubisoft Massive as ‘my music is theirs as much as it is mine’ — ‘We’re all contributing our respective crafts to a greater piece of art’",
-    "description": "The Division 2: Echoes of Central Park composer didn't have a say in how his score was used in the DLC, but he believes the team did a \"fantastic job.\"",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-18T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ag7rqsrZZkBPU5BsX4Uqji-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/avengers-doomsday-patrick-stewart-ian-mckellen-marvel",
-    "title": "How Avengers: Doomsday honors Sir Patrick Stewart",
-    "description": "\"Avengers: Doomsday\" honors Sir Patrick Stewart, longtime member of the Marvel Cinematic Universe as Professor X.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07gMevhYrMn065EB9OxPQoX/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/dune-part-three-what-happens-next-in-the-books",
-    "title": "Heres what happens next in the Dune books — and why itll never be a movie",
-    "description": "Denis Villeneuve's \"Dune\" trilogy has concluded, but it only tells part of Frank Herbert's \"Dune\" story. Here's what's next.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01Qamo5Q3UwzFGWO597C791/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/best-tvs-2026-samsung-lg-hisense-tcl",
-    "title": "The 7 best TVs of 2026, according to a tech editor",
-    "description": "Mashable's Tech Editor names the top TVs of 2026, including the Samsung S95H OLED TV and the Sony True RGB Bravia 7 II TV.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02M2efs7zw0wUhVn972o1SU/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/science/planets-exoplanets-discovered-2026",
-    "title": "Exoplanets: The exotic new worlds scientists showed us in 2026",
-    "description": "Planet hunters have continued to search for exoplanets — worlds outside the solar system — bringing the confirmed to nearly 6,500.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-18T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05tBT8N9C9pyvRLhVTVzFE7/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
