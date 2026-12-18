@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+    "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+    "description": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+    "categories": [
+      "Government & Policy",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-18T18:41:54+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/cool-tech/googles-new-gemini-helium-leads-its-class-on-benchmarks/",
+    "title": "Google just launched Gemini Helium, and the value math is getting wild",
+    "description": "Helium is the latest and one of the most efficient AI model from Google and it's almost 40% efficient then Google's Hydrogen model at same price.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-18T18:34:44+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Untitled-Design-2.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://gizmodo.com/ozempics-maker-just-got-fda-approval-for-its-most-powerful-weight-loss-drug-yet-2000854253",
+    "title": "Ozempic’s Maker Just Got FDA Approval for Its Most Powerful Weight Loss Drug Yet",
+    "description": "The newly FDA-approved weight loss drug Glemway led to 17% more weight loss in one clinical trial than a placebo—better than GLP-1s alone.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-18T18:30:03+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Novo-US-Glemway-Manufacturing-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
+    "title": "Google trained Ai2’s next fully open Olmo model on its TPU chips",
+    "description": "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% less pretraining compute, the partners say. It is in research preview, with a full open release planned for early",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-18T18:28:11+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt",
+    "title": "Nvidia’s board spoke to Bessent a day after Huang quit, NYT reports",
+    "description": "Nvidia’s board told Congress it reinstated Jensen Huang as chief executive because it had no obvious replacement and feared for the company’s future without him. Michael S. Schmidt and Tripp Mickle reported its reasons for The New York Times. The paper obtained the board’s letter to Senator Cory Booker, sent on Wednesday. The letter also",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-18T18:26:39+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/jensen-huang-testifying-senate-banking-committee-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/cars/nissan-just-killed-its-base-30000-leaf-now-making-its-cheapest-electric-car-5200-more-expensive/",
     "title": "Nissan just killed its base $30,000 LEAF, now making its cheapest electric car $5,200 more expensive",
     "description": "Nissan has discontinued the $29,990 LEAF S+, pushing the 2027 electric car's starting price to $35,190 before destination charges.",
@@ -259,6 +319,7 @@
     "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
     "description": "New York Times:\nLetter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement  —  In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T17:36:03+00:00",
@@ -1389,7 +1450,6 @@
     "title": "The Snap Specs are a disaster",
     "description": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-18T14:39:32+00:00",
@@ -1401,7 +1461,6 @@
     "title": "Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Dec. 18)",
     "description": "Looking for the Zelda 40th Anniversary Switch 2? Here is today's live stock update across Target, Best Buy, Walmart, and more retailers.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T14:36:19+00:00",
@@ -2271,63 +2330,5 @@
     "pub_date": "2026-12-18T11:19:43+00:00",
     "image_url": "https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-18-crunchyroll-membership-deal",
-    "title": "Crunchyroll memberships are up to 60% off — get access to the anime-streaming platform for as low as $3.99 per month",
-    "description": "Save up to 60% on monthly or annual Crunchyroll plans. Prices start as low as $3.99 for four months or $48.99 for an annual plan.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T11:19:09+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07vzuebTTIEMVmyNNN88a7a/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/best-last-minute-christmas-kindle-deals-2026",
-    "title": "Last-minute Kindle deals thatll arrive by Christmas: Save up to $120 on Colorsoft, Paperwhite, and more",
-    "description": "Several Kindles are on sale at Amazon for last-minute shoppers, including the 2026 Paperwhite and basic Kindle.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T11:16:38+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/056EBfpNDYq7b3jety3dccm/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-18-samsung-galaxy-watch-9-last-minute-deal",
-    "title": "The new Samsung Galaxy Watch 9 is $40 off at Amazon — order now to get it before Christmas",
-    "description": "Get the best Samsung Galaxy Watch deal at Amazon. Save 11% on the Samsung Galaxy Watch 9 at Amazon.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T11:12:03+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03Nb2wqE1Hxa09pAkltjPGV/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/why-warmer-water-could-improve-cooling-efficiency-in-ai-data-centers",
-    "title": "Why warmer water could improve cooling efficiency in AI data centers",
-    "description": "Warmer water could reduce energy and water use, if cooling systems are designed holistically.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T11:09:57+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/h8PtKoPckFsFwU8xPtXRhk-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/home-theater/openais-smart-speaker-launch-delays-are-already-causing-more-drama/",
-    "title": "OpenAI’s smart speaker launch delays are already causing more drama",
-    "description": "The OpenAI hardware product was first expected to be released in the second half of 2026.",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-18T11:07:38+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/OpenAI-website-open-on-MacBook.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
