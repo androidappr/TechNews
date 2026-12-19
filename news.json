@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T21:46:30+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/grok-build-virtual-mac-xcode-iphone-app-development/",
     "title": "Grok Build can now build iPhone apps without you owning a Mac",
     "description": "Grok Build now offers Apple silicon virtual machines with Xcode and the iOS Simulator, allowing AI coding agents to build and test iPhone apps in the cloud.",
@@ -425,7 +436,6 @@
     "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
     "description": "Amanda Caswell / The New Stack:\nAnthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain  —  Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-19T17:55:00+00:00",
@@ -2237,16 +2247,5 @@
     "pub_date": "2026-12-19T00:06:08+00:00",
     "image_url": "http://www.techmeme.com/261218/i42.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/wow-msis-2tb-spatium-m560-pcie-5-0-ssd-delivers-impressive-storage-performance-for-under-usd280-massively-undercutting-the-competition",
-    "title": "MSI's 2TB Spatium M560 PCIe 5.0 SSD drops to just $279.99",
-    "description": "Save 36% on MSI's 2TB Spatium M560 PCIe 5.0 SSD, a speedy storage upgrade for creative professionals and power users.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-19T00:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/3HR7tAqN5bY8n4pWtu5JMo-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
