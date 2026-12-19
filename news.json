@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "title": "Cybersecurity leaders are not alright",
+    "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-19T02:45:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261218/p46#a261218p46",
+    "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+    "description": "Sam McCandlish / Anthropic:\nAnthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”  —  We're expanding safeguards on the use of Claude for AI research.  Starting with our next Opus model …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T02:41:56+00:00",
+    "image_url": "http://www.techmeme.com/261218/i46.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/samsungs-android-laptop-may-be-closer-than-you-think-potentially-ending-the-software-split-for-galaxy-phone-owners/",
     "title": "Samsung’s Android laptop may be closer than you think, potentially ending the software split for Galaxy phone owners",
     "description": "Samsung's unannounced 14-inch Origin Android laptop has cleared a South Korean radio certification, while trade listings hint at a US model and a 60.6Wh battery for the 16-inch version",
@@ -9,6 +33,18 @@
     "pub_date": "2026-12-19T02:28:15+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Galaxy-Book4-Edge.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+    "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+    "description": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-19T02:24:49+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.techmeme.com/261218/p45#a261218p45",
@@ -414,7 +450,6 @@
     "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Government & Policy"
     ],
     "pub_date": "2026-12-18T22:37:33+00:00",
@@ -2230,41 +2265,5 @@
     "pub_date": "2026-12-18T15:42:24+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
     "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.androidcentral.com/phones/honor-magic-9-pro-max-review",
-    "title": "After months of hands-on testing, I'm prepared to say the Honor Magic 9 Pro Max might be the ultimate flagship of 2027 — if it launches at the right price",
-    "description": "The Honor Magic 9 Pro Max is a superb flagship Android phone, but there's a big question regarding the price.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T15:42:17+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/dyV8n5xUczgAjUDvj9rSrW-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj",
-    "title": "US banks suspect China behind AI-fuelled cyberattacks, WSJ reports",
-    "description": "Several of the largest US banks believe China and other state actors are behind many of the AI-powered cyberattacks hitting them. Gina Heeb reported the banks’ internal assessments for The Wall Street Journal, citing people familiar with the matter. TNW has not independently confirmed them. Several megabanks judged “with high probability” that state actors were",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-18T15:42:11+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/atm-sign-lit-at-night-dark-street.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-18-pokemon-tcg-destined-rivals-booster-bundle-deal",
-    "title": "The Pokémon TCG Destined Rivals Elite Trainer Box is significantly under market price at Walmart — save almost $15",
-    "description": "Grab the Pokémon TCG Destined Rivals Elite Trainer Box for just $95.95 at Walmart, beating Black Friday by almost $4.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T15:41:06+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/039Fow8q3mArw1F9vZ1jlok/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
