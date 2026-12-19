@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://www.techradar.com/pro/trump-media-is-merging-with-a-cash-strapped-nuclear-fusion-company-a-savvy-move-from-the-president-or-just-chasing-the-latest-fad",
+    "title": "Trump Media is merging with a cash-strapped nuclear fusion company — a savvy move from the President, or just chasing the latest fad?",
+    "description": "Trump Media has closed its $6 billion merger with TAE, now valued at about $1.8 billion, and Truth Social could be spun off as a result.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T01:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/7uv69Evng9VecmGkRPcBuJ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/televisions/projectors/hisense-px4-pro-review",
+    "title": "Hisense PX4 Pro review: a few fumbles keep this from being the bright, vibrant UST projector to beat",
+    "description": "The Hisense PX4 Pro continues on a strong legacy of high-value UST projectors, but with upgraded competitors and a few missteps, the PX4 Pro doesn’t reclaim the throne this generation.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T01:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/DzwuSF3B8ZsME7N4TxGsXb-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardown/",
+    "title": "iFixit Tears Down OLED iPad Mini, Bumps Up Repairability Score Slightly",
+    "description": "Improvements include better adhesive and a “little screw marathon” with nothing but a Phillips head.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T00:36:42+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/ifixit-ipad-mini-oled.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261218/p43#a261218p43",
     "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
     "description": "Ina Fried / Axios:\nMeta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users  —  Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for its advertising business, with a move being announced late Friday.",
@@ -28,7 +62,6 @@
     "title": "ChatGPT can now see what you see while talking to you, and that changes everything",
     "description": "Imagine assembling a piece of furniture, struggling with a confusing phone setting, or trying to understand a restaurant menu in another language. Instead of taking a photograph, uploading it and waiting for an answer, you could simply point your phone at the problem and talk to ChatGPT while it watches what you are doing. That",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-19T00:07:23+00:00",
@@ -581,7 +614,6 @@
     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
     "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
     "categories": [
-      "Breaking News",
       "Business & Startups",
       "Science & Environment"
     ],
@@ -627,7 +659,6 @@
     "title": "20 last-minute deals worth shopping before Christmas – including MacBooks, iPhones, the Dell XPS 13, LG OLED TVs, and more",
     "description": "20 last-minute tech deals I'd buy right now, from the MacBook Neo to Apple AirPods 5.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T21:00:00+00:00",
@@ -696,7 +727,6 @@
     "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
     "description": "Greg Otto / CyberScoop:\nMicrosoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027  —  Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T20:40:03+00:00",
@@ -1045,7 +1075,6 @@
     "description": "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg reported on Friday. Its previous target was 2029. The company fears AI could find a critical weakness in today’s encryption before quantum computers can break it, Azure chief technology officer Mark Russinovich wrote in a blog",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-18T19:12:57+00:00",
@@ -1057,7 +1086,6 @@
     "title": "Last-minute tech gifts that will still arrive in time for Christmas",
     "description": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-18T19:09:19+00:00",
@@ -2254,38 +2282,5 @@
     "pub_date": "2026-12-18T15:28:20+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/UjSNcAZ5SebctebKAMQNVF-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-    "description": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T15:27:54+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-    "description": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T15:26:35+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://gizmodo.com/physicists-finally-cracked-room-temperature-superconductivity-but-its-still-a-bit-chilly-2000854096",
-    "title": "Physicists Finally Cracked ‘Room-Temperature’ Superconductivity—but It’s Still a Bit Chilly",
-    "description": "Three institutions independently confirmed what’s apparently the first-ever material to carry an electrical current, without resistance, at just around the freezing point of water.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T15:25:12+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Diamond-Anvil-Cell-Germany-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
