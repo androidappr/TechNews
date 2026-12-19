@@ -1,5 +1,53 @@
 [
   {
+    "link": "https://www.digitaltrends.com/home-theater/ai-can-create-a-song-in-seconds-but-its-abysmal-at-actually-listening-to-music/",
+    "title": "AI can create a song in seconds, but it’s abysmal at actually listening to music",
+    "description": "AI models create music with prompts but a live concert is tough nut to crack for them",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T11:15:17+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/02/ai-music-scaled.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview",
+    "title": "Commvault says post-quantum fixes can’t save traffic already intercepted",
+    "description": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built into hardware. Shankaran is field CTO and head of the Americas at the data protection company. She has worked at Commvault since 2016 and took the Americas role",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-19T11:03:45+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/vidya-shankaran-commvault-portrait.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+    "description": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-19T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+    "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+    "description": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-19T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261219/p9#a261219p9",
     "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
     "description": "CNBC:\nA look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment  —  An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car …",
@@ -2185,49 +2233,5 @@
     "pub_date": "2026-12-18T17:36:03+00:00",
     "image_url": "http://www.techmeme.com/261218/i23.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
-    "title": "FAA Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes’",
-    "description": "A letter to Congress published on Friday urges lawmakers to “act with extreme urgency” to mitigate the risk of the SMART AI system.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-18T17:33:37+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-89976600.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nemesiis-governments-confirm-break-ins-luxembourg-austria",
-    "title": "Governments confirm NemesIIS break-ins, from Luxembourg to the US",
-    "description": "Governments are starting to confirm what attackers did with NemesIIS. The critical flaw in Microsoft’s IIS web server software was patched on 8 December. Luxembourg says an attacker used it to break into a state server and move deeper into government systems. Austria says AI-generated attacks on Microsoft web technology reached part of its domestic",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-18T17:28:46+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/luxembourg-city-national-eu-flags-autumn-trees.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/james-bond-will-return-io-interactive-announces-007-first-light-sequel-as-its-ready-to-take-bonds-adventure-in-gaming-even-further",
-    "title": "‘James Bond will return’ — IO Interactive announces 007 First Light sequel as it’s ‘ready to take Bond’s adventure in gaming even further'",
-    "description": "IO Interactive has announced that a sequel to 007 First Light is now in development in collaboration with Amazon MGM Studios.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-18T17:27:41+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/RyqkWkzBHLgumPVLHJgU3Q-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
-    "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
-    "description": "Grok Bot now works with Apple CarPlay, a week after launching on Apple Watch. CarPlay support also means Grok Bot will now work with the new Apple HomeView. \n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-18T17:27:12+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
