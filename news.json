@@ -1,5 +1,42 @@
 [
   {
+    "link": "https://thenextweb.com/news/claude-quick-write-dictation-live-translation",
+    "title": "Claude’s quick write lets you dictate into almost any app on your computer",
+    "description": "Anthropic has launched quick write, a beta feature in the Claude desktop app that types what you say into almost any other app or website on your computer. It runs on Mac, Windows and Linux for Free, Pro, Max and Ultra users, the company said in a blog post on 17 December. It is not",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-20T14:21:12+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/claude-voice-request-slides-notes-illustration.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2345397/change-these-outlook-settings-make-more-like-gmail/",
+    "title": "Change these Outlook settings to make it more like Gmail",
+    "description": "There are many new ways you can modify your Microsoft Outlook interface to make it look and feel like a personal Gmail account.",
+    "categories": [
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-20T14:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/change-these-outlook-settings-to-make-it-more-like-gmail/l-intro-1796754014.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
+    "title": "DeepMind’s interpretability lead quits, warning of an ‘AI Chernobyl’",
+    "description": "Neel Nanda, who led Google DeepMind’s interpretability team, has resigned. In January he starts at METR, a non-profit that tests AI models for dangerous capabilities. He left on Thursday, telling Nick Robins-Early of The Guardian that the industry could trigger an “AI Chernobyl”. Google declined to comment, the paper reported. “What the industry should be",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-20T14:11:55+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/neel-nanda-portrait-floral-hoodie.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
     "title": "Sonos’ original Ace headphones are a great buy at $120 off",
     "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source",
@@ -275,7 +312,6 @@
     "title": "Apple could finally turn Siri into an on-device AI agent that handles chores privately",
     "description": "A new Apple Cupertino job listing for the Siri team points to on-device AI agents built to reason through tasks locally on iPhone instead of relying on cloud servers",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-20T10:29:07+00:00",
@@ -2211,38 +2247,5 @@
     "pub_date": "2026-12-19T13:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/",
-    "title": "The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much",
-    "description": "While this flip phone can run nearly any Android app, the nostalgic T9 keyboard actually helped me use this phone less.",
-    "categories": [
-      "Mobile & Telecom"
-    ],
-    "pub_date": "2026-12-19T13:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Home-screen.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/gta-6-ps5-essential-fix-before-playing/",
-    "title": "Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 Fix First",
-    "description": "GTA 6 is pushing PS5 consoles to the limit, and a little console prep could save a gamer’s Christmas morning.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-19T13:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GTA-6-Lucia-gun-cash-duffel.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/apples-iphone-is-photography-king-for-more-reasons-than-its-cameras/",
-    "title": "Apple’s iPhone Is Photography King, and Not Just Because of Its Cameras",
-    "description": "Commentary: Android has a lot of work cut out for it to seize the crown from Apple.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-19T13:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/iphone-18-pro-pixel-11-s26-ultra-lanxon-7.jpg",
-    "source_name": "CNET.COM"
   }
 ]
