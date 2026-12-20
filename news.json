@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techmeme.com/261220/p18#a261220p18",
+    "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+    "description": "Tejas Kumar / Tejas's Blog:\nBacklash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more  —  On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-20T21:05:01+00:00",
+    "image_url": "http://www.techmeme.com/261220/i18.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+    "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+    "description": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-20T21:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/home-theater/intel-av2-open-source-encoder-video-streaming-efficiency/",
     "title": "Better video quality without eating through your data? AV2 could make it happen",
     "description": "The Intel-backed SVT-AV2 encoder is now available for public testing, bringing a video codec promising 30% better compression efficiency than AV1 closer to mainstream adoption.",
@@ -454,7 +477,6 @@
     "title": "4 warning signs a Play Store app could threaten your security",
     "description": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.",
     "categories": [
-      "Breaking News",
       "Software & Apps"
     ],
     "pub_date": "2026-12-20T17:15:00+00:00",
@@ -466,8 +488,7 @@
     "title": "Palo Alto Networks agrees to buy Clutch Security, reportedly for $500m",
     "description": "Palo Alto Networks has agreed to buy Clutch Security, a startup that finds the AI agents running inside a company. It also tracks the credentials those agents use. Palo Alto did not disclose a price. The Information first reported in November that the two were in talks at about $500m. Palo Alto announced the deal",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-20T17:07:19+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/palo-alto-networks-singapore-office-reception-logo.avif",
@@ -478,7 +499,6 @@
     "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
     "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-20T17:05:00+00:00",
@@ -508,17 +528,6 @@
     "source_name": "MASHABLE.COM"
   },
   {
-    "link": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
-    "title": "5 recent Gmail features every Android user should know",
-    "description": "The Gmail app for Android can do several more helpful things thanks to recent updates. Give these a try on your phone.",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-20T17:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/5-recent-gmail-features-every-android-user-should-know/l-intro-1797004523.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://www.techradar.com/televisions/i-tested-the-hisense-u7s-pro-and-its-great-value-mini-led-that-performs-well-for-gaming-but-a-few-picture-inconsistencies-gave-me-pause",
     "title": "Hisense U7S Pro review: a solid mini-LED TV that’s great value",
     "description": "The Hisense U7 Pro is a good-value mini-LED TV that's capable of delivering great performance, but a few things hold it back from true greatness.",
@@ -539,6 +548,17 @@
     "pub_date": "2026-12-20T17:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/P89VAmof2WULVJHckMBsnG-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
+    "title": "5 recent Gmail features every Android user should know",
+    "description": "The Gmail app for Android can do several more helpful things thanks to recent updates. Give these a try on your phone.",
+    "categories": [
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-20T17:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/5-recent-gmail-features-every-android-user-should-know/l-intro-1797004523.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
@@ -700,22 +720,12 @@
     "description": "Anthropic will stop its next Claude Opus model from helping with pretraining research, the first stage of building a large language model. Sam McCandlish, its co-founder and Responsible Scaling Officer, announced the block in a blog post on Friday. The company says it expects the move to be unpopular. The block covers work on pretraining",
     "categories": [
       "AI & Machine Learning",
+      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-20T16:01:44+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/claude-chatgpt-app-icons-iphone-keyboard.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/how-to-watch-strictly-come-dancing-2026-final-online",
-    "title": "How to watch Strictly Come Dancing 2026 final online – it's free on BBC iPlayer",
-    "description": "The remaining three couples battle it out for the Glitterball Trophy – here's how to watch the Strictly Come Dancing 2026 final online from anywhere and for free.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-20T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/spzUmsRq9TXghmZEP7fCWS-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jamo-hyg-5-review",
@@ -726,6 +736,17 @@
     ],
     "pub_date": "2026-12-20T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/xuvzG8xZAjY8LcvwVrXoaZ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/how-to-watch-strictly-come-dancing-2026-final-online",
+    "title": "How to watch Strictly Come Dancing 2026 final online – it's free on BBC iPlayer",
+    "description": "The remaining three couples battle it out for the Glitterball Trophy – here's how to watch the Strictly Come Dancing 2026 final online from anywhere and for free.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-20T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/spzUmsRq9TXghmZEP7fCWS-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2234,27 +2255,5 @@
     "pub_date": "2026-12-19T19:05:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/fMTZS9DeeoKSHt9HDNPT2Z-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/sony-playstation-patent-ai-ray-tracing",
-    "title": "Two Sony patents potentially hint at how the next PlayStation could handle lighting",
-    "description": "A pair of new Sony patents involve using AI to produce ray-traced lighting with fewer hardware resources.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-19T18:58:11+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05Y5PSTSgtkbSO19F7yph85/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/openai-ai-agents-keep-researchers-in-the-dark/",
-    "title": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make",
-    "description": "Back in September, OpenAI had to call off the launch of its GPT-6.1 Astra model, among other reasons, for its tendency to mislead users about its actions. Now, the company has shed some light on what’s happening at its own research labs, where researchers extensively use AI agents for developing more capable AI models. According",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-19T18:46:03+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/05/openai-codex-chatgpt-app-remote-monitoring-feature.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
