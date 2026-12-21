@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+    "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+    "description": "The US House of Representatives has passed a package of AI chip export controls by 331 votes to none. It now goes to President Donald Trump. The vote on Monday came a day after the Senate approved the same package unanimously, CNBC reported. Europe objected within hours. Late on Monday the EU said it “regrets”",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-21T22:19:03+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+    "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude",
+    "description": "The company sparked a boycott movement across social media after it announced on Friday that its new model would block some requests related to AI R&D.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T22:16:46+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Amodei-1280x854.jpeg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261221/p43#a261221p43",
     "title": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)",
     "description": "Kevin Dolak / The Hollywood Reporter:\nElon Musk confirms that X removed view counts from posts in its main feed and plans to remove “all engagement metrics” from the feed to reduce “pixel noise”  —  The platform's owner says post quality “is all that should matter,” but critics see less transparency.",
@@ -45,6 +70,18 @@
     "source_name": "9TO5MAC.COM"
   },
   {
+    "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T22:06:50+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+    "source_name": "NASA.GOV"
+  },
+  {
     "link": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
     "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
     "description": "AI investing startup Sterling has raised $30M led by Lightspeed and Ribbit Capital. It is building pods, AI agents that will build and trade a portfolio in a customer’s own brokerage account from a plain-language brief. Pods have not launched; Sterling’s research tool, live since September, costs $30 a month. Sterling warns the AI and",
@@ -55,6 +92,17 @@
     "pub_date": "2026-12-21T22:06:38+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif",
     "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/avengers-doomsday-secret-wars",
+    "title": "What will the Marvel multiverse look like after Avengers: Doomsday?",
+    "description": "What will all this mean for the sequel, 'Secret Wars?'",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T22:05:12+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05jytObbE6NEsFtkHsBHFql/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.techradar.com/pro/chinas-hygon-turns-to-diamond-to-cool-its-3-000w-answer-to-nvidias-b300-but-its-own-numbers-show-how-wide-the-gap-still-is",
@@ -748,6 +796,7 @@
     "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)",
     "description": "Claude:\nAnthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset  —  From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T20:01:36+00:00",
@@ -979,6 +1028,7 @@
     "title": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
     "description": "Anhata Rooprai / Reuters:\nAnthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels  —  Anthropic (ANT.O) updated Claude's guiding principles on Monday, introducing new safeguards against unauthorized actions and harmful behavior …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T19:01:16+00:00",
@@ -1214,8 +1264,7 @@
     "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
     "description": "Google made it very easy to move from other AI assistant to Gemini AI without losing any conversation and continue where you left off.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-21T18:20:17+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=440%2C292&ssl=1",
@@ -1409,7 +1458,6 @@
     "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
     "description": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-21T17:57:29+00:00",
@@ -1592,7 +1640,6 @@
     "title": "The Shark ChillPill is on sale at Amazon for $30 off, and itll show up before Christmas",
     "description": "The Shark ChillPill misting fan is on sale at Amazon for $119.99, down from the normal price of $149.99. That's a 20% discount.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T17:16:20+00:00",
@@ -1983,7 +2030,6 @@
     "title": "18 best last-minute deals from Amazon UK that will arrive before Christmas — Kindle, Blink, Oura, Ninja, Bose, Fitbit, and more from £14.99",
     "description": "I've searched through the latest sale at Amazon UK and picked out 18 deals on top tech and gift ideas that start at under £15 and will arrive before Christmas if you need to finish any last-minute shopping.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T16:19:54+00:00",
@@ -2268,51 +2314,5 @@
     "pub_date": "2026-12-21T15:10:01+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-21-2026/",
-    "title": "Today’s NYT Mini Crossword Answers for Monday, Dec. 21",
-    "description": "Need a NYT Mini Crossword answer today? We’ve got every answer for the Mini Crossword on Monday, Dec. 21",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-21T15:07:03+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/gaming/netease-pulls-the-plug-on-destiny-rising-players-will-get-one-last-season-before-the-servers-go-dark-in-early-2027/",
-    "title": "NetEase pulls the plug on Destiny: Rising, players will get one last season before the servers go dark in early 2027",
-    "description": "NetEase has set February 21, 2027, as the final day for Destiny: Rising, cutting short a mobile spin-off that launched in August 2025. Purchases and new sign-ups are already off, giving players a brief window to wrap up their time in the game.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-21T15:01:02+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/destiny-rising-hero.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-    "description": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T15:00:28+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
-  },
-  {
-    "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-21T15:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
