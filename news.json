@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://www.techradar.com/pro/experts-warn-techflation-will-swallow-up-it-budgets-in-2027-despite-bosses-planning-to-spend-more",
+    "title": "Experts warn 'techflation' will swallow up IT budgets in 2027 — despite bosses planning to spend more",
+    "description": "Company budgets worldwide are conflicting with tech inflation – 'budget growth is not the same as buying power', IDC warns.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T14:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/dUfubfF2M2AdcnKK69Zy2Y-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+    "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+    "description": "OpenAI is opening its unreleased GPT-Ada model to a small group of companies and research organisations. The new programme is called Voyager, OpenAI said on Monday. The public and ChatGPT subscribers will not get the model. OpenAI and Anthropic have both floated selling access to unreleased frontier models to potential partners, Axios reported the same",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-21T14:03:39+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261221/p22#a261221p22",
     "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
     "description": "About Amazon:\nAmazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging  —  Alexa for Shopping brings relevant items from Amazon's broad selection of products at everyday low prices with fast delivery to Instinct …",
@@ -10,6 +35,41 @@
     "pub_date": "2026-12-21T14:01:00+00:00",
     "image_url": "http://www.techmeme.com/261221/i22.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://gizmodo.com/avengers-doomsday-and-dune-3-share-a-new-box-office-record-2000854614",
+    "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Share a New Box Office Record",
+    "description": "Both 'Dune: Part Three' and 'Avengers: Doomsday' hit with audiences in their own ways, but how long will that last?",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T14:00:19+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/09/Avengers-Doomsday-Thing-Mbaku-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T14:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/services-and-software/creative-ai-2026-editing-looking-ahead-agents/",
+    "title": "No More Extra Fingers: Creative AI Hit an ‘Inflection Point’ This Year",
+    "description": "Creative AI models have improved a lot this year, for better or worse. This is where industry experts say it’s headed next.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T14:00:00+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/ec8f2552-bac8-4a00-ae94-c3bb74e5d280.png",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://thenextweb.com/news/oracle-ai-push-magouyrk-500-people-war-room-business-insider",
@@ -33,6 +93,17 @@
     "pub_date": "2026-12-21T13:59:03+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Huawei-Pura-X-Max-Review-Featured-2.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-21-magic-the-gathering-marvel-super-heroes-draft-night-deal",
+    "title": "Amazon just dropped the Magic: The Gathering Marvel Super Heroes Draft Night box to its lowest price ever",
+    "description": "As of Dec. 21, the 'Magic: The Gathering' Marvel Super Heroes Draft Night box is down to a record-low $80.70 at Amazon — 10% off its $89.99 typical price.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T13:58:38+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/06YwFbjYt7pFKpap0OaDAEW/hero-image.png",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.techmeme.com/261221/p21#a261221p21",
@@ -894,7 +965,6 @@
     "title": "Is banking infrastructure ready for the rise of agentic commerce?",
     "description": "Covers how banks can prepare through trust and innovation to accommodate AI agents in payments.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T10:15:13+00:00",
@@ -2217,73 +2287,6 @@
     ],
     "pub_date": "2026-12-20T17:39:48+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/us-capitol-dome-pennsylvania-avenue-cyclists-sunset.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/dec-20-best-amazon-super-sunday-audible-gift-deal",
-    "title": "Hey, audiobook lovers: Gifting Audible to others earns you money back for more books",
-    "description": "Audible is running a last-minute gifting promo for existing users. When you gift $45 in Audible credits, you'll get $10 back.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-20T17:38:42+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/036uwmB113GHw0TOwv5s7l7/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
-    "title": "How to turn off the MacBook Pro glowing LED logo",
-    "description": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-20T17:30:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "categories": [
-      "AI & Machine Learning",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-20T17:26:34+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://gizmodo.com/open-channel-whatd-you-think-of-avengers-doomsday-and-dune-part-three-2000854554",
-    "title": "Open Channel: What’d You Think of ‘Avengers: Doomsday’ and ‘Dune: Part Three’?",
-    "description": "It's time: whether you saw 'Dune: Part Three,' 'Avengers: Doomsday,' or both, we'd like to know how you felt about them.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-20T17:25:35+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Avengers-Doomsday-Chris-Evans-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261220/p14#a261220p14",
-    "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-    "description": "Jake Conley / Yahoo Finance:\nThe Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday  —  The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-20T17:25:01+00:00",
-    "image_url": "http://www.techmeme.com/261220/i14.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password",
-    "title": "Australia’s Home Affairs is hacked as a week of cyberattacks ends",
-    "description": "Australia’s Department of Home Affairs said on Sunday that it is responding to a cyber incident. It is the latest federal department hit in the country’s wave of attacks, after the Attorney-General’s department earlier this month. The attack hit a public-facing system that is not part of its core operations, the department said in a",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-20T17:24:10+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/man-filming-server-room-through-door-window.avif",
     "source_name": "THENEXTWEB.COM"
   }
 ]
