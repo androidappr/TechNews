@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T02:03:04+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261220/p24#a261220p24",
+    "title": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)",
+    "description": "Chris Metinko / Axios:\nIsrael-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M  —  QuamCore, a superconducting quantum computer developer, raised a $34 million Series A extension, co-founder and CEO Alon Cohen tells Axios Pro.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T02:01:15+00:00",
+    "image_url": "http://www.techmeme.com/261220/i24.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
     "title": "5 important Microsoft 365 security settings you should set up",
     "description": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
@@ -77,6 +101,7 @@
     "title": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
     "description": "OpenAI:\nOpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact  —  · Internal research Incident date: Dec 17-19, 2026  —  Summary  —  On December 19, we identified an incident involving …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T00:15:39+00:00",
@@ -238,7 +263,6 @@
     "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
     "description": "Satya Nadella / sn scratchpad:\nAI's “new physics of cyber” favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access  —  Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-20T22:05:00+00:00",
@@ -251,7 +275,6 @@
     "description": "Epic Games' restrictions on AI training offer an ironic contrast to its aggressive adoption of generative AI and recent claims that AI could create a game like GTA 6 in months.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-20T22:02:46+00:00",
@@ -2233,28 +2256,6 @@
     ],
     "pub_date": "2026-12-19T23:30:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
-    "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
-    "description": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-19T23:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/the-keyboard-settings-you-should-be-using-on-your-apple-tv-4k-for-faster-typing/l-intro-1796919305.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-    "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-    "description": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-19T22:30:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
     "source_name": "ENGADGET.COM"
   }
 ]
