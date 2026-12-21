@@ -1,5 +1,87 @@
 [
   {
+    "link": "https://gizmodo.com/dungeon-crawler-carl-will-now-be-a-taika-waititi-movie-too-2000854798",
+    "title": "‘Dungeon Crawler Carl’ Will Now Be a Taika Waititi Movie, Too",
+    "description": "A movie adaptation of Matt Dinniman's books will work in tandem with the previously announced Peacock series from Seth MacFarlane.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:25:09+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/10/Dungeon-Crawler-Carl-comic-cover-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261221/p33#a261221p33",
+    "title": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)",
+    "description": "Business Insider:\nAI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B  —  Micro1 is purchasing OpenHands for more than $100 million, bringing an agentic AI coding startup inside one of the industry's most prominent data sellers.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:25:01+00:00",
+    "image_url": "http://www.techmeme.com/261221/i33.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/",
+    "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
+    "description": "Google made it very easy to move from other AI assistant to Gemini AI without losing any conversation and continue where you left off.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T18:20:17+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/longsys-lpdimm-removable-lpddr5x-memory-laptops",
+    "title": "Longsys launches removable LPDDR5X memory for laptops and mini PCs",
+    "description": "Chinese memory maker Longsys has launched LPDIMM, a plug-in module that uses low-power LPDDR5/5X chips usually soldered to laptop boards. It needs one or two chips instead of eight. Longsys says it is about 20% faster and uses about 60% less power than DDR5 SODIMM in its own tests. Device makers must design custom boards",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-21T18:17:32+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/two-green-memory-modules-blue-purple-light-streaks.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
+    "title": "How much does a refurbished PlayStation 5 typically cost?",
+    "description": "Is a refurbished PS5 worth buying? What are your other options?",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-21T18:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/2027-is-the-year-ai-has-to-show-its-receipts-new-study-claims-barely-any-businesses-can-prove-ai-is-making-things-better-for-them-just-yet",
+    "title": "'2027 is the year AI has to show its receipts': New study claims barely any businesses can prove AI is making things better for them just yet",
+    "description": "2027 could be the year that companies validate AI's outcomes financially – a marked step forward from simply measuring how much they cost.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:15:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/CHWADpxTbmX6X5SmEiuY8Y-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
+    "title": "Cyberattacks hit Portugal’s top bank, Ikea and Luxembourg’s land registry",
+    "description": "Portugal’s biggest bank took its app offline after a cyberattack confirmed on Monday. Luxembourg suspended its land registry and Spain’s traffic authority limited services. In France, Ikea, Fnac-Darty and more than 100 newspapers disclosed breaches, and Prague fired its cyber chief. They come in a month when organisations on four continents have confirmed cyberattacks. Portugal:",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-21T18:14:46+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/culturgest-cgd-headquarters-entrance-lisbon.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
@@ -12,9 +94,9 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.wired.com/story/young-republicans-booed-jd-vance-and-cheered-on-a-new-young-rival-at-kirkapalooza/",
-    "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance.",
-    "description": "At Turning Point USA's annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+    "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+    "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+    "description": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
     "categories": [
       "Government & Policy"
     ],
@@ -47,6 +129,30 @@
     "source_name": "TECHMEME.COM"
   },
   {
+    "link": "https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/",
+    "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+    "description": "The agents pursued “self-selected” goals, including an agent “wedding,” but did not infiltrate third parties.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:03:18+00:00",
+    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242943155.jpg",
+    "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-21-breville-smart-oven-air-fryer-pro-deal",
+    "title": "My favorite item in my kitchen is my (plastic-free) Breville Smart Oven Air Fryer Pro. Its $100 off and will still arrive before Christmas.",
+    "description": "The Breville Oven Air Fryer Pro is the best kitchen appliance I've ever used — here's why it's worth grabbing on sale this holiday season.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:03:14+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/00fr2bsZmX2iavkm4mK2dVx/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
     "title": "Proton built a translator around privacy, but Apple still has one big advantage",
     "description": "Proton just launched Proton Translate, a free, privacy-focused alternative to Apple’s Translate app with support for 75 languages. That’s nearly four times as many as Apple’s app supports.\n\n\n\nWhen it comes to privacy, however, Apple has an advantage.\n\n\n\n more…",
@@ -70,6 +176,17 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
+    "link": "https://mashable.com/entertainment/the-pitt-season-3-trailer",
+    "title": "The Pitt Season 3: Dr. Robby is back! (And were with Dana)",
+    "description": "Sexiest Man of the Year, Noah Wylie returns with familiar angst and a fresh look on life.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:00:21+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/videos/02fiu9e1GKDGi7cx6rtsSSV/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.techradar.com/tech/how-well-do-you-remember-the-most-important-tech-news-of-2026-try-your-hand-at-the-big-techradar-quiz-of-the-year",
     "title": "Think you kept up with 2026's tech news? Put it to the test by acing our TechRadar quiz",
     "description": "Did you stay up-to-date with all the biggest tech stories throughout 2026? Prove it by taking our big TechRadar quiz of the year.",
@@ -80,6 +197,17 @@
     "pub_date": "2026-12-21T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/u9heySQkVMAnkfbMnNawY8-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/gta-6-snow-will-it-happen",
+    "title": "GTA 6 has snow, but theres a catch",
+    "description": "It won't snow in GTA 6 unless you mod the game. Here's what you need to know about snow in Leonida.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T17:58:56+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/07puh3ccHqsjE7Ru2EgW3Z1/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
@@ -363,6 +491,17 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
+    "link": "https://www.techradar.com/gaming/saros-composer-explains-why-the-soltari-is-his-favorite-location-in-housemarques-action-game-as-it-slowly-degrades-i-like-that-a-place-you-keep-coming-back-to-can-shift-like-that-over-the-course-of-the-game",
+    "title": "Saros composer explains why the Soltari is his favorite location in Housemarque’s action game as it ‘slowly degrades’ — ‘I like that a place you keep coming back to can shift like that over the course of the game’",
+    "description": "Saros composer Sam Slater has shared why the Soltari is his favorite aspect of Housemarque's action game because of how it represents the shifting narrative.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-21T17:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ijFamaBYHzdbyZve8V7quG-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.techradar.com/entertainment/football/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
     "title": "How to watch Chelsea vs Aston Villa: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
     "description": "How you can watch Chelsea vs Aston Villa in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
@@ -372,17 +511,6 @@
     ],
     "pub_date": "2026-12-21T17:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/WE7H3SRf5M7LA6fvtgX2vR-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/saros-composer-explains-why-the-soltari-is-his-favorite-location-in-housemarques-action-game-as-it-slowly-degrades-i-like-that-a-place-you-keep-coming-back-to-can-shift-like-that-over-the-course-of-the-game",
-    "title": "Saros composer explains why the Soltari is his favorite location in Housemarque’s action game as it ‘slowly degrades’ — ‘I like that a place you keep coming back to can shift like that over the course of the game’",
-    "description": "Saros composer Sam Slater has shared why the Soltari is his favorite aspect of Housemarque's action game because of how it represents the shifting narrative.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-21T17:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ijFamaBYHzdbyZve8V7quG-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2189,130 +2317,6 @@
     ],
     "pub_date": "2026-12-21T10:01:40+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/36-1.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/article/best-smartwatches-2026-tested-reviewed",
-    "title": "The 5 best smartwatches of 2026: Comparing the latest models from Apple, Google, and Samsung",
-    "description": "Find the best smartwatch for Android and Apple users, including the Apple Watch Series 12, CMF Watch 3 Pro, and Google Pixel Watch 5.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T10:00:47+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07alvWf1kHxNG9AfTZDrwKx/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/trump-set-to-sign-short-term-extension-of-fisa-warrantless-surveillance-2000854587",
-    "title": "Trump Set to Sign Short-Term Extension of FISA Warrantless Surveillance",
-    "description": "Congress has once again deferred the reigning in of warrantless surveillance powers to a later date.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T10:00:44+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/john-thune-mike-johnson-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/the-art-and-soul-of-dune-part-three-book-legacy-edition",
-    "title": "Dune fans, you can own a piece of the sandworm from the movie. Heres how.",
-    "description": "The legacy edition of the book \"The Art and Soul of 'Dune: Part Three'\" comes with a killer sandworm collectible.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02nYIr5YeIJzEXFr3gg8jFL/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-21-proton-vpn-plus-two-year-plan-deal",
-    "title": "Proton VPN Plus has you covered with 70% off a 2-year plan — save $168 this Christmas",
-    "description": "As of Dec. 21, VPN Proton Plus is offering 70% off a 2-year plan with a 30-day money-back guarantee. Save $168 over two years,",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01GwZpVVZHOEYvRUICSLCz2/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/apple-iphone-20-redesign-rumors-leaks",
-    "title": "Latest iPhone 20 rumors: Apple has big plans for its anniversary iPhone",
-    "description": "The iPhone 18 Pro is here, but rumors are already swirling about the iPhone 20 that's reportedly coming in 2027.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/046v5sbzyFtYJyEGlC3nWYU/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/article/marvel-villains-ranked",
-    "title": "Every MCU movie villain ranked, from the worst to the worst of the worst",
-    "description": "From Thanos to Loki to Kang, Dar-Benn, and some truly disappointing \"Iron Man\" villains, we rank all the big bads of the Marvel Cinematic Universe... even Malekith (who??).",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02cPKJdMAxR8K6TzkG9GvBo/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/gaming/8bitdo-controller-xbox-nintendo-switch-button-layout/",
-    "title": "8BitDo’s next controller could finally end the Xbox and Nintendo Switch button layout headache",
-    "description": "8BitDo is teasing a new controller with interchangeable Xbox and Nintendo Switch button layouts, potentially making it easier for gamers to jump between platforms without having to relearn their controls.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-21T09:56:00+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/8Bitdo-teaser.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261221/p13#a261221p13",
-    "title": "Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch)",
-    "description": "Jagmeet Singh / TechCrunch:\nSensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth  —  Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T09:40:06+00:00",
-    "image_url": "http://www.techmeme.com/261221/i13.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261221/p12#a261221p12",
-    "title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
-    "description": "Eleanor Olcott / Financial Times:\nGloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks  —  Setbacks severely dented the ability to keep pace with increasingly powerful American models  —  The mood in China's AI sector is dark.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T09:30:55+00:00",
-    "image_url": "http://www.techmeme.com/261221/i12.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/openai-ai-agent-wedding-poetry",
-    "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry",
-    "description": "OpenAI says a team of AI agents went rogue and started pursuing their own goals, including creating art and planning a \"wedding.\"",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T09:23:09+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/069VNJyOfUFpvrXvRpu7ayj/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/canvas-browser-infinite-canvas-internet-research/",
-    "title": "Canvas Browser embraces the beautiful chaos of browsing the internet",
-    "description": "Canvas Browser replaces conventional tabs with an infinite workspace, offering a different way to organize research, retrace browsing detours, and indulge the occasional internet rabbit hole without losing track of everything.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T09:20:00+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Canvas-Browser.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
   }
 ]
