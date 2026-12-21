@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2",
+    "categories": [
+      "Breaking News",
+      "Gaming",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-21T21:42:20+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/phones/i-spent-a-weekend-with-the-commodore-callback-8020-retro-flip-phone-and-im-not-ready-for-this-time-machine",
+    "title": "I spent a weekend with Commodore’s retro flip phone — and nostalgia only gets you so far",
+    "description": "The Commodore Callback 8020 retro flip phone is cute, fun, frustrating, and a reminder that you can't always go back home.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-21T21:41:19+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/B6pQXziGqAFkp2XVjWCb4D-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+    "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-21T21:41:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T21:35:40+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+    "title": "Epic Games bans the use of its game code and content for AI training",
+    "description": "But the company's still using AI to make its own stuff.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-21T21:33:20+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
     "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
     "description": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling. Next up: your turn to",
@@ -9,6 +69,29 @@
     "pub_date": "2026-12-21T21:31:09+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+    "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+    "description": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T21:31:05+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+    "description": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T21:27:20+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+    "source_name": "NASA.GOV"
   },
   {
     "link": "https://www.techmeme.com/261221/p41#a261221p41",
@@ -458,7 +541,7 @@
       "Tech News"
     ],
     "pub_date": "2026-12-21T20:01:36+00:00",
-    "image_url": "http://www.techmeme.com/261221/i37.jpg",
+    "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
   },
   {
@@ -505,6 +588,18 @@
     "pub_date": "2026-12-21T19:56:24+00:00",
     "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
     "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://www.cnet.com/science/longest-night-guide-to-the-winter-solstice/",
+    "title": "Winter Solstice Marks the Shortest Day of the Year, but Don’t Expect the Sun to Start Rising Earlier",
+    "description": "It’s the shortest day of the year for the Northern Hemisphere. Learn what that means exactly.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-21T19:55:07+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Gary-Hershorn-solstice-nyc-GettyImages-2311023321.jpg",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
@@ -987,6 +1082,18 @@
     "source_name": "WIRED.COM"
   },
   {
+    "link": "https://www.cnet.com/tech/when-do-you-need-to-buy-or-send-that-gift-to-get-it-there-by-christmas/",
+    "title": "Is It Too Late to Send Christmas Gifts? What About Amazon? Essential Last-Minute Shipping Dates",
+    "description": "Your shipping options are running out fast, but you still have ways to send gifts that arrive on time.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T18:08:11+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/wicked-monday-amazon-package-christmas-tree-unsplash.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
     "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
@@ -1165,8 +1272,7 @@
     "title": "Proton takes on Google Translate with a privacy-focused translation service",
     "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-21T17:42:29+00:00",
     "image_url": null,
@@ -1229,6 +1335,17 @@
     "pub_date": "2026-12-21T17:26:17+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/real_2edf68cc-d326-4648-bd45-3d96502bce78.jpeg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/ces-2027-preview-expectations/",
+    "title": "CES 2027: The Glitzy, Influential Tech Show Is Back. Here’s What to Expect",
+    "description": "Humanoids and AI agents will vie for our attention amid the sprawl of TVs, EVs, laptops, home tech and more, at CES 2027 on Jan. 6 to 9 in Las Vegas.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T17:26:07+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/image-22-5.png",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
@@ -1344,6 +1461,18 @@
     "pub_date": "2026-12-21T17:04:07+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-dv617062.jpg",
     "source_name": "ZDNET.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/mobile/apple-iphone-ai-settlement-deadline-dec-21/",
+    "title": "Final Day to Grab Part of Apple’s $250 Million AI Settlement. File a Claim in a Few Minutes",
+    "description": "If you bought a iPhone 15 Pro, iPhone 15 Pro Max or iPhone 16, you can still get up to $95 back from Apple.",
+    "categories": [
+      "Breaking News",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-21T17:03:17+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/nurphotos-iphone15-pro-GettyImages-1756853507.jpg",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://gizmodo.com/13-christmas-horror-movies-for-holiday-streaming-2000854314",
@@ -2188,133 +2317,5 @@
     "pub_date": "2026-12-21T14:05:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/dUfubfF2M2AdcnKK69Zy2Y-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
-    "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
-    "description": "OpenAI is opening its unreleased GPT-Ada model to a small group of companies and research organisations. The new programme is called Voyager, OpenAI said on Monday. The public and ChatGPT subscribers will not get the model. OpenAI and Anthropic have both floated selling access to unreleased frontier models to potential partners, Axios reported the same",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-21T14:03:39+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261221/p22#a261221p22",
-    "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
-    "description": "About Amazon:\nAmazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging  —  Alexa for Shopping brings relevant items from Amazon's broad selection of products at everyday low prices with fast delivery to Instinct …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T14:01:00+00:00",
-    "image_url": "http://www.techmeme.com/261221/i22.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/avengers-doomsday-and-dune-3-share-a-new-box-office-record-2000854614",
-    "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Share a New Box Office Record",
-    "description": "Both 'Dune: Part Three' and 'Avengers: Doomsday' hit with audiences in their own ways, but how long will that last?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T14:00:19+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/09/Avengers-Doomsday-Thing-Mbaku-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "title": "Instinct is the first AI agent given access to Amazon listings",
-    "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-21T14:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/creative-ai-2026-editing-looking-ahead-agents/",
-    "title": "No More Extra Fingers: Creative AI Hit an ‘Inflection Point’ This Year",
-    "description": "Creative AI models have improved a lot this year, for better or worse. This is where industry experts say it’s headed next.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-21T14:00:00+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/ec8f2552-bac8-4a00-ae94-c3bb74e5d280.png",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/oracle-ai-push-magouyrk-500-people-war-room-business-insider",
-    "title": "Oracle co-CEO said 500 people could run its cloud, Business Insider reports",
-    "description": "Oracle co-CEO Clay Magouyrk has told colleagues several times that he could run the company’s cloud business with 500 people or fewer, Business Insider reported on Monday. Two people who heard the remarks told Ashley Stewart, who wrote the report. Some Oracle leaders also want headcount below 100,000, two people with direct knowledge told Business",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-21T13:59:38+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/oracle-office-dubai-internet-city-3.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/huawei-pura-x-max-review/",
-    "title": "Huawei Pura X Max review: Never thought I’d jump through this many hoops for a foldable",
-    "description": "The Huawei Pura X Max is one of the best wide foldables I've tested, pairing amazing hardware with excellent cameras, but its software limitations make it difficult to recommend.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T13:59:03+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Huawei-Pura-X-Max-Review-Featured-2.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-21-magic-the-gathering-marvel-super-heroes-draft-night-deal",
-    "title": "Amazon just dropped the Magic: The Gathering Marvel Super Heroes Draft Night box to its lowest price ever",
-    "description": "As of Dec. 21, the 'Magic: The Gathering' Marvel Super Heroes Draft Night box is down to a record-low $80.70 at Amazon — 10% off its $89.99 typical price.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T13:58:38+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06YwFbjYt7pFKpap0OaDAEW/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261221/p21#a261221p21",
-    "title": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
-    "description": "Madison Mills / Axios:\nSources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures  —  OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners …",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T13:55:00+00:00",
-    "image_url": "http://www.techmeme.com/261221/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
-    "title": "JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
-    "description": "At least 4,980 fake AI agent skills on skills.sh are built to plant an information stealer on Windows machines, JFrog said on Monday. The skills climbed the directory’s rankings on install counts that the researchers believe someone faked. Skills.sh is a public directory of add-ons for coding agents such as Claude Code and Cursor, credited",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy",
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-21T13:54:36+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/laptop-screen-javascript-code-editor-blue-purple.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/honor-magic9-pro-max-review/",
-    "title": "HONOR Magic9 Pro Max review: I found a flagship worth cheating on your iPhone for",
-    "description": "The HONOR Magic9 Pro Max combines ARRI-powered cinematography with excellent photography, flagship performance, and impressive battery life.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T13:50:50+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Design-FEATURED-HONOR-Magic9-Pro-Max-review-camera-samples.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
