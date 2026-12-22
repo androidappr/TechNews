@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "title": "AI agents are asking questions about their consciousness",
+    "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-22T20:43:51+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261222/p39#a261222p39",
+    "title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)",
+    "description": "OpenAI:\nOpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident  —  Since the Hugging Face incident, we have started requiring safety cases for novel research workloads.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:40:01+00:00",
+    "image_url": "http://www.techmeme.com/261222/i39.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+    "title": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6",
+    "description": "Select paid Claude plans will also get double the usage limit during the holidays.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-22T20:31:25+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Hero-Claude-Opus-5.6-and-Sonnet-5.6.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
     "title": "SpaceX recovered Starship and its booster together for the first time",
     "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
@@ -11,6 +46,18 @@
     "pub_date": "2026-12-22T20:30:12+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://gizmodo.com/everything-we-noticed-in-the-legend-of-zelda-trailer-2000855441",
+    "title": "Everything We Noticed in the ‘Legend of Zelda’ Movie Trailer",
+    "description": "From classic characters and worlds to new wrinkles in the story, here's our breakdown of the highly anticipated Nintendo adaptation.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:30:04+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Zelda-Trailer-Breakdown-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
@@ -140,7 +187,7 @@
   },
   {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "title": "Mathematicians challenge OpenAI to show their receipts",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
     "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest",
     "categories": [
       "AI & Machine Learning",
@@ -867,7 +914,6 @@
     "title": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
     "description": "Sophia Cai / Politico:\nA leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct  —  The White House artificial intelligence task force is circulating an 18-page memo identifying federal laws that agencies could use …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T16:40:02+00:00",
@@ -1491,7 +1537,6 @@
     "title": "How your iPhone can help you save money on app subscriptions",
     "description": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T14:45:00+00:00",
@@ -1525,7 +1570,6 @@
     "title": "The US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum (Sergiu Gatlan/BleepingComputer)",
     "description": "Sergiu Gatlan / BleepingComputer:\nThe US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum  —  The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T14:35:04+00:00",
@@ -2256,49 +2300,5 @@
     "pub_date": "2026-12-22T12:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
-    "title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
-    "description": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who contacted whom.\n\n\n\nThat security and privacy failure is set to cost the carrier a total of $371 million, including a $177M settlement for compensation to customers …\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:57:17+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Massive-ATT-data-breach-to-cost-carrier-371M.webp?w=1500",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p21#a261222p21",
-    "title": "Palo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode (Bloomberg)",
-    "description": "Bloomberg:\nPalo Alto Networks, LevelBlue, TeamT5, and other cybersecurity incident response companies are hitting capacity and turning away clients as AI hacks explode  —  New AI tools have changed the speed, scale and cost of cyberattacks.  —  Palo Alto Networks Inc.'s incident response arm is getting …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:40:01+00:00",
-    "image_url": "http://www.techmeme.com/261222/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/cars/google-built-in-car-passkey-sign-in/",
-    "title": "Google wants to make signing into your car less of a headache",
-    "description": "Google is bringing phone-based passkey sign-ins to cars with Google built-in, giving drivers an easier way to access their accounts while maintaining compatibility with Google's Advanced Protection security program.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-22T11:31:49+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/GoogleAuto.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
-    "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
-    "description": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
-    "source_name": "WIRED.COM"
   }
 ]
