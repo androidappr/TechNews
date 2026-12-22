@@ -1,5 +1,27 @@
 [
   {
+    "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+    "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+    "description": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+    "categories": [
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-22T03:11:41+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261221/p49#a261221p49",
+    "title": "The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC)",
+    "description": "Osmond Chia / BBC:\nThe US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk  —  The US Congress on Monday approved a bill to stop federally regulated prediction markets like Kalshi and Polymarket from letting users bet …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T03:10:02+00:00",
+    "image_url": "http://www.techmeme.com/261221/i49.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
     "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
     "description": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
@@ -307,7 +329,6 @@
     "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
     "description": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-21T23:14:35+00:00",
@@ -332,7 +353,6 @@
     "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Government & Policy"
     ],
@@ -803,8 +823,7 @@
     "title": "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
     "description": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, new versions of its two main AI models. They cost the same as the 5.5 models they replace. Both launched on Monday with safeguards that send some biology, cybersecurity, cryptography and AI research requests to older models, Anthropic said. Opus 5.6 costs $4 per million",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-21T21:24:10+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/anthropic-claude-opus-5-6-sonnet-5-6-launch-graphic.avif",
@@ -848,7 +867,6 @@
     "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
     "description": "Radhika Rajkumar / ZDNET:\nAnthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models  —  The company said its six-week training pause did not apply to these releases.  —  ZDNET's power user brief",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T21:15:01+00:00",
@@ -894,7 +912,6 @@
     "description": "Meta has launched Muse Network, which lets a person’s Muse AI agent work with the Muses of people they trust to compare calendars, relay information and handle follow-ups. Users choose who to connect with and what their agent can share, and can watch the agents talk. Meta is also making Muse spaces shareable. The launch",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Social & Media",
       "Software & Apps"
@@ -2246,27 +2263,5 @@
     "pub_date": "2026-12-21T16:45:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-    "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-21T16:42:11+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/21/shrinking-season-4-is-coming-heres-everything-we-know-so-far/",
-    "title": "Shrinking season 4 is coming: Here’s everything we know so far",
-    "description": "Apple TV’s hit comedy Shrinking is coming back soon for season 4. Here’s everything we know so far about Shrinking’s return.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T16:41:59+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/shrinking-s3-cast.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
