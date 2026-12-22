@@ -1,5 +1,52 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "title": "Mathematicians challenge OpenAI to show their receipts",
+    "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-22T19:43:10+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261222/p36#a261222p36",
+    "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
+    "description": "METR:\nReport: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so  —  Primary assessment window: Mid-October - early December … Executive summary  —  Overview  —  Between October 8 and December 11 …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T19:35:01+00:00",
+    "image_url": "http://www.techmeme.com/261222/i36.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+    "description": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-22T19:33:44+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/anthropic-issues-heartfelt-apology-to-its-own-ai-model-2000855383",
+    "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
+    "description": "The company says it's not sure if Claude is (or could ever become) conscious. Better to be safe than sorry, though.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-22T19:30:32+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/06/Anthropic-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
     "title": "Live-action Legend of Zelda gets first trailer",
     "description": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
@@ -904,17 +951,6 @@
     "source_name": "9TO5MAC.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/memory/ddr5-ram-is-still-getting-pricier-somehow-but-a-new-report-shows-its-at-least-leveling-off-lending-hope-to-the-more-positive-forecasts-on-2027",
-    "title": "DDR5 RAM is still getting pricier somehow — but it's at least levelling off",
-    "description": "There are signs that recent RAM price spikes are levelling off — but a report on the German market shows DDR5 is now 6x more costly than before the memory crisis.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/usHwZaRSu5KnAjSPZDWDta-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/audio/wireless-headphones/sony-wh-1000xm4c-review",
     "title": "Sony WH-1000XM4C headphones review: great Sony sound quality for less",
     "description": "Sony has brought back the much-loved WH-1000XM4 with better bass and more modern Bluetooth connectivity",
@@ -923,6 +959,17 @@
     ],
     "pub_date": "2026-12-22T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/PH6SZWWza3e7ujsXbfzwmJ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/memory/ddr5-ram-is-still-getting-pricier-somehow-but-a-new-report-shows-its-at-least-leveling-off-lending-hope-to-the-more-positive-forecasts-on-2027",
+    "title": "DDR5 RAM is still getting pricier somehow — but it's at least levelling off",
+    "description": "There are signs that recent RAM price spikes are levelling off — but a report on the German market shows DDR5 is now 6x more costly than before the memory crisis.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/usHwZaRSu5KnAjSPZDWDta-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -1046,7 +1093,6 @@
     "title": "Xbox servers face an outage, rendering gamers unable to play games",
     "description": "A wide online outage hit Xbox consoles, leaving many players unable to sign in or launch games. Microsoft confirmed the sign-in trouble and is working on a fix with no timeline set yet.",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-22T15:45:32+00:00",
@@ -1059,7 +1105,6 @@
     "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-22T15:45:15+00:00",
@@ -1082,7 +1127,6 @@
     "title": "Nestlé data breach hits user accounts, over 1 million apparently have information leaked",
     "description": "More than a million emails and additional personal information has leaked.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-22T15:45:00+00:00",
@@ -1494,7 +1538,6 @@
     "title": "How to Protect Your Last-Minute Packages From Porch Thieves This Holiday Season",
     "description": "A doorbell camera can record a theft, but it rarely prevents one. Here’s how to keep packages off your porch in the first place.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-22T14:00:14+00:00",
@@ -1554,7 +1597,6 @@
     "title": "How to protect your devices before a power outage",
     "description": "Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",
     "categories": [
-      "Breaking News",
       "Mobile & Telecom"
     ],
     "pub_date": "2026-12-22T13:45:00+00:00",
@@ -1666,17 +1708,6 @@
     "pub_date": "2026-12-22T13:10:31+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/soney-ps5-slim-hardware-refresh.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-    "title": "Xbox is down, stopping users from signing in and playing games",
-    "description": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-22T13:07:33+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://www.techradar.com/pro/ai-is-now-moving-into-the-real-world-of-business-but-not-all-pilots-are-driving-success-just-yet",
@@ -2072,17 +2103,6 @@
     "source_name": "GIZMODO.COM"
   },
   {
-    "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-    "title": "The smart home in 2026 was all talk",
-    "description": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-22T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
     "link": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
     "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
     "description": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
@@ -2092,6 +2112,17 @@
     "pub_date": "2026-12-22T12:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg",
     "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+    "title": "The smart home in 2026 was all talk",
+    "description": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-22T12:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
@@ -2268,38 +2299,5 @@
     "pub_date": "2026-12-22T11:05:01+00:00",
     "image_url": "http://www.techmeme.com/261222/i15.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p14#a261222p14",
-    "title": "Sources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers (Wall Street Journal)",
-    "description": "Wall Street Journal:\nSources: Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers  —  The company is testing new ad products as it tries to monetize the AI overhaul of its core search function",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:02:29+00:00",
-    "image_url": "http://www.techmeme.com/261222/i14.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-    "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-    "description": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
-    "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-    "description": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-22T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
-    "source_name": "WIRED.COM"
   }
 ]
