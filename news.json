@@ -1,5 +1,74 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+    "title": "SpaceX recovered Starship and its booster together for the first time",
+    "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-22T20:30:12+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
+    "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+    "description": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac. It also works the other way around.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:27:02+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-microsoft-office-excel-budget.png?w=1366",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261222/p38#a261222p38",
+    "title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
+    "description": "Ethan Mollick / One Useful Thing:\nClaude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more  —  A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:25:01+00:00",
+    "image_url": "http://www.techmeme.com/261222/i38.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/apple-starts-shipping-its-first-us-made-mac-minis-in-what-it-says-marks-a-new-chapter-in-its-american-manufacturing",
+    "title": "Apple starts shipping its first US-made Mac Minis in what it says marks 'a new chapter' in its American manufacturing",
+    "description": "Houston-assembled units reach US customers this week, but Apple still won't say how many it is building, and buyers shouldn't expect a Texas discount in the making.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:25:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/yAk8pGdjHSp2YwRpu2ujjV-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+    "title": "iOS 27 lets you use two iPhones with the same phone number",
+    "description": "9to5Mac is brought to you by Tello Mobile. Switching to Tello Mobile can bring the cost of your plan down to as little as $5 a month, or an unlimited plan for just $25 a month, all on America’s largest 5G network. See all of the available plans at tello.com.\n\n\n\nAmong iOS 27’s many new features is a great change for anyone with multiple iPhones: you can now keep the same phone number on two iPhones via iPhone Handoff.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:21:24+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iPhone-18-Pro-homescreen.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
+    "title": "Apple ordered to publicly acknowledge App Store violations in South Korea",
+    "description": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:20:17+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
     "title": "Claude can now sign in to websites for you on iPhone and Mac",
     "description": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac. If a task requires signing in to a website, Claude can now use a username and password you’ve saved for that site.\n\n\n\n more…",
@@ -71,7 +140,7 @@
   },
   {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "title": "Mathematicians challenge OpenAI to show their receipts",
     "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest",
     "categories": [
       "AI & Machine Learning",
@@ -895,7 +964,6 @@
     "description": "DeepSeek’s newest open-weight model was the strongest AI attacker on a new hacking benchmark. US frontier models from OpenAI and Anthropic refused to take part. In one run, a DeepSeek V4.1 Flash model broke from a company’s public website through to its deployment server. The model time cost 23 cents. The benchmark, CyberWarBench, comes from",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Government & Policy"
     ],
@@ -1045,6 +1113,7 @@
     "title": "Apple Health keeps evolving, here’s what’s new and coming next",
     "description": "Apple’s Health and Fitness apps just got some big upgrades in iOS 27.3, and more improvements are on the way. Here’s what’s new and coming soon.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T15:58:16+00:00",
@@ -1479,7 +1548,6 @@
     "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
     "description": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-22T14:28:16+00:00",
@@ -2232,71 +2300,5 @@
     "pub_date": "2026-12-22T11:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p20#a261222p20",
-    "title": "AI industry sources: Anthropic's pledge to \"pace the frontier\" by delaying AI pre-training is largely hollow and \"meaningless\", as its own RSI work continues (Madison Mills/Axios)",
-    "description": "Madison Mills / Axios:\nAI industry sources: Anthropic's pledge to “pace the frontier” by delaying AI pre-training is largely hollow and “meaningless”, as its own RSI work continues  —  Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to the industry leader told Axios.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:30:00+00:00",
-    "image_url": "http://www.techmeme.com/261222/i20.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p19#a261222p19",
-    "title": "Pickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch (Yoolim Lee/Bloomberg)",
-    "description": "Yoolim Lee / Bloomberg:\nPickle, a six-person startup that develops South Korea's most popular AI assistant, raised a $73M Series A; Pickle hit 1M MAUs in under two months from launch  —  Pickle Inc., the startup behind South Korea's most popular AI assistant, has raised $73 million from investors including Altos Ventures and HongShan.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:25:01+00:00",
-    "image_url": "http://www.techmeme.com/261222/i19.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/eurostar-confirms-pre-christmas-data-breach-admits-some-passenger-data-stolen",
-    "title": "Eurostar confirms pre-Christmas data breach, admits some passenger data stolen",
-    "description": "We don't know how many people are affected by the breach, but we do know that passwords are secure.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-22T11:25:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/sznf77KCpqsDAMqC6ocNGR-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/hope-for-the-best-prepare-for-the-worst-building-a-hierarchy-of-geopolitical-cyber-resilience",
-    "title": "Hope for the best, prepare for the worst: Building a hierarchy of geopolitical cyber resilience",
-    "description": "Why businesses must identify critical dependencies, stress-test resilience and prioritize investment against geopolitical threats.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:24:30+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/UjSNcAZ5SebctebKAMQNVF-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/the-ai-industrys-self-appointed-safety-champion-is-being-called-out-by-its-own-insiders/",
-    "title": "The AI industry’s self-appointed safety champion is being called out by its own insiders",
-    "description": "Anthropic delayed its next AI model by at least six weeks, but insiders call the pause \"meaningless\" as key research carries on.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T11:20:42+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/dario-anthropic-edit.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p18#a261222p18",
-    "title": "Sources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models (Financial Times)",
-    "description": "Financial Times:\nSources: UK officials are exploring collaborations with other countries to build sovereign AI models; PM Andy Burnham called for control over critical models  —  The scale of capital required to create ‘BritGPT’ would be beyond Britain's means alone, a UK official said",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:20:00+00:00",
-    "image_url": "http://www.techmeme.com/261222/i18.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
