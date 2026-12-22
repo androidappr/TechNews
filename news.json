@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+    "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+    "description": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-22T02:11:05+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048",
+    "title": "Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access",
+    "description": "The International Association for Cryptologic Research says existing inequalities will deepen if AI tools for crypto research are not dispersed more broadly.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-22T02:00:06+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Anthropic-1280x853.jpeg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techradar.com/computing/memory/as-ram-prices-continue-to-exact-a-heavy-toll-one-retailer-is-using-a-new-tactic-for-its-gaming-pcs-refurbished-memory-sticks",
     "title": "A retailer is keeping down the cost of gaming PCs by using refurbished RAM",
     "description": "Gaming PCs are now being sold with refurbished RAM sticks to keep the price down.",
@@ -363,17 +387,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/pro/ever-wondered-how-to-pronounce-nvidia-its-just-released-a-handy-guide-just-in-case-you-need-to-tell-your-family-about-jensen-huang-this-christmas",
-    "title": "Ever wondered how to pronounce Nvidia? It's just released a handy guide, just in case you need to tell your family about Jensen Huang this Christmas",
-    "description": "Nvidia releases pronunciation guidance amid public mockery, congressional scrutiny of Jensen Huang, allegations surrounding his leadership, and declining share prices.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T23:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/D9pZcgdPinp5ty7pPDjKeY-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/transport/hybrid-electric-vehicles/byd-rejects-jaguar-land-rovers-copycat-accusations-in-uk-court-filing-as-the-chinese-giant-plows-ahead-with-ti7-launch-in-australia",
     "title": "BYD denies any wrongdoing in Jaguar Land Rover feud, as Ti7 launch rolls on",
     "description": "BYD fights Jaguar Land Rover's accusations of plagiarism in recent UK court filing and presses on with Ti7 global rollout",
@@ -382,6 +395,17 @@
     ],
     "pub_date": "2026-12-21T23:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/UmH6UZsWrFhGLrJLYfHfY4-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/ever-wondered-how-to-pronounce-nvidia-its-just-released-a-handy-guide-just-in-case-you-need-to-tell-your-family-about-jensen-huang-this-christmas",
+    "title": "Ever wondered how to pronounce Nvidia? It's just released a handy guide, just in case you need to tell your family about Jensen Huang this Christmas",
+    "description": "Nvidia releases pronunciation guidance amid public mockery, congressional scrutiny of Jensen Huang, allegations surrounding his leadership, and declining share prices.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T23:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/D9pZcgdPinp5ty7pPDjKeY-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -474,7 +498,6 @@
     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
     "description": "A clever workaround strips AI summaries while preserving useful search tools.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-21T22:11:56+00:00",
@@ -509,7 +532,6 @@
     "title": "NASA Awards Contracts to Expand Moon Base Development",
     "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T22:06:50+00:00",
@@ -521,8 +543,7 @@
     "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
     "description": "AI investing startup Sterling has raised $30M led by Lightspeed and Ribbit Capital. It is building pods, AI agents that will build and trade a portfolio in a customer’s own brokerage account from a plain-language brief. Pods have not launched; Sterling’s research tool, live since September, costs $30 a month. Sterling warns the AI and",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-21T22:06:38+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif",
@@ -544,7 +565,6 @@
     "title": "China's Hygon turns to diamond to cool its 3,000W answer to Nvidia's B300 — but its own numbers show how wide the gap still is",
     "description": "China's new AI chip draws nearly three times the power and uses diamond to spread the heat generated. However, it still delivers only a fraction of the Nvidia B300's AI compute performance.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T22:05:00+00:00",
@@ -603,8 +623,7 @@
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-21T21:55:48+00:00",
     "image_url": null,
@@ -1016,8 +1035,7 @@
     "title": "Claude Opus 5.6 and Sonnet 5.6 are here, and even free users get an upgrade",
     "description": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved coding, reasoning, and productivity capabilities, unchanged API pricing, and stricter AI safeguards.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-21T20:50:29+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Claude-Opus-5.6-and-Sonnet-5.6-Launch-Featured-Official.jpg?resize=440%2C292&ssl=1",
@@ -1186,7 +1204,6 @@
     "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
     "description": "Russell Brandom / TechCrunch:\nClaude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software  —  On Monday, Anthropic updated its Sonnet and Opus models to version 5.6.  The update comes roughly three months after the release …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T20:10:02+00:00",
@@ -1198,7 +1215,6 @@
     "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Anthropic)",
     "description": "Anthropic:\nAnthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset  —  From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-21T20:01:36+00:00",
@@ -2216,17 +2232,6 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
-    "link": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
-    "title": "What features should you look for when buying a vehicle phone mount?",
-    "description": "If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T16:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://www.androidcentral.com/gaming/virtual-reality/less-bulk-more-immersion-metas-ray-ban-display-may-be-the-future-of-computing-but-its-vr-glasses-are-the-future-of-fun",
     "title": "Less bulk, more immersion: Meta's Ray-Ban Display may be the future of computing, but its VR glasses are the future of fun",
     "description": "Why Meta's upcoming VR glasses could be something truly special.",
@@ -2236,6 +2241,17 @@
     "pub_date": "2026-12-21T16:45:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/JYRmYZhWtqnEp9FfhLppsN-1920-80.jpg",
     "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
+    "title": "What features should you look for when buying a vehicle phone mount?",
+    "description": "If your car lacks an infotainment screen, you'll need a good mount to see your phone while you drive. Here's what to look for before you buy.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-21T16:45:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/what-features-should-you-look-for-when-buying-a-vehicle-phone-mount/l-intro-1797277183.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
@@ -2258,27 +2274,5 @@
     "pub_date": "2026-12-21T16:41:59+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/shrinking-s3-cast.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://mashable.com/life/amazon-christmas-eve-same-day-shipping",
-    "title": "Last-minute shoppers, dont despair: Heres how to take advantage of Amazons same-day shipping up through Christmas Eve",
-    "description": "Last-minute gift shopping is made easier by Amazon's same-day Christmas Eve delivery. Here's how to best use it to your advantage this holiday season.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T16:41:24+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07plAZcOWzMyPuGxIndPHJN/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/how-to-watch-nfl-christmas-day-2026",
-    "title": "How to watch all 3 NFL games on Christmas Day 2026: Schedule, streaming details, and deals",
-    "description": "Find out how to watch the NFL games on Christmas Day in 2026, including the schedule and streaming details.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T16:37:29+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/044VihrHmuwLG0HSO6hp9jW/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
