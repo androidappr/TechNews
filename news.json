@@ -70,17 +70,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
-    "title": "Why it's important to regularly clean your Fitbit",
-    "description": "Your fitness tracker can pick up a ton of bacteria.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T23:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
     "title": "Anyone can buy your home address right now – here’s how to fix that",
     "description": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data.\n\n\n\nThere are over 4,000 companies involved in a $200 billion industry building and selling user profiles without consent, and fighting back isn’t easy without professional help.\n\n\n\n more…",
@@ -113,6 +102,17 @@
     "pub_date": "2026-12-22T23:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/9ebrXxka7BtzQa2789c8WT-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+    "title": "Why it's important to regularly clean your Fitbit",
+    "description": "Your fitness tracker can pick up a ton of bacteria.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T23:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -764,8 +764,7 @@
     "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
     "description": "Anthropic has launched Resumable Messages in beta on its API. When a long Claude response stops at an output limit, a server timeout or a server-side tool pause, the API can return a token that lets the app continue the same reply. Tokens last 24 hours. Every resumed request is billed, and earlier output counts",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-22T19:46:03+00:00",
     "image_url": "https://media.thenextweb.com/2026/07/claude-cowork-sandbox-escape-mac-files-sharedroot.avif",
@@ -776,8 +775,7 @@
     "title": "Mathematicians challenge OpenAI to show its receipts",
     "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-22T19:43:10+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
@@ -799,7 +797,6 @@
     "title": "Xbox service is ‘back to normal’ after this morning’s outage",
     "description": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to",
     "categories": [
-      "Breaking News",
       "Gaming"
     ],
     "pub_date": "2026-12-22T19:33:44+00:00",
@@ -875,17 +872,6 @@
     "source_name": "TECHMEME.COM"
   },
   {
-    "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
-    "title": "How iOS 27's performance compares to iOS 26",
-    "description": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-22T19:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-cleaner-christmas-special-for-free-stream-from-anywhere",
     "title": "How to watch The Cleaner Christmas special for free — stream from anywhere",
     "description": "Greg Davies is back as crime scene cleaner Wicky for a festive special. Here's how to watch The Cleaner Christmas special online from anywhere, and for free in the UK.",
@@ -895,6 +881,17 @@
     "pub_date": "2026-12-22T19:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/n5wQCmPtAWHzS49Monts8e-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+    "title": "How iOS 27's performance compares to iOS 26",
+    "description": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-22T19:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
@@ -1033,17 +1030,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
-    "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-    "description": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T18:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-secret-diary-of-adrian-mole-aged-13-3-4-for-free-from-anywhere",
     "title": "How to watch The Secret Diary of Adrian Mole Aged 13 ¾ for *FREE* from anywhere",
     "description": "Here's how to watch The Secret Diary of Adrian Mole Aged 13 ¾ free from anywhere, as Sue Townsend's iconic hero navigates love, politics, work and culture.",
@@ -1064,6 +1050,17 @@
     "pub_date": "2026-12-22T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/yEHwDEtynaezjs2XzWBXDf-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
+    "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
+    "description": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T18:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.cnet.com/tech/services-and-software/how-to-use-ai-winter-break-holidays-school-work/",
