@@ -1,14 +1,51 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "title": "Are we in the middle of the next crypto war?",
+    "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-22T15:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/",
     "title": "Apple explains how to take care of your iPhone Duo",
     "description": "Apple has published a new support document outlining how to take care of the iPhone Duo. It includes cleaning instructions and best practices for the longevity of the inner display and hinge.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T14:45:50+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-duo-front-display-hand.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/hmrc-hack-8-5-million-records-unpatched-flaw-jenrick-cover-up",
+    "title": "HMRC denies cover-up after hackers took 8.5 million people’s records",
+    "description": "HMRC has denied covering up a 2023 hack in which attackers took contact records for 8.5 million people. Reform UK MP Robert Jenrick called the breach a cover-up in a letter to Chancellor John Healey on Monday, the BBC reported. He asked for an inquiry. HMRC told the BBC the claim was not true. It",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-22T14:45:17+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/hmrc-stratford-office-tower-rendering.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
+    "title": "How your iPhone can help you save money on app subscriptions",
+    "description": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T14:45:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
@@ -21,6 +58,17 @@
     "pub_date": "2026-12-22T14:44:11+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
+    "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+    "description": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones. But for some users, the most noticeable change is what’s missing.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T14:40:00+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/10/iOS-17-StandBy-01.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
   },
   {
     "link": "https://www.techmeme.com/261222/p28#a261222p28",
@@ -374,7 +422,7 @@
   {
     "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
     "title": "Xbox is down, stopping users from signing in and playing games",
-    "description": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently",
+    "description": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with",
     "categories": [
       "Breaking News",
       "Gaming"
@@ -1016,8 +1064,7 @@
     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
     "description": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-22T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
@@ -1028,7 +1075,6 @@
     "title": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
     "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\nIn this episode of Apple @ Work, Rob Calvert from Second Son Consulting joins the show to talk about 23 years of managing Macs for businesses. We talk about how COVID turned a two-hour LA client radius into a national remote workforce overnight, and why an MSP needs multi-tenant device management. \n\n\n\n\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T11:00:00+00:00",
@@ -1062,7 +1108,6 @@
     "title": "The AI bluff: why experienced leaders pretend to know more than they do",
     "description": "Nearly a quarter of senior leaders bluff about AI. Here's how employers can help.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T10:55:56+00:00",
@@ -1400,7 +1445,6 @@
     "title": "Google wants to end the most annoying part of in-flight entertainment",
     "description": "Android users might finally get their headphones working in-flight thanks to a useful feature update. Most of us dread about the nightmare of pairing headphones to these airplane systems, and Bluetooth’s been of no help either. Google is ready to get these issues sorted and the new feature called Transitive Pairing is rolling out with",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-22T08:55:05+00:00",
@@ -1412,8 +1456,7 @@
     "title": "Anthropic expects AI that can improve itself by next summer, and its CEO wants a speed limit",
     "description": "Anthropic expects AI that can upgrade itself by next summer, and its own CEO is calling for a speed limit.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-22T08:54:33+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/Anthropic-Featured-Logo.jpg?resize=440%2C292&ssl=1",
@@ -2229,49 +2272,5 @@
     "pub_date": "2026-12-21T22:05:12+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/05jytObbE6NEsFtkHsBHFql/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/chinas-hygon-turns-to-diamond-to-cool-its-3-000w-answer-to-nvidias-b300-but-its-own-numbers-show-how-wide-the-gap-still-is",
-    "title": "China's Hygon turns to diamond to cool its 3,000W answer to Nvidia's B300 — but its own numbers show how wide the gap still is",
-    "description": "China's new AI chip draws nearly three times the power and uses diamond to spread the heat generated. However, it still delivers only a fraction of the Nvidia B300's AI compute performance.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T22:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/vF48qY67eRwpbseexRPm59-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://gizmodo.com/coinbase-ceo-says-most-tokens-were-noise-and-speculation-after-operating-a-crypto-casino-for-a-decade-2000854784",
-    "title": "Coinbase CEO Says Most Tokens Were ‘Noise and Speculation’ After Operating a Crypto Casino for a Decade",
-    "description": "After a decade of listing shitcoins, Brian Armstrong is ready to be the adult in the crypto room.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T22:00:46+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/01/Brian-Armstrong-CEO-Coinbase-Clarity-Act-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
-    "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
-    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2012 on Tuesday, Dec. 22, then the answer, plus yesterday’s word.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-21T22:00:16+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261221/p42#a261221p42",
-    "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
-    "description": "Justin Papp / CNBC:\nHouse votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval  —  The House on Monday sent a package of export control proposals aimed at limiting China's access to advanced artificial intelligence chips …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T22:00:01+00:00",
-    "image_url": "http://www.techmeme.com/261221/i42.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
