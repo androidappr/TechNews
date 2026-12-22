@@ -1,5 +1,77 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
+    "title": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
+    "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\n\n\n\n\nIn this episode of Security Bite, I’m joined by friend of the show Stuart Ashenbrenner, a principal macOS researcher at Huntress and co-author of Aftermath, an open-source incident response tool for Mac.\n\n\n\nIn this first part, we dig into the Mac malware landscape right now, from the rise of infostealers and ClickFix to how AI is changing things on both sides. Stuart also walks through DADBOD, the open-source framework for detecting infostealers he debuted at Objective by the Sea v9.\n\n\n\n\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T17:13:18+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
+    "title": "Quantum Systems hits an $11bn valuation as it extends its Series D",
+    "description": "Quantum Systems is now worth $11bn, up from about $8bn in July. The Munich drone maker has signed the first closing of an extension to its Series D funding round. That makes it, by Handelsblatt’s count, Germany’s fourth decacorn, a startup valued at more than $10bn, after Helsing, Trade Republic and Celonis. The company did",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T17:12:17+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/quantum-systems-future-is-unmanned-11-billion-graphic.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
+    "title": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
+    "description": "LimoLane is particularly dangerous because it references actual LastPass features. But it can be spotted just as easily.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-22T17:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/7Q34GM2RgrdwsWnK6jBAeP-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261222/p32#a261222p32",
+    "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+    "description": "Mistral Blog:\nMistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more  —  Recent months have brought extraordinary advances in mathematics, biology and computer science.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T17:01:00+00:00",
+    "image_url": "http://www.techmeme.com/261222/i32.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://gizmodo.com/ftc-pennsylvania-utah-lawsuit-roblox-child-safety-2000855239",
+    "title": "FTC Sues Roblox Over Child Safety Risks",
+    "description": "The lawsuit, joined by the states of Utah and Pennsylvania, alleges that Roblox failed to protect children and deceived parents.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T17:00:35+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2265529511-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa",
+    "title": "FTC sues Roblox and its CEO over child safety ‘empty promises’",
+    "description": "The US Federal Trade Commission has sued Roblox and its chief executive, David Baszucki. It accuses the gaming platform of telling parents it was safe for children while leaving them open to adult strangers and predators. Pennsylvania and Utah joined the FTC in the case, which it filed on Monday in the US District Court",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-22T16:59:03+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/roblox-sign-up-page-laptop-screen.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techradar.com/home/smart-lights/ikeas-dubbelkisel-driver-turns-your-ordinary-integrated-lights-into-matter-compatible-smart-lights-and-you-can-finally-buy-it-in-the-us",
     "title": "IKEA’s cheap Matter driver for integrated cabinet lights is now available in the US",
     "description": "The IKEA Dubbelkisel lets you integrate your cabinet lights into a wider smart-home setup.",
@@ -112,7 +184,8 @@
     "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
     "description": "You basically need to sign in or start over from scratch.",
     "categories": [
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Breaking News"
     ],
     "pub_date": "2026-12-22T16:38:12+00:00",
     "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Copilot-app-for-Windows.jpg",
@@ -1118,7 +1191,6 @@
     "title": "AI is now moving into the real world of business — but not all pilots are driving success just yet",
     "description": "Although productivity is up, companies still aren’t tracking value accurately, and they’re still struggling with years-old challenges.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T13:05:00+00:00",
@@ -1142,7 +1214,6 @@
     "title": "Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive (Bloomberg)",
     "description": "Bloomberg:\nSources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive  —  A look inside the balance sheets of some of tech's hottest companies.  —  Rogo Technologies Inc., a multibillion-dollar startup …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T13:01:40+00:00",
@@ -1721,17 +1792,6 @@
     "source_name": "TECHMEME.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
-    "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-    "description": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-22T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
     "description": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
@@ -1740,6 +1800,17 @@
     ],
     "pub_date": "2026-12-22T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+    "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+    "description": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-22T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2233,71 +2304,5 @@
     "pub_date": "2026-12-22T06:35:15+00:00",
     "image_url": "http://www.techmeme.com/261222/i4.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p3#a261222p3",
-    "title": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work (@artificialanlys)",
-    "description": "@artificialanlys:\nArtificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work  —  Kimi K3.2 Flash matches Kimi K3.1 Pro's score of 43 on the Artificial Analysis Intelligence Index @Kimi_Moonshot 's Kimi K3.2 Flash is similar in Intelligence level as MiniMax-M4 (max, 43) and 5 points ahead of DeepSeek V4.1 Flash 1214 (max, 38). Key results: ➤ Strong...",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T06:20:17+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p2#a261222p2",
-    "title": "Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)",
-    "description": "Carl Franzen / VentureBeat:\nReflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks  —  Reflection does not claim ownership over a customer's specialized derivative model.  —  Reflection AI, the New York City-headquartered startup that's …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T05:55:01+00:00",
-    "image_url": "http://www.techmeme.com/261222/i2.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/home/amazon-partnered-with-instinct-ai/",
-    "title": "Amazon partnered with Instinct AI, and it can’t actually buy anything for you",
-    "description": "Amazon has let the first ever outsider AI to lead its shopping experience and its not any AI you would expect, and Amazon still has it on its own terms.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T05:48:18+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/Amazon-Alexa-for-Shopping.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p1#a261222p1",
-    "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)",
-    "description": "Financial Times:\nSources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work  —  Please use the sharing tools found via the share button at the top or side of articles.  Copying articles to share with others …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T05:45:00+00:00",
-    "image_url": "http://www.techmeme.com/261222/i1.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-    "description": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T05:05:00+00:00",
-    "image_url": null,
-    "source_name": "SCIENCE.NASA.GOV"
-  },
-  {
-    "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
-    "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
-    "description": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T05:00:39+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
