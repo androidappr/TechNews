@@ -1,5 +1,33 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy",
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-22T13:33:18+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms",
+    "title": "Ivanti pulls its helpdesk cloud offline after an AI-driven ARTEX attack",
+    "description": "Ivanti has shut down its entire cloud-hosted IT service management platform after an AI-driven attack. The hackers got into a database of credentials that customers kept in the helpdesk software. Some of those credentials have since turned up inside customers’ own systems. The attack came from automated AI tooling, “including at least ARTEX,” Ivanti said",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-22T13:30:50+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
     "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources",
@@ -10,6 +38,17 @@
     "pub_date": "2026-12-22T13:27:18+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-22-puzzle-820/",
+    "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 22, #820",
+    "description": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #820 on Tuesday, Dec. 22, then all four answers.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-22T13:25:17+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
@@ -143,7 +182,7 @@
   },
   {
     "link": "https://www.cnet.com/tech/mobile/motorola-signature-27-vs-samsung-galaxy-s26-ultra-cameras-i-compared-the-high-end-phones-in-7-ways/",
-    "title": "Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the High-End Phones In 7 Ways",
+    "title": "Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the High-End Phones in 7 Ways",
     "description": "I took the two Android flagships on a field day across the city to see the different way they capture colors and details.",
     "categories": [
       "Breaking News",
@@ -2225,38 +2264,5 @@
     "pub_date": "2026-12-21T21:15:01+00:00",
     "image_url": "http://www.techmeme.com/261221/i40.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
-    "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
-    "description": "After a lengthy limited test, X is finally rolling out its long-overdue Liquid Glass update to everyone on iPhone.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T21:11:27+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2023/07/Twitter-X-App-Store.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/anime-on-netflix-5-billion-dollar-secret-weapon",
-    "title": "Anime is Netflixs $5 billion not-so-secret weapon",
-    "description": "Japanese anime generated an estimated $5 billion in revenue for Netflix in 2025, underscoring the growing economic power of its global fandom.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T21:10:52+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03yb3Kl8yJlip479nOhSmvT/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/why-apple-wont-release-an-iphone-19-next-year",
-    "title": "Why Apple won’t release an iPhone 19 next year",
-    "description": "Apple will likely skip over the iPhone 19 in 2027 and it's not the first time that Apple skipped an iPhone either.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-21T21:09:32+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06ZcVKPITOks9jsEJmWDjjZ/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
