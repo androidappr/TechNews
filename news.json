@@ -1,7 +1,53 @@
 [
   {
+    "link": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
+    "title": "Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell",
+    "description": "\"Every few minutes, the whole fleet uploads its successes and failures.\"",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T20:00:01+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/figure-facility-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
+    "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+    "description": "LM Studio is launching an iPhone and iPad version of Bionic, its agentic AI app that lets users leverage AI models for coding, research, and working with documents and files. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T19:55:35+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bionic.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261222/p37#a261222p37",
+    "title": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
+    "description": "Bloomberg:\nMETR: human oversight of Anthropic's agent “ensembles” is infeasible due to their volume and supervisory agents “sometimes intentionally” giving wrong answers  —  Anthropic PBC's staff and outside safety groups are not able to adequately monitor the full scope …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T19:55:04+00:00",
+    "image_url": "http://www.techmeme.com/261222/i37.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
+    "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
+    "description": "Anthropic has launched Resumable Messages in beta on its API. When a long Claude response stops at an output limit, a server timeout or a server-side tool pause, the API can return a token that lets the app continue the same reply. Tokens last 24 hours. Every resumed request is billed, and earlier output counts",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-22T19:46:03+00:00",
+    "image_url": "https://media.thenextweb.com/2026/07/claude-cowork-sandbox-escape-mac-files-sharedroot.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "title": "Mathematicians challenge OpenAI to show their receipts",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
     "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest",
     "categories": [
       "AI & Machine Learning",
@@ -233,14 +279,14 @@
   },
   {
     "link": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
-    "title": "Watch Live as SpaceX Tries to Complete the First Double Starship Catch Today",
-    "description": "Following a successful booster catch, SpaceX now needs to recover the Starship upper stage.",
+    "title": "SpaceX Pulls Off the Double Starship Catch",
+    "description": "This marks the world's first full recovery of an orbital launch system.",
     "categories": [
       "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T18:12:07+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/flight-16-booster-catch-1280x853.jpg",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/starship-catch-1280x853.jpeg",
     "source_name": "GIZMODO.COM"
   },
   {
@@ -943,23 +989,11 @@
     "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
     "description": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager. On the Mac, you can ask either app to sort through your Things Inbox. On iPhone and iPad, you can turn a conversation into a new project without giving the AI app access to your existing lists.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T16:00:00+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cc-december-2026.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/wireless-headphones/sony-wh-1000xm4c-review",
-    "title": "Sony WH-1000XM4C headphones review: great Sony sound quality for less",
-    "description": "Sony has brought back the much-loved WH-1000XM4 with better bass and more modern Bluetooth connectivity",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/PH6SZWWza3e7ujsXbfzwmJ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.techradar.com/computing/memory/ddr5-ram-is-still-getting-pricier-somehow-but-a-new-report-shows-its-at-least-leveling-off-lending-hope-to-the-more-positive-forecasts-on-2027",
@@ -970,6 +1004,17 @@
     ],
     "pub_date": "2026-12-22T16:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/usHwZaRSu5KnAjSPZDWDta-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/audio/wireless-headphones/sony-wh-1000xm4c-review",
+    "title": "Sony WH-1000XM4C headphones review: great Sony sound quality for less",
+    "description": "Sony has brought back the much-loved WH-1000XM4 with better bass and more modern Bluetooth connectivity",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-22T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/PH6SZWWza3e7ujsXbfzwmJ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -988,7 +1033,6 @@
     "title": "Space Out in the Large Magellanic Cloud",
     "description": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T15:57:10+00:00",
@@ -1307,7 +1351,7 @@
   {
     "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
     "title": "Are we in the middle of the next crypto war?",
-    "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
     "categories": [
       "AI & Machine Learning",
       "Cybersecurity & Privacy"
@@ -1574,7 +1618,6 @@
     "title": "Xbox says \"most players should now be able to sign in again\" and services are recovering, following a major global Live outage starting at around 5:30am ET (Jess Weatherbed/The Verge)",
     "description": "Jess Weatherbed / The Verge:\nXbox says “most players should now be able to sign in again” and services are recovering, following a major global Live outage starting at around 5:30am ET  —  The Xbox outage is disconnecting some users and blocking access to ‘most games.’  —  Xbox Live is currently experiencing a …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T13:53:41+00:00",
@@ -2255,49 +2298,5 @@
     "pub_date": "2026-12-22T11:15:00+00:00",
     "image_url": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p16#a261222p16",
-    "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February (Anthropic)",
-    "description": "Anthropic:\nAnthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February  —  We're sharing an update on how AI is changing AI research at Anthropic.  It builds on some of the metrics we've reported …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:10:00+00:00",
-    "image_url": "http://www.techmeme.com/261222/i16.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/home/google-home-brings-a-plethora-of-merry-smart-home-upgrades-right-in-time-for-the-holidays/",
-    "title": "Google Home brings a plethora of merry smart home upgrades right in time for the holidays",
-    "description": "Latest Google Home update adds conversational automation creation, calendar and shopping list support in Ask Home, combined voice commands and questions, and smoother camera and Matter connections.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-22T11:09:16+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Home-Logo.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/earbuds-airpods/google-transitive-pairing-how-getting-your-wireless-headphones-to-play-nice-with-in-flight-entertainment-systems-may-soon-become-less-nightmarish",
-    "title": "A new Google Play update should let Android users pair headphones to in-flight entertainment systems",
-    "description": "A new Google Play Services feature should let Android owners connect their earbuds or headphones to in-flight entertainment systems.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:07:50+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/xrQ8htQqSV3Ui6jZuberUG-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p15#a261222p15",
-    "title": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\" (Boris Cherny/Boris Cherny's Blog)",
-    "description": "Boris Cherny / Boris Cherny's Blog:\nClaude Code's creator says “we are entering the software singularity” where “software becomes faster to build than to plan”, signaling “a general singularity”  —  In 1948, the era of software began.  Starting with machine code, we began to program …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T11:05:01+00:00",
-    "image_url": "http://www.techmeme.com/261222/i15.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
