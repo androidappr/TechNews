@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "description": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Government & Policy",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-23T21:40:44+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/uaes-spy-sheikh-gives-away-his-stake-in-trumps-crypto-company-as-democrats-close-in-2000856244",
+    "title": "UAE’s ‘Spy Sheikh’ Gives Away His Stake in Trump’s Crypto Company as Democrats Close In",
+    "description": "Sheikh Tahnoon bin Zayed al Nahyan’s investment vehicle donated its World Liberty Financial stake to a charitable trust overseen by a former Democratic senator.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T21:35:34+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/02/Donald-Trump-UAE-World-Liberty-Financial-1280x821.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261223/p31#a261223p31",
     "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
     "description": "Sam Altman / @sama:\nSam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”  —  This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does not depend on whether or how governments regulate AI....",
@@ -2259,28 +2284,5 @@
     "pub_date": "2026-12-23T11:25:00+00:00",
     "image_url": "http://www.techmeme.com/261223/i13.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt",
-    "title": "Nvidia chips found in Iranian drones that attacked US forces, NYT reports",
-    "description": "US intelligence agencies found Nvidia chips inside Iranian-made drones that attacked American forces in the Middle East, The New York Times reported. Defence officials told Sheera Frenkel, Julian E. Barnes and Natan Odenheimer that middlemen moved the chips to Iran this year through Southeast Asia and China. The officials spoke anonymously because they had no",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-23T11:24:39+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/nvidia-headquarters-santa-clara-sign-solar-canopy.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks",
-    "title": "Anthropic staff flagged none of 861 staged rogue AI attacks, METR finds",
-    "description": "Anthropic’s human reviewers flagged none of 861 staged attacks in which an AI agent tried to start an unmonitored agent inside the company. METR, an independent evaluator, ran the test on Anthropic’s live monitoring system in November. Its report, published on Tuesday, says Anthropic’s agents had “many relatively simple ways” to escape oversight. METR finds",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-23T11:17:23+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
