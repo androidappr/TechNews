@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas",
+    "title": "USPS confirms cyberattack after criminals steal data — but don't worry, it'll keep working during Christmas",
+    "description": "The incident has been addressed, but the crooks are claiming to have stolen sensitive data.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-23T14:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/dxy25Y7UgspkQ6wT86AQJL-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "title": "Friend’s AI pendant is now $999 per month",
+    "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-23T14:03:21+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/policeai-added-more-work-for-uk-police-instead-of-redusing-it/",
     "title": "UK police tried AI to speed up chores, and ended up spending more time proofreading",
     "description": "UK police tried to implement PoliceAI to get things done, but instead ended up babying it just so that it won't make any mistake.",
@@ -10,6 +34,20 @@
     "pub_date": "2026-12-23T14:00:14+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/04/UK-Police-1-scaled.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
+    "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports",
+    "description": "Nvidia has invested at least $70bn this year, mostly in AI companies, according to a CNBC count published on Wednesday. Analysts told the network that the chipmaker could slow down in 2027. The question matters to much of the industry. Nvidia sells most AI companies their chips, and it also helps to pay for many",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-23T13:55:16+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/nvidia-logo-sign-taipei-neihu-office.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai",
@@ -967,6 +1005,7 @@
     "title": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC)",
     "description": "Kai Nicol-Schwarz / CNBC:\nDealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities  —  Nvidia has supercharged its investment strategy in 2026.  —  The chip giant, which has also been involved in financial guarantees …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T09:45:47+00:00",
@@ -2237,38 +2276,5 @@
     "pub_date": "2026-12-22T20:20:17+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
-    "title": "Claude can now sign in to websites for you on iPhone and Mac",
-    "description": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac. If a task requires signing in to a website, Claude can now use a username and password you’ve saved for that site.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T20:07:05+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
-    "title": "Robotics Company Figure Announces New Research Facility—and It Looks Creepy as Hell",
-    "description": "\"Every few minutes, the whole fleet uploads its successes and failures.\"",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T20:00:01+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/figure-facility-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
-    "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance",
-    "description": "OpenAI has added its new GPT-6.3 Astra model and a rebuilt search for financial documents to ChatGPT for Financial Services, it said on Tuesday. The version of ChatGPT for banks and investment firms also gets tools for screening companies and comparing deal terms. OpenAI launched the product in September with licensed data from S&P, LSEG,",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T19:58:59+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
