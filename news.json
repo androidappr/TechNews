@@ -1,5 +1,89 @@
 [
   {
+    "link": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
+    "title": "AI agent spots banned Nvidia chips in Alibaba’s code, researcher says",
+    "description": "An AI agent has spotted what look like banned Nvidia chips in code that Alibaba put online. The files list a chip called the “Nvidia L20D”, which does not exist, The Wall Street Journal reported. A researcher says it is really Nvidia’s B300, which the US bars from sale to China. Andrew Gritsevskiy, who runs",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-23T19:13:55+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/alibaba-group-office-building-orange-mascot-hangzhou.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/cool-tech/who-gets-rich-when-the-data-center-moves-in/",
+    "title": "Who Gets Rich When the Data Center Moves In?",
+    "description": "We sit down with Janine Yorio, CEO of Community Digital Technologies (CDT), a new company with a straightforward proposition, to discuss data centers.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-23T19:06:58+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/trending-forward-december22-.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting",
+    "title": "The engineer who wants to forecast fires like we forecast the weather",
+    "description": "Former Silicon Valley semiconductor engineer Young Jin Cho has spent more than a decade developing technology that analyzes environmental conditions inside buildings. Through Roze AI, his work explores whether artificial intelligence can identify patterns associated with fire risk before an emergency develops. Most people wouldn’t think twice about checking the probability of rain before leaving",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T19:06:05+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/concrete-ceiling-red-sprinkler-pipes-sensors.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+    "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+    "description": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T19:05:42+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Logi-MX-Keys.webp?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/major-study-finds-the-pushback-against-ai-generated-slop-content-has-truly-begun-with-gen-z-leading-the-fight",
+    "title": "'Don't lie': Major study finds the pushback against AI-generated slop content has truly begun — with Gen Z leading the fight",
+    "description": "Job cuts caused by AI adoption could lead to tax shortfalls for governments, so is it time for widespread reform?",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T19:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/sshdBWBb9DDyxbmyy4rqmU-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://gizmodo.com/playstation-pulse-wireless-headset-review-2000856289",
+    "title": "PlayStation Pulse Wireless Headset Review: Lonely PS5 Gaming at Its Best",
+    "description": "'GTA VI' with the PlayStation Pulse can feel more premium than $100 implies, but this gaming headset is terrible for talking with friends.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-23T19:00:43+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/PlayStation-Pulse-Elite-Wireless-Headset-review-04-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+    "title": "One of the most intricate planetary missions ever stung by its own complexity",
+    "description": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-23T19:00:10+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/",
     "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
     "description": "iOS 27 gave AirPods Pro a variety of new features, but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.\n\n\n\n more…",
@@ -890,7 +974,6 @@
     "title": "Did Colossal Biosciences Misrepresent Its ‘Dire Wolf’ Genetic Engineering? Here’s What We Know",
     "description": "The New York Times and ‘de-extinction’ startup Colossal Biosciences have accused each other of errors, omissions, and misrepresentations. So, who’s correct?",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T15:45:45+00:00",
@@ -1066,7 +1149,6 @@
     "description": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-23T15:13:22+00:00",
@@ -1440,7 +1522,6 @@
     "title": "Android Auto is finally getting widgets — here's what we know so far",
     "description": "Google promised to bring widgets to Android Auto earlier this year, and it looks like the feature is coming sooner rather than later.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-23T13:15:00+00:00",
@@ -2227,82 +2308,5 @@
     "pub_date": "2026-12-23T10:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/04up5CiKAAyotKoaci7fhWw/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/2026-tech-scandals-backlash-flock-google-meta",
-    "title": "2026: The year of the tech backlash",
-    "description": "Big Tech faced a pressure-filled year of lawsuits, public protests, and federal legislation aimed at slowing down the industry's influence.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02HAfzBJ26cj1ziHXdmm3VF/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-23-microsoft-office-professional-2021-for-windows-lifetime-license",
-    "title": "New year, no subscriptions: Get Microsoft Office for life for only $25",
-    "description": "Microsoft Office gives you Word, Excel, PowerPoint, and more for life, and it's only $25 for new years.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06TyeCx5HoRrbjWYYCBX4oT/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-23-one-year-the-club-card-membership-with-bj-s-easy-renewal",
-    "title": "Get a 1-year BJ’s membership with Easy Renewal for $15",
-    "description": "Save 75% on a 1-year BJ's Club Membership with BJ's Easy Renewal®, now $15 (reg. $60) through Jan. 3.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/02VBKSB35PTNHSbl0TVxBXX/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-23-koofr-cloud-storage-plans-lifetime-subscription-1tb",
-    "title": "Use this promo code to get a 1TB cloud storage lifetime subscription for $130",
-    "description": "Use code KOOFR to save $680 on a Koofr 1TB cloud storage lifetime subscription, $129.99 through Dec. 27.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05dFattaSJgMuuWE0nkBSY4/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/vpn/vpn-services/travelling-for-christmas-watch-your-favorite-shows-with-these-vpns-techradars-top-3-streaming-vpn-deals-and-picks-for-festive-travel",
-    "title": "Travelling for Christmas? Watch your favorite shows with these VPNs — TechRadar’s top 3 streaming picks for festive travel",
-    "description": "Going away shouldn't mean losing access to your favorite shows and movies. Here's how you can keep watching them through Christmas.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/tskbpGzfQQhBcyQRSmmvDZ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261223/p9#a261223p9",
-    "title": "Dealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities (Kai Nicol-Schwarz/CNBC)",
-    "description": "Kai Nicol-Schwarz / CNBC:\nDealroom: Nvidia's 2026 investments hit $70B+ across 148 funding rounds, up from 97 in 2025; in the first nine months, Nvidia bought $58B of equity securities  —  Nvidia has supercharged its investment strategy in 2026.  —  The chip giant, which has also been involved in financial guarantees …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T09:45:47+00:00",
-    "image_url": "http://www.techmeme.com/261223/i9.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261223/p8#a261223p8",
-    "title": "England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times)",
-    "description": "Delphine Strauss / Financial Times:\nEngland and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation  —  Guidance reflects growing concerns over strains in employment tribunal system in England and Wales",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T09:35:01+00:00",
-    "image_url": "http://www.techmeme.com/261223/i8.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
