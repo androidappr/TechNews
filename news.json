@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/policeai-added-more-work-for-uk-police-instead-of-redusing-it/",
+    "title": "UK police tried AI to speed up chores, and ended up spending more time proofreading",
+    "description": "UK police tried to implement PoliceAI to get things done, but instead ended up babying it just so that it won't make any mistake.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-23T14:00:14+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/04/UK-Police-1-scaled.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai",
+    "title": "Anthropic shares lose 11% in two days, their worst run since the IPO",
+    "description": "Anthropic’s shares have had their worst two days since the company went public last month. They fell 7.2% on Tuesday and have lost 11% this week, Bloomberg reported. The slide began on Monday, the day the Claude maker joined the Nasdaq 100. The stock closed at $137.85. That values Anthropic at about $1.84tn, according to",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-23T13:48:38+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/anthropic-sign-office-building-entrance.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths",
     "title": "Hackers steal Fidelity customers’ data as Australia shuts online portals",
     "description": "Hackers stole the personal details of some Fidelity International customers in the UK, the investment firm has confirmed. The data breach covers names, email addresses, dates of birth, and postcodes. The money and investments themselves are safe, Fidelity said in a notice to customers. The breach comes as British financial firms report cyber incidents at",
@@ -853,7 +877,6 @@
     "description": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Gadgets & Hardware",
       "Social & Media"
@@ -867,7 +890,6 @@
     "title": "I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face.",
     "description": "I spent a month testing Google’s Intelligent Eyewear. From Gemini AI to hands-free photography, here’s how the Android XR smart glasses perform.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T10:00:00+00:00",
@@ -890,7 +912,6 @@
     "title": "2026: The year of the tech backlash",
     "description": "Big Tech faced a pressure-filled year of lawsuits, public protests, and federal legislation aimed at slowing down the industry's influence.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T10:00:00+00:00",
@@ -1001,6 +1022,7 @@
     "title": "PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times)",
     "description": "Robert Wright / Financial Times:\nPoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved  —  Officers in England and Wales spend more time verifying automated documents than they save by using technology",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T08:55:01+00:00",
@@ -2248,27 +2270,5 @@
     "pub_date": "2026-12-22T19:58:59+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-    "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-    "description": "LM Studio is launching an iPhone and iPad version of Bionic, its agentic AI app that lets users leverage AI models for coding, research, and working with documents and files. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T19:55:35+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bionic.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p37#a261222p37",
-    "title": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
-    "description": "Bloomberg:\nMETR: human oversight of Anthropic's agent “ensembles” is infeasible due to their volume and supervisory agents “sometimes intentionally” giving wrong answers  —  Anthropic PBC's staff and outside safety groups are not able to adequately monitor the full scope …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T19:55:04+00:00",
-    "image_url": "http://www.techmeme.com/261222/i37.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
