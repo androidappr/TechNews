@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
+    "title": "The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI",
+    "description": "Concerns about software tagging images as AI prompted Adobe to implement the kill switch in Photoshop and Lightroom.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T20:14:39+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
+    "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
+    "title": "Nvidia lists pay of up to $661,250 in visa filings, Business Insider finds",
+    "description": "Nvidia lists yearly salaries of up to $661,250 in the paperwork it files to hire foreign workers in the US. The top figure is for a vice president of legal, not an engineer. The numbers come from federal data analysed by Business Insider. Software engineers and senior researchers can earn up to $431,250. The figures",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-23T20:03:11+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/nvidia-voyager-headquarters-santa-clara-logo-sign.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/avengers-secret-wars-is-going-to-be-high-fantasy-2000856344",
     "title": "‘Avengers: Secret Wars’ Is Going to Be ‘High Fantasy’",
     "description": "The film's directors tease how the end credit scene of 'Avengers: Doomsday' sets the stage for the December 2027 sequel.",
@@ -903,8 +926,7 @@
     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
     "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-23T16:07:21+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
@@ -938,7 +960,6 @@
     "title": "Grab an $800 saving on this RTX 5070 Ti Acer creator laptop for Christmas with Ryzen AI CPU — $1,600 16-inch rig gets 16GB DDR5, 4.67-megapixel screen",
     "description": "Target, Amazon and Best Buy have the cheapest RTX 5070 Ti laptop this side of Christmas",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T16:05:00+00:00",
@@ -950,7 +971,6 @@
     "title": "Mint Mobile's huge holiday sale won't last much longer — get $500 off a Galaxy S26, Pixel 11, and a one-year unlimited plan for $15/mo",
     "description": "Mint Mobile's excellent end-of-year sale includes massive discounts on the latest Android devices, plus one of the cheapest unlimited data plans on the market.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T16:03:13+00:00",
@@ -962,7 +982,6 @@
     "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
     "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T16:02:41+00:00",
@@ -2196,17 +2215,6 @@
     "source_name": "CNET.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-    "title": "The Waymo Wars Are Just Beginning",
-    "description": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
     "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
     "description": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
@@ -2216,6 +2224,17 @@
     ],
     "pub_date": "2026-12-23T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+    "title": "The Waymo Wars Are Just Beginning",
+    "description": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2277,27 +2296,5 @@
     "pub_date": "2026-12-23T10:39:56+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/claude-passwords-logins",
-    "title": "Claude can now save your passwords and sign in automatically. Be very careful about allowing that.",
-    "description": "Anthropic's smart assistant Claude can now save passwords and automatically log into the sites it uses.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:35:32+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07y3dCpFdSoqKpPmEibN94P/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
-    "title": "Best Dell Laptops and Monitors (2026)",
-    "description": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-23T10:31:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b298d398cb604c47e6d621f/master/pass/dell%2027%20plus%204k%2002.jpg",
-    "source_name": "WIRED.COM"
   }
 ]
