@@ -1,5 +1,52 @@
 [
   {
+    "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+    "title": "The year wearables got creepy",
+    "description": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-23T13:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261223/p19#a261223p19",
+    "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+    "description": "Financial Times:\nSources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia  —  Paul Griggs' behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T12:55:02+00:00",
+    "image_url": "http://www.techmeme.com/261223/i19.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/pjm-data-centres-watchdog-halt-connections-power-shortfall",
+    "title": "Biggest US grid should stop adding data centres, watchdog tells Bloomberg",
+    "description": "The biggest power grid in the US should stop connecting large new data centres when it lacks the power to serve them, its independent watchdog told Bloomberg. The grid operator, PJM Interconnection, had just fallen 16.3GW short of the supply it wants for 2029. That is more than double the gap in July. Joseph Bowring",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-23T12:48:20+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/electricity-substation-insulators-dusk.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/science/stargazing/seestar-s30-plus-smart-telescope-review",
+    "title": "Seestar S30 Plus review: the best smart telescope for beginners",
+    "description": "The Seestar S30 Plus makes it easy to take spectacular images of the night sky — and it costs far less than you might expect given the results.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-23T12:45:26+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/oXChFvDJFndDQDzBg7K9qS-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/home-theater/samsung-is-taking-its-first-83-inch-qd-oled-tv-panel-to-ces-2027-and-its-brighter-than-ever/",
     "title": "Samsung is taking its first 83-inch QD-OLED TV panel to CES 2027, and it’s brighter than ever",
     "description": "Samsung Display's new QD-OLED TV panel hits 5,200 nits, and an 83-inch version is finally on the way.",
@@ -836,7 +883,6 @@
     "title": "PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times)",
     "description": "Robert Wright / Financial Times:\nPoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved  —  Officers in England and Wales spend more time verifying automated documents than they save by using technology",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T08:55:01+00:00",
@@ -2216,49 +2262,5 @@
     "pub_date": "2026-12-22T19:00:40+00:00",
     "image_url": "http://www.techmeme.com/261222/i35.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
-    "title": "How iOS 27's performance compares to iOS 26",
-    "description": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-22T19:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-cleaner-christmas-special-for-free-stream-from-anywhere",
-    "title": "How to watch The Cleaner Christmas special for free — stream from anywhere",
-    "description": "Greg Davies is back as crime scene cleaner Wicky for a festive special. Here's how to watch The Cleaner Christmas special online from anywhere, and for free in the UK.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T19:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/n5wQCmPtAWHzS49Monts8e-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
-    "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
-    "description": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T18:57:02+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-b1.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-    "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-    "description": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here’s what we know so far.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T18:44:17+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
