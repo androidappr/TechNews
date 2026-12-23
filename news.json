@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/claude-just-saved-you-the-trouble-of-playing-messenger-between-projects/",
+    "title": "Claude now saves you the trouble of playing messenger between projects",
+    "description": "Anthropic is rolling out a new feature that lets your Claude projects communicate with each other, saving you the hassle of manually carrying information between conversations.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-23T22:36:51+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/claude-dashboard-motions-feature.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
     "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
     "description": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details.\n\n\n\n more…",
@@ -190,6 +202,7 @@
     "title": "Pixel Now Playing gets a Spotify-like upgrade that tells you what you keep listening to",
     "description": "Google is adding song and artist information, concert listings, and listening statistics to Now Playing, making its built-in music recognition tool more useful long after it identifies a track.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T21:13:55+00:00",
@@ -610,7 +623,6 @@
     "description": "Research papers from 2025 contain about 128,000 fake citations that AI tools made up, according to a new estimate from Cornell University. The study came out in Nature on Wednesday. It says journals and preprint sites catch only some of the fakes. Scientists list their sources so that others can check the work. A chatbot",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-23T18:39:55+00:00",
@@ -1061,7 +1073,6 @@
     "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-23T16:43:29+00:00",
@@ -2266,17 +2277,5 @@
     "pub_date": "2026-12-23T12:00:00+00:00",
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
     "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/grammarly-settlement-superhuman-expert-review-ai-angwin",
-    "title": "Grammarly’s owner to pay up to $3.5M for AI advice in real writers’ names",
-    "description": "Grammarly’s owner, Superhuman, has agreed to pay between $3M and $3.5M to settle a class action over an AI tool. The tool, Expert Review, gave writing advice under the names of real authors, journalists and academics without asking them, The New York Times reported. Technology journalist Julia Angwin brought the case in March. Astrophysicist Neil",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-23T11:56:04+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/thurgood-marshall-us-courthouse-foley-square-manhattan.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
