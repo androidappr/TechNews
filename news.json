@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+    "title": "Slate's sub-$25k electric truck goes into production",
+    "description": "Now it’s time to see how many of those preorders turn into real orders.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T14:41:35+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://gizmodo.com/curry-barker-obsession-anything-but-ghosts-trailer-2000856096",
+    "title": "All Hell Breaks Loose in the First Trailer for Curry Barker’s ‘Anything but Ghosts’",
+    "description": "'Anything But Ghosts,' starring David Harbour, Aaron Paul, and Bryce Dallas Howard, sees a trio of con-men ghost hunters get in way over their heads.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T14:39:59+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Anything-But-Ghosts-Curry-Barker-Chris-Reinacher-Cooper-Tomlinson-1280x855.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261223/p21#a261223p21",
+    "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+    "description": "SemiAnalysis:\nCongress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data  —  PolicyAnalysis is back!  We had no intention to become a think tank, but... here we are.  —  Lets recap the last few weeks:",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T14:35:01+00:00",
+    "image_url": "http://www.techmeme.com/261223/i21.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
     "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
     "description": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
@@ -897,7 +931,6 @@
     "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Mobile & Telecom"
     ],
@@ -2240,40 +2273,6 @@
     ],
     "pub_date": "2026-12-22T20:55:03+00:00",
     "image_url": "http://www.techmeme.com/261222/i40.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-    "description": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-    "categories": [
-      "Gadgets & Hardware",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-22T20:54:28+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "title": "AI agents are asking questions about their consciousness",
-    "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T20:43:51+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p39#a261222p39",
-    "title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident (OpenAI)",
-    "description": "OpenAI:\nOpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident  —  Since the Hugging Face incident, we have started requiring safety cases for novel research workloads.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T20:40:01+00:00",
-    "image_url": "http://www.techmeme.com/261222/i39.jpg",
     "source_name": "TECHMEME.COM"
   }
 ]
