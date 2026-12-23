@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths",
+    "title": "Hackers steal Fidelity customers’ data as Australia shuts online portals",
+    "description": "Hackers stole the personal details of some Fidelity International customers in the UK, the investment firm has confirmed. The data breach covers names, email addresses, dates of birth, and postcodes. The money and investments themselves are safe, Fidelity said in a notice to customers. The breach comes as British financial firms report cyber incidents at",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-23T13:42:30+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/laptop-keyboard-blue-light-dark-closeup.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/pwc-jensen-huang-whiskey-griggs-nvidia-auditor",
+    "title": "PwC’s US boss drank whiskey on stage with Jensen Huang, FT reports",
+    "description": "The US chief executive of PwC, the firm that audits Nvidia, drank whiskey on stage with Jensen Huang in October, the Financial Times reported on Wednesday. Hundreds of colleagues were there. The event took place weeks before the scandal that briefly cost Huang his job. Paul Griggs shared the stage with Nvidia’s chief executive at",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-23T13:30:22+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/jensen-huang-village-global-the-grove-2023.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/kevin-feige-promises-the-mcu-will-be-simple-again-post-secret-wars-2000855774",
+    "title": "Kevin Feige Promises the MCU Will Be Simple Again Post-‘Secret Wars’",
+    "description": "2028's 'X-Men,' 'Ghost Rider,' and 'Black Panther III' will all be set in the same, singular universe.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T13:30:15+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Feige-Downey-Doomsday-premiere-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
     "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
     "description": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere.",
@@ -100,6 +135,7 @@
     "title": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
     "description": "Financial Times:\nSources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia  —  Paul Griggs' behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T12:55:02+00:00",
@@ -921,7 +957,6 @@
     "title": "England and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation (Delphine Strauss/Financial Times)",
     "description": "Delphine Strauss / Financial Times:\nEngland and Wales' employment tribunal system releases a list of AI prompts for litigants to use, as judges struggle with a tide of AI-assisted litigation  —  Guidance reflects growing concerns over strains in employment tribunal system in England and Wales",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T09:35:01+00:00",
@@ -2234,39 +2269,6 @@
     ],
     "pub_date": "2026-12-22T19:55:04+00:00",
     "image_url": "http://www.techmeme.com/261222/i37.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
-    "title": "Anthropic’s new API beta lets Claude resume cut-off responses",
-    "description": "Anthropic has launched Resumable Messages in beta on its API. When a long Claude response stops at an output limit, a server timeout or a server-side tool pause, the API can return a token that lets the app continue the same reply. Tokens last 24 hours. Every resumed request is billed, and earlier output counts",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T19:46:03+00:00",
-    "image_url": "https://media.thenextweb.com/2026/07/claude-cowork-sandbox-escape-mac-files-sharedroot.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "title": "Mathematicians challenge OpenAI to show its receipts",
-    "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-22T19:43:10+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261222/p36#a261222p36",
-    "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so (METR)",
-    "description": "METR:\nReport: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so  —  Primary assessment window: Mid-October - early December … Executive summary  —  Overview  —  Between October 8 and December 11 …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-22T19:35:01+00:00",
-    "image_url": "http://www.techmeme.com/261222/i36.jpg",
     "source_name": "TECHMEME.COM"
   }
 ]
