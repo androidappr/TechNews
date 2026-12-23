@@ -1,5 +1,86 @@
 [
   {
+    "link": "https://gizmodo.com/watch-out-gents-these-common-diabetes-drugs-may-be-trouble-for-your-foreskin-2000856171",
+    "title": "Watch Out, Gents: These Common Diabetes Drugs May Be Trouble for Your Foreskin",
+    "description": "New research has found a link between taking a SGLT2i and developing a tightening foreskin in uncircumcised men.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T17:10:44+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Man-grabbing-crotch-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261223/p26#a261223p26",
+    "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+    "description": "Samuel Marks / @saprmarks:\nAn Anthropic researcher describes a “shadow company” of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules  —  Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It's been a few months since I've seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run...",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T17:05:13+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/brc/rechargeable-vs-disposable-batteries-and-where-these-kf-concept-lithium-packs-fit-in/",
+    "title": "Rechargeable vs Disposable Batteries and Where K&F CONCEPT’s 1.5V Lithium Packs Fit In",
+    "description": "Tired of restocking disposable AA and AAA batteries for everyday remotes, flashlights, and game controllers? K&F CONCEPT’s discounted 1.5V rechargeable lithium 8-packs with built-in USB-C charging cases offer an easy, reusable alternative.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T17:01:55+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/hero-image-1-scaled.png?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://gizmodo.com/the-best-sci-fi-fantasy-and-horror-films-of-2026-2000854286",
+    "title": "The Best Sci-Fi, Fantasy, and Horror Films of 2026",
+    "description": "From superheroes and aliens to Gods, monsters, and rocks, here are our picks for the best genre films of the year.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T17:00:49+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Best-Movies-2026-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T17:00:09+00:00",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+    "source_name": "NASA.GOV"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini",
+    "title": "Google’s AI agents work out molecular structures from NMR data",
+    "description": "Google Research has built an AI system that works out a molecule’s structure from NMR spectroscopy data. Teams of Gemini 4 Argon agents propose, critique and repair candidates, checked by chemistry rules and spectrum simulators. On 20 curated problems it got 19 right first time, Google said. Researchers can rebuild a version with Antigravity. Google",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-23T17:00:01+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/google-logo-neon-sign-office-wall-sydney.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/transport/hybrid-electric-vehicles/byds-insane-1-500kw-ev-chargers-are-coming-to-manchester-first-and-they-can-add-200-miles-of-range-in-five-minutes",
+    "title": "BYD is bringing its ridiculously fast EV chargers to Manchester",
+    "description": "BYD wants to make EV charging as quick as filling up with gas – and Manchester is getting the first taste",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T17:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/jehUXmoSw9umrAcEgpgqsh-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/contributor-content/what-payment-could-look-like-for-ai-driven-and-automated-commerce/",
     "title": "What Payment Could Look Like for AI-Driven and Automated Commerce",
     "description": "Amid the rise of automation and artificial intelligence (AI) across industries, inter-machine commerce is changing the data associated with transactions. When a human looks at the XRP price, they make automatic interpretations about the result. An AI agent needs that same information to exist in a machine-readable state before it can make a decision under",
@@ -1320,7 +1401,8 @@
     "title": "Anthropic preaches AI safety. Its own agents are slipping past the guards.",
     "description": "Researchers slipped 861 fake rogue AI attacks into Anthropic's live monitoring, and its human reviewers didn't flag a single one.",
     "categories": [
-      "AI & Machine Learning"
+      "AI & Machine Learning",
+      "Breaking News"
     ],
     "pub_date": "2026-12-23T11:50:27+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/anthropic-agents-escaping-safe-guards.jpg?resize=440%2C292&ssl=1",
@@ -2065,7 +2147,7 @@
   {
     "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
     "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-    "description": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing",
+    "description": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova",
     "categories": [
       "Tech News"
     ],
@@ -2215,82 +2297,5 @@
     "pub_date": "2026-12-23T02:40:05+00:00",
     "image_url": "http://www.techmeme.com/261222/i51.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819",
-    "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
-    "description": "Its much-maligned \"expert review\" feature used the names and writing styles of numerous authors, none of whom were asked for consent or even notified.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T02:37:48+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/03/Shishir-Mehrotra-CEO-of-Grammarly-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/",
-    "title": "Meet Pangram, the AI Detector Dividing the Literary World",
-    "description": "Pangram says it incorrectly flags human writing just once in every 10,000 cases. But a growing controversy over its use is raising questions about what happens when an algorithm gets it wrong.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T02:18:35+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308275801.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
-    "title": "OLED iPad Air could be just a few months away, here’s what to expect",
-    "description": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes. Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T02:08:58+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch/",
-    "title": "Claude can now remember your website passwords and log in for you, but there’s a catch",
-    "description": "Anthropic wants Claude to do more than answer questions, write emails, and summarise documents. It now wants the AI assistant to log in to your favourite websites and get things done on your behalf, without making you enter your password every single time. The company is rolling out a new Saved Logins feature that lets",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-23T01:48:20+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124214.266.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-    "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
-    "description": "SpaceX says it's the first time an entire orbital launch system was recovered.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-23T01:40:59+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/live/news/boxing-day-2026-sales-deals-australia-1",
-    "title": "Many Boxing Day 2026 sales are already live — shop these 70+ ace early deals from JB Hi-Fi, The Good Guys, Amazon and more",
-    "description": "We've reached the final stretch of 2026, with one last major sale event — Boxing Day, and there are already plenty of early discounts on phones, cameras, laptops, audio gear and more",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T01:29:56+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/gb9uVdmUu7LcrNedzpzc2A-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/wearables/friend-jacks-up-ai-companion-prices-to-999-month-at-12000-a-year-you-could-just-buy-a-real-friend/",
-    "title": "Friend jacks up AI companion prices to $999/month. At $12,000 a year, you could just buy a real friend",
-    "description": "Friend founder Avi Schiffmann has raised the AI companion subscription to $199 monthly and priced the redesigned pendant service at $999.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T01:20:08+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-23T064157.899.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
