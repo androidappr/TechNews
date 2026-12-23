@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
+    "title": "California nurses end a two-day strike over AI without a deal",
+    "description": "About 25,000 nurses at Kaiser Permanente, one of the biggest US healthcare groups, have ended a two-day strike over AI without a deal. They want a contract that lets them refuse AI tools they think are unsafe, their union said. The strike covered 22 sites in California and was due to finish at 7am local",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-23T20:25:01+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/kaiser-permanente-hospital-san-jose-california.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
+    "title": "Apple says Epic’s document review fails to prove it withheld key records",
+    "description": "Apple has filed its response to Epic’s claims that a court-ordered review uncovered hundreds of improperly withheld documents. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T20:19:41+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
     "title": "The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI",
     "description": "Concerns about software tagging images as AI prompted Adobe to implement the kill switch in Photoshop and Lightroom.",
@@ -10,6 +33,28 @@
     "pub_date": "2026-12-23T20:14:39+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
     "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://mashable.com/life/airport-theory-tiktok-travel-trend-explained",
+    "title": "What is TikToks airport theory? Please dont try it this holiday season.",
+    "description": "Does airport theory actually work? Here's what to know about the viral TikTok travel trend ahead of the holidays.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T20:12:37+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/07iEpACSQe4PnJ9yoUAmtki/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://mashable.com/life/rachel-zoe-chatgpt-ai-styling-backlash",
+    "title": "Rachel Zoes ChatGPT partnership isnt going over well with the fashion industry",
+    "description": "Rachel Zoe is facing backlash from fellow stylists after partnering with OpenAI to promote ChatGPT as a personal styling tool.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T20:08:41+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05zSwP2AaZZQSlDoLY2iVdQ/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
   },
   {
     "link": "https://thenextweb.com/news/nvidia-salaries-h-1b-filings-base-pay-661250",
@@ -812,7 +857,6 @@
     "title": "Google Pixel’s Now Playing is finally getting its big music discovery upgrade",
     "description": "A little over a week ago, we got an early look at a major upgrade headed to the Now Playing app on Google’s Pixel phones. Back then, the feature had to be manually enabled, but it seems Google has now started rolling it out to users. The latest version of the Now Playing app (2026.12.10.x)",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T16:29:34+00:00",
@@ -824,7 +868,6 @@
     "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack",
     "description": "Apple’s latest update skips new features to fix a serious security bug and an iCloud Private Relay IP leak.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T16:28:29+00:00",
@@ -880,7 +923,6 @@
     "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, ‘ready in 1 hour’ Doorbusters, and more",
     "description": "The Apple deals are still flying with AirPods Pro 3 at $100 off and ongoing all-time lows on AirPods Max 2 at $150 off, but Christmas delivery is getting very tight now. Fortunately, Best Buy has launched Last-Minute flash sale with deals ‘ready in 1 hour’, Christmas delivery, and new Doorbusters.\n\n\n\nAll of that joins Apple Watch Series 12 at up to $90 off, the most affordable M5 MacBook Air at $300 off, and some MacBook Neo models at the $629 holiday price still arriving for Christmas if your quick (and lucky). Scope it all out below.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T16:16:09+00:00",
@@ -2215,6 +2257,17 @@
     "source_name": "CNET.COM"
   },
   {
+    "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+    "title": "The Waymo Wars Are Just Beginning",
+    "description": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
     "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
     "description": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
@@ -2227,17 +2280,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-    "title": "The Waymo Wars Are Just Beginning",
-    "description": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-reveals-the-instrument-that-created-a-signature-sound-by-accident-and-became-one-of-the-most-unique-and-identifiable-elements-of-the-score",
     "title": "The Division 2: Echoes of Central Park composer reveals the instrument that created a 'signature sound' by accident and 'became one of the most unique and identifiable elements of the score'",
     "description": "The Division 2: Echoes of Central Park composer Cody Matthew Johnson has revealed how one instrument created an unexpected key element of the expansion score.",
@@ -2247,54 +2289,5 @@
     "pub_date": "2026-12-23T11:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/abZpJHYehmJKPM86HNsTWJ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery",
-    "title": "SpaceX catches both Starship stages on one flight for the first time",
-    "description": "SpaceX has recovered every part of an orbital rocket for the first time. Starship’s Flight 16 ended on Tuesday with a double catch: the launch tower at Starbase, Texas, caught the upper stage, a day after its arms caught the Super Heavy booster. No one had recovered an entire orbital launch system before, SpaceX said",
-    "categories": [
-      "Breaking News",
-      "Business & Startups",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-23T10:45:40+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/starship-upper-stage-engine-test-night.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261223/p10#a261223p10",
-    "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027 (New York Times)",
-    "description": "New York Times:\nSources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027  —  The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:45:39+00:00",
-    "image_url": "http://www.techmeme.com/261223/i10.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
-    "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
-    "description": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:45:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-    "title": "This $99 phone has a vibe-codable OS",
-    "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS",
-    "categories": [
-      "AI & Machine Learning",
-      "Gadgets & Hardware",
-      "Mobile & Telecom"
-    ],
-    "pub_date": "2026-12-23T10:39:56+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
