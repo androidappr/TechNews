@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T19:27:01+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261223/p29#a261223p29",
+    "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+    "description": "Meir Orbach / CTech:\nPalo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M  —  The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T19:25:01+00:00",
+    "image_url": "http://www.techmeme.com/261223/i29.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/tesla-cybercab-first-customer-delivery-austin-mkbhd-bet",
+    "title": "Tesla’s first customer Cybercab drove itself to its owner, Musk says",
+    "description": "Tesla has delivered its first Cybercab to a private customer, and Elon Musk says it drove itself there. The gold two-seater, which has no steering wheel or pedals, pulled up outside Matt Holm’s home in Austin, Texas, on Wednesday, Business Insider reported. Holm is a real estate agent who runs the local Tesla owners’ club.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T19:18:52+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/tesla-cybercab-two-gold-cars-city-bridge.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
     "title": "AI agent spots banned Nvidia chips in Alibaba’s code, researcher says",
     "description": "An AI agent has spotted what look like banned Nvidia chips in code that Alibaba put online. The files list a chip called the “Nvidia L20D”, which does not exist, The Wall Street Journal reported. A researcher says it is really Nvidia’s B300, which the US bars from sale to China. Andrew Gritsevskiy, who runs",
@@ -486,7 +522,7 @@
       "Tech News"
     ],
     "pub_date": "2026-12-23T17:05:13+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
+    "image_url": "http://www.techmeme.com/261223/i26.jpg",
     "source_name": "TECHMEME.COM"
   },
   {
@@ -1102,7 +1138,6 @@
     "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
     "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\n\n\n\n\nIn this second half of my conversation with Stuart Ashenbrenner, we talk about getting started in macOS security, including what Stuart would learn in his first 90 days if he were starting over, how to practice on real malware samples safely, and which skills still matter in a post AI world.\n\n\n\n\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T15:19:47+00:00",
@@ -1114,7 +1149,6 @@
     "title": "iPhone 20 Pro: Three new features coming next year",
     "description": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-23T15:19:29+00:00",
@@ -2272,41 +2306,5 @@
     "pub_date": "2026-12-23T10:00:07+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
     "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-    "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-    "description": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy",
-      "Gadgets & Hardware",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/google-intelligent-eyewear-review-smart-glasses-warby-parker-gentle-monster",
-    "title": "I wore Google’s Intelligent Eyewear for a month. It makes a compelling case for putting AI on your face.",
-    "description": "I spent a month testing Google’s Intelligent Eyewear. From Gemini AI to hands-free photography, here’s how the Android XR smart glasses perform.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/reviews/01t7bswOXnQJIE5BXpRvzqh/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/internet-slang-defined-2026",
-    "title": "Feeling like unc? Heres your guide to internet slang in 2026.",
-    "description": "From \"W\" and \"brainrot\" to \"larper,\" \"twin,\" and \"uncslop,\" here's the internet slang you need to know in 2026.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04up5CiKAAyotKoaci7fhWw/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
