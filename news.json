@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/",
+    "title": "Meet Pangram, the AI Detector Dividing the Literary World",
+    "description": "Pangram says it incorrectly flags human writing just once in every 10,000 cases. But a growing controversy over its use is raising questions about what happens when an algorithm gets it wrong.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-23T02:18:35+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2308275801.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
     "title": "OLED iPad Air could be just a few months away, here’s what to expect",
     "description": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes. Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED.\n\n\n\n more…",
@@ -379,7 +391,6 @@
     "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)",
     "description": "Politico:\nTrump leaves world guessing on chip crackdown spurred by Nvidia  —  President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of advanced semiconductors will become law.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T22:30:38+00:00",
@@ -391,7 +402,6 @@
     "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
     "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
     "categories": [
-      "Breaking News",
       "Business & Startups",
       "Science & Environment"
     ],
@@ -404,7 +414,6 @@
     "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
     "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T22:28:49+00:00",
@@ -838,7 +847,6 @@
     "title": "SpaceX recovered Starship and its booster together for the first time",
     "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
     "categories": [
-      "Breaking News",
       "Business & Startups",
       "Science & Environment"
     ],
@@ -884,7 +892,6 @@
     "title": "Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more (Ethan Mollick/One Useful Thing)",
     "description": "Ethan Mollick / One Useful Thing:\nClaude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more  —  A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-22T20:25:01+00:00",
@@ -2265,16 +2272,5 @@
     "pub_date": "2026-12-22T15:00:00+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
-    "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
-    "description": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-22T14:59:22+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/Apple-ios-2731-update.jpg",
-    "source_name": "ZDNET.COM"
   }
 ]
