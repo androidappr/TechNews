@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
+    "title": "Too Many Kids in This California Suburb Have Gotten a Rare Bone Cancer. No One Knows Why",
+    "description": "The California Department of Public Health has concluded that a cluster of Ewing sarcoma is affecting children and teens in Ladera Ranch.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T15:30:52+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Ladera-Ranch-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini",
+    "title": "Google tests new ads in AI answers as fewer people click, WSJ reports",
+    "description": "Google plans to test a new kind of ad inside its AI search answers, in which Gemini explains why an advertiser’s product suits the person searching. The Wall Street Journal reported the plan, citing a Google slide deck that it has seen. The product is called Intentional Discovery, and the test is confidential, Erin Woo",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-24T15:26:14+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/waymo-california-fine-minors-2-5-million-cpuc",
+    "title": "Waymo faces a proposed $2.5m fine in California over rides by minors",
+    "description": "A California regulator’s staff want Waymo to pay a $2.5m fine. They say it let minors book its robotaxis and ride in them without an adult, which state rules do not allow. The proposal came on Tuesday from the California Public Utilities Commission (CPUC). It is not final. The regulator’s commissioners still have to approve",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T15:19:02+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/waymo-jaguar-i-pace-embarcadero-san-francisco.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "description": "Watching Earth from spacecraft to understand what living planets look like.",
@@ -730,7 +765,6 @@
     "title": "The FCC is retroactively banning ‘DJI white-label’ products",
     "description": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Government & Policy"
     ],
@@ -744,7 +778,6 @@
     "description": "From podcast speech to busy online forums, researchers and moderators trace how chatbot habits nudge human language toward a homogenized style.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-24T11:26:22+00:00",
@@ -756,7 +789,6 @@
     "title": "Workers replaced by AI are being approached by their former employers to share their skills — but often at much lower pay",
     "description": "Companies want to recover lost expertise - but aren't willing to pay for it.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-24T11:25:00+00:00",
@@ -2243,38 +2275,5 @@
     "pub_date": "2026-12-23T19:13:55+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/alibaba-group-office-building-orange-mascot-hangzhou.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/cool-tech/who-gets-rich-when-the-data-center-moves-in/",
-    "title": "Who Gets Rich When the Data Center Moves In?",
-    "description": "We sit down with Janine Yorio, CEO of Community Digital Technologies (CDT), a new company with a straightforward proposition, to discuss data centers.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-23T19:06:58+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/trending-forward-december22-.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting",
-    "title": "The engineer who wants to forecast fires like we forecast the weather",
-    "description": "Former Silicon Valley semiconductor engineer Young Jin Cho has spent more than a decade developing technology that analyzes environmental conditions inside buildings. Through Roze AI, his work explores whether artificial intelligence can identify patterns associated with fire risk before an emergency develops. Most people wouldn’t think twice about checking the probability of rain before leaving",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T19:06:05+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/concrete-ceiling-red-sprinkler-pipes-sensors.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
-    "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-    "description": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T19:05:42+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Logi-MX-Keys.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
