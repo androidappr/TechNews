@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techradar.com/home/smart-home/ive-spent-a-month-trying-apples-homeview-and-its-had-a-surprising-effect-on-how-i-use-my-iphone",
+    "title": "I’ve spent a month trying Apple’s HomeView, and it’s had a surprising effect on how I use my iPhone",
+    "description": "Despite its quirks, I love Apple’s HomeView smart display, but its biggest strengths are more to do with my iPhone",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T16:27:09+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/QGePSQaMywGGTvhUUBGdLX-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027",
+    "title": "Primax and Foxconn Technology plan a Taiwan-made restaurant robot for Japan",
+    "description": "Taiwan’s Primax Electronics and Foxconn Technology, a separately listed company 20% owned by Hon Hai, plan to mass-produce a restaurant service robot for Japan in 2027. Primax supplies sensing and edge AI, and Foxconn Technology builds the robots. The companies did not name the chip supplier, the Japanese customer, prices or volumes. Primax Electronics and",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-24T16:16:04+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/serving-robot-trays-library-meeting-room.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/how-creative-cloud-became-the-canary-in-our-tech-dystopian-coal-mine-2000856312",
     "title": "How Creative Cloud Became the Canary in Our Tech Dystopian Coal Mine",
     "description": "\"What if everyone was a landlord except you? Wouldn't that be great?\" — Adobe, probably",
@@ -10,6 +33,18 @@
     "pub_date": "2026-12-24T16:15:24+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/hbomberguy-1280x853.png",
     "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+    "title": "Singapore plans charges against Megaspeed",
+    "description": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T16:13:19+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/singapore-plans-charges-against-megaspeed/l-intro-1798128726.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.techmeme.com/261224/p19#a261224p19",
@@ -667,7 +702,6 @@
     "title": "Fuzzy Dates, Crumbling Artifacts, and Turf Wars: Welcome to Archaeology",
     "description": "Science is never easy. But here's how archaeology takes things to the next level.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-24T12:30:13+00:00",
@@ -842,6 +876,7 @@
     "title": "Megaspeed faces its first criminal charges as Singapore sets a court date",
     "description": "Singapore is set to charge Megaspeed, the cloud company at the centre of the Nvidia chip scandal, on Monday, 28 December. It faces two charges over the handling of criminal proceeds, according to court records seen by CNA. Singapore has investigated Megaspeed and several other companies since February 2025. The finance ministry says that work",
     "categories": [
+      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-24T11:42:46+00:00",
@@ -2239,38 +2274,5 @@
     "pub_date": "2026-12-23T20:25:01+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/kaiser-permanente-hospital-san-jose-california.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
-    "title": "Apple says Epic’s document review fails to prove it withheld key records",
-    "description": "Apple has filed its response to Epic’s claims that a court-ordered review uncovered hundreds of improperly withheld documents. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T20:19:41+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
-    "title": "The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI",
-    "description": "Concerns about software tagging images as AI prompted Adobe to implement the kill switch in Photoshop and Lightroom.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T20:14:39+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/adobe-gen-ai-off-switch.jpeg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://mashable.com/life/airport-theory-tiktok-travel-trend-explained",
-    "title": "What is TikToks airport theory? Please dont try it this holiday season.",
-    "description": "Does airport theory actually work? Here's what to know about the viral TikTok travel trend ahead of the holidays.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T20:12:37+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/07iEpACSQe4PnJ9yoUAmtki/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
