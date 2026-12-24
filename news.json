@@ -1,5 +1,88 @@
 [
   {
+    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "title": "The night sky is not your server farm",
+    "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-24T12:00:00+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/super-micro-board-export-warnings-2024-nyt",
+    "title": "Super Micro’s board was warned over chip exports in 2024, NYT reports",
+    "description": "Super Micro’s board heard warnings from as early as 2024 that overseas sales might break US export controls, The New York Times reported on Thursday. They came from whistleblowers, compliance staff, and government investigators. The paper cited court records that had not been reported before. Charles Liang, the server maker’s chief executive, sits on that",
+    "categories": [
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-24T11:57:04+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/supermicro-blade-server-chassis-front-logo.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/science/space-exploration/these-are-small-spacecraft-in-their-own-right-nasa-previews-the-lunar-drones-it-will-use-to-explore-the-moons-south-pole",
+    "title": "NASA previews the lunar drones it will use to explore the Moon's South Pole",
+    "description": "NASA wants to send three exploratory drones to the lunar surface in 2028, and just gave us an early preview.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-24T11:55:47+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/RZ9pgkrUCZt2vKGBum2GrM-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/phones/samsungs-boxing-day-sale-is-already-live-get-gbp200-off-the-galaxy-s26-ultra-galaxy-z-fold-8-s90h-oled-r85h-micro-rgb-and-more",
+    "title": "Samsung's Boxing Day sale is already live — get £200 off the Galaxy S26 Ultra, Galaxy Z Fold 8, S90H OLED, R85H Micro RGB, and more",
+    "description": "There's no need to wait until the big day itself if you're looking for a bargain on premium tech with Samsung's Boxing Day sale.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T11:46:23+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/NrhHf9aMSrdiS7St685d7X-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/ps5/ps5-stock-updates-the-best-retailers-to-follow-and-links-to-check-over-the-christmas-period",
+    "title": "PS5 stock updates — the best retailers to follow and links to check over the Christmas period",
+    "description": "With consoles still hard to find, we've gathered up all of the best retailers to follow and links to check if you're trying to buy a PS5 or PS5 Pro over the Christmas period and into 2027.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-24T11:45:14+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/3orjjTvtbuHiitsfhxtmFa-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia",
+    "title": "Megaspeed faces its first criminal charges as Singapore sets a court date",
+    "description": "Singapore is set to charge Megaspeed, the cloud company at the centre of the Nvidia chip scandal, on Monday, 28 December. It faces two charges over the handling of criminal proceeds, according to court records seen by CNA. Singapore has investigated Megaspeed and several other companies since February 2025. The finance ministry says that work",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-24T11:42:46+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/ocean-financial-centre-singapore-green-wall.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/entertainment/the-legend-of-vox-machina-season-5-date-images",
+    "title": "The Legend of Vox Machina Season 5 announces date with epic first look images",
+    "description": "Critical Role's lauded adult animated series \"The Legend of Vox Machina\" has a streaming date with first look images.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T11:41:53+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/00aOCHUWyOIQ0a1yymnhRTZ/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/why-redeployment-should-come-before-ai-driven-job-cuts",
     "title": "Why redeployment should come before AI driven job cuts",
     "description": "How businesses can retain valuable experience as AI changes workforce needs.",
@@ -583,7 +666,6 @@
     "title": "Ecovacs Winbot W2S Pro Omni review: a clever robot that actually nails big window cleaning",
     "description": "If you have a large swathe of glass around the home, this autonomous window cleaner is an excellent alternative to a squeegee and a bucket of water",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-24T08:00:00+00:00",
@@ -595,7 +677,6 @@
     "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
     "description": "Abigail Tobias / Financial Times:\nDeutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level  —  Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-24T07:55:02+00:00",
@@ -2168,84 +2249,5 @@
     "pub_date": "2026-12-23T16:40:39+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/Domokos-icosahedron-monostable-free-movement-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261223/p25#a261223p25",
-    "title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
-    "description": "Buck Shlegeris / Redwood Research:\nMETR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment  —  Today, METR released their reports on the state of alignment and control at Anthropic. … It paints a picture that's …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T16:40:01+00:00",
-    "image_url": "http://www.techmeme.com/261223/i25.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns",
-    "title": "Cloudflare’s Autonomous WAF hunts AI-driven attacks across traffic",
-    "description": "Cloudflare has launched Autonomous WAF in closed beta for Enterprise customers. It checks a site’s traffic about every 10 minutes for campaigns spread across many requests, such as those run by AI agent tools like ARTEX, then alerts and suggests a blocking rule. It does not block traffic during the beta. Cloudflare reports early results",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-23T16:38:48+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/glowing-shield-flame-icon-coloured-data-streams.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261223/p24#a261223p24",
-    "title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
-    "description": "Jeremy Kahn / Fortune:\nMETR: Anthropic's AI agent “ensembles” use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect  —  Anthropic's AI models could possibly attempt to escape human control and the company's current systems cannot reliably detect …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T16:35:01+00:00",
-    "image_url": "http://www.techmeme.com/261223/i24.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/google-pixel-now-playing-music-discovery-update/",
-    "title": "Google Pixel’s Now Playing is finally getting its big music discovery upgrade",
-    "description": "A little over a week ago, we got an early look at a major upgrade headed to the Now Playing app on Google’s Pixel phones. Back then, the feature had to be manually enabled, but it seems Google has now started rolling it out to users. The latest version of the Now Playing app (2026.12.10.x)",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T16:29:34+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-pixel-now-playing-feature-lock-screen.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
-    "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a ‘Sophisticated’ Attack",
-    "description": "Apple’s latest update skips new features to fix a serious security bug and an iCloud Private Relay IP leak.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T16:28:29+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-02.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-23-bose-quietcomfort-earbuds-deal",
-    "title": "Snag a pair of Bose QuietComfort Earbuds that arrive before Christmas for 34% off",
-    "description": "As of Dec. 23, save 34% on a pair of Bose QuietComfort Earbuds at Amazon.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T16:27:25+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04GrBm9CPghJu4DLluqAjM0/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dating-trends-that-defined-2026",
-    "title": "7 trends that defined dating in 2026",
-    "description": "Mashable breaks down the top dating trends from this year.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T16:21:47+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04ar6nU64tjV4QKPzAbgGHK/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
