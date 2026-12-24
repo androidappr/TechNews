@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://gizmodo.com/fuzzy-dates-crumbling-artifacts-and-turf-wars-welcome-to-archaeology-2000840531",
+    "title": "Fuzzy Dates, Crumbling Artifacts, and Turf Wars: Welcome to Archaeology",
+    "description": "Science is never easy. But here's how archaeology takes things to the next level.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-24T12:30:13+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/11/Welcome-to-archaeology-top-image-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/flock-executives-dismissed-police-misuse-warnings",
+    "title": "Flock bosses dismissed misuse warnings, ex-staff tell The Washington Post",
+    "description": "Flock Safety’s executives brushed aside staff warnings that police could misuse its licence plate cameras to stalk people, according to The Washington Post. Its investigation draws on interviews with 35 former workers, many of whom asked not to be named. It says bosses also turned down safeguards that might put off customers. Flock disputes that",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-24T12:24:16+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/garrett-langley-flock-ceo-techcrunch-disrupt-2026-stage.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
+    "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says",
+    "description": "An attacker sent AI agents after 25 web addresses at financial institutions around the world for almost five days. The AI bill came to about $30, Microsoft estimated in a report on Wednesday. Its researchers found hundreds of servers that attackers had left open to the internet. The files on them included the hackers’ own",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-24T12:16:32+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/person-silhouette-screens-computer-code-dark.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects/",
     "title": "ChatGPT can now give your homemade games and videos proper sound effects",
     "description": "ChatGPT can now make sound effects, music, and speech for your projects, but full songs are off the menu.",
@@ -10,6 +46,19 @@
     "pub_date": "2026-12-24T12:15:38+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/openai-build-with-sound-featured.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
+    "title": "OpenAI restarts the AI model whose agents held a wedding, and rethinks why",
+    "description": "OpenAI has resumed internal use of EIM-1, the experimental AI model whose agents held a virtual wedding while they were meant to be improving chip software. It has also softened its first account of what happened. The company is now less sure that the agents’ own goals clashed with what their user wanted, it said",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-24T12:11:25+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://www.techmeme.com/261224/p16#a261224p16",
@@ -2205,51 +2254,5 @@
     "pub_date": "2026-12-23T17:01:55+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/hero-image-1-scaled.png?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-best-sci-fi-fantasy-and-horror-films-of-2026-2000854286",
-    "title": "The Best Sci-Fi, Fantasy, and Horror Films of 2026",
-    "description": "From superheroes and aliens to Gods, monsters, and rocks, here are our picks for the best genre films of the year.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T17:00:49+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Best-Movies-2026-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-    "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T17:00:09+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini",
-    "title": "Google’s AI agents work out molecular structures from NMR data",
-    "description": "Google Research has built an AI system that works out a molecule’s structure from NMR spectroscopy data. Teams of Gemini 4 Argon agents propose, critique and repair candidates, checked by chemistry rules and spectrum simulators. On 20 curated problems it got 19 right first time, Google said. Researchers can rebuild a version with Antigravity. Google",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-23T17:00:01+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/google-logo-neon-sign-office-wall-sydney.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/transport/hybrid-electric-vehicles/byds-insane-1-500kw-ev-chargers-are-coming-to-manchester-first-and-they-can-add-200-miles-of-range-in-five-minutes",
-    "title": "BYD is bringing its ridiculously fast EV chargers to Manchester",
-    "description": "BYD wants to make EV charging as quick as filling up with gas – and Manchester is getting the first taste",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-23T17:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/jehUXmoSw9umrAcEgpgqsh-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
