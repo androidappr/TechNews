@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techmeme.com/261225/p14#a261225p14",
+    "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+    "description": "Fang Wu / @wufang40615703:\nA researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns  —  A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns,...",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T22:40:00+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
     "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
     "description": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip.\n\n\n\n more…",
@@ -2258,16 +2269,5 @@
     "pub_date": "2026-12-24T15:33:50+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/instacart-logo-smartphone-wooden-table.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/too-many-kids-in-this-california-suburb-have-gotten-a-rare-bone-cancer-no-one-knows-why-2000856364",
-    "title": "Too Many Kids in This California Suburb Have Gotten a Rare Bone Cancer. No One Knows Why",
-    "description": "The California Department of Public Health has concluded that a cluster of Ewing sarcoma is affecting children and teens in Ladera Ranch.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-24T15:30:52+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Ladera-Ranch-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
