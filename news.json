@@ -1,5 +1,42 @@
 [
   {
+    "link": "https://thenextweb.com/news/openai-retail-spaces-hardware-job-listings",
+    "title": "OpenAI plans its own retail spaces for its devices, job listings show",
+    "description": "OpenAI plans to sell its hardware in retail spaces of its own, as well as through other retailers, two of its job listings show. Customers would try a device there, buy it, and get support for it. The company is offering $381,000 to $423,000 a year, plus equity, for a Channel Lead in San Francisco",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-25T17:28:54+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/sam-altman-keynote-openai-devday-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261225/p11#a261225p11",
+    "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+    "description": "Financial Times:\nChina's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years  —  China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way into hundreds of millions …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T17:25:01+00:00",
+    "image_url": "http://www.techmeme.com/261225/i11.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+    "title": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed",
+    "description": "Open-source developers have fixed 21,337 problems that Anthropic’s AI found in their code over two months. The free tool, OSS Scanner, has sent 85,077 reports since October, and 594 projects have signed up. About three in four of those reports have no public fix yet. Anthropic published the first results on Tuesday, with figures up",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-25T17:10:52+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/php2shell-dual-monitors-php-code-mac-studio-desk.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-mogs-bad-thing",
     "title": "How to watch Mog’s Bad Thing for FREE - stream the animated special from anywhere",
     "description": "Judith Kerr's beloved tale comes to life in hand-drawn animation for Christmas. Here's how to watch Mog's Bad Thing online and for FREE.",
@@ -612,7 +649,6 @@
     "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
     "description": "Reuters:\nKorea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people  —  South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-25T11:20:03+00:00",
@@ -2227,38 +2263,5 @@
     "pub_date": "2026-12-24T12:53:40+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/iphone-17-black.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/movies/spotify-is-down-on-christmas-eve/",
-    "title": "Spotify is down ahead of Christmas Eve as thousands report playback and search errors",
-    "description": "Spotify is down on the Christmas eve, making this the second time in December alone.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-24T12:50:59+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/Spotify-on-iPhone.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched",
-    "title": "Amazon dropped its OpenAI film after Jassy watched it, WSJ reports",
-    "description": "Amazon chief executive Andy Jassy watched Artificial, the company’s $45m film about OpenAI, and talked to his studio chief about getting rid of it, The Wall Street Journal reported. Studio chief Mike Hopkins then told the filmmakers that Amazon would not release it. TNW reported in June that Amazon had dropped the nearly finished film.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-24T12:48:59+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/andy-jassy-stage-checked-blazer-jeans-notes.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/touchscreen-macbook-pro-struggling-to-sell/",
-    "title": "Apple’s pricey touchscreen MacBook Pro could be struggling to win over buyers",
-    "description": "Apple launched its highly anticipated MacBook Pro with a touch-sensitive OLED screen back in October. But it appears that the new machines haven’t quite been a sales success so far. According to a report by ZDNet Korea, sales of the OLED MacBook Pro, which went on sale early last month carrying a starting price of",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-24T12:47:44+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/DT-2026-11-01T215843.837.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
