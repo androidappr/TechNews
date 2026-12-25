@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+    "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
+    "description": "Japan’s Cabinet approved a five-year plan on Friday that expects about ¥160tn ($990bn) of investment in chips, AI, robots, and other key industries. Most of that money has to come from companies. The government counts on spending about ¥27tn of its own on those industries so far. Chips account for about a quarter of the",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-25T16:54:49+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/industrial-robot-arms-orange-assembly-line-factory.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+    "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+    "description": "OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T16:54:36+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/045Whs0l2tWG79EzpBIomjB/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://www.techradar.com/audio/turntables/the-15-albums-of-2026-you-need-to-own-on-vinyl",
     "title": "15 albums released in 2026 you need to own on vinyl, picked by TechRadar",
     "description": "Got a turntable for Christmas? That's great! Now furnish it with the finest albums of 2026",
@@ -370,7 +394,6 @@
     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail.",
     "categories": [
-      "Breaking News",
       "Social & Media"
     ],
     "pub_date": "2026-12-25T13:00:00+00:00",
@@ -393,7 +416,6 @@
     "title": "The 12 worst tech ‘innovations’ of 2026, from pervert glasses to AI toys and spy TVs",
     "description": "2026 was a bumper year for dodgy tech products — here are 12 of the worst examples, as voted for by you.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-25T13:00:00+00:00",
@@ -626,7 +648,6 @@
     "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
     "description": "Joshua McElwee / Reuters:\nPope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power”  —  Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday and decried economic interests …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-25T10:55:01+00:00",
@@ -689,17 +710,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
-    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
     "title": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
     "description": "Ocarina of Time proved there's still a need for classic 3D Legend of Zelda, and Onimusha: Way of the Sword proved Capcom should return to the series",
@@ -708,6 +718,17 @@
     ],
     "pub_date": "2026-12-25T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
+    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
+    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2243,27 +2264,5 @@
     "pub_date": "2026-12-24T12:32:38+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-01.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://mashable.com/life/ocean-spray-threads-santa-spicy-post",
-    "title": "Threads is freaking out over Ocean Spray posting…cranberry Santa smut?",
-    "description": "On Christmas Eve, American cranberry juice company Ocean Spray is freaking out Threads with a spicy seasonal post.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-24T12:32:03+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/034DgmzcMzRmsLKTADZTfDt/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/fuzzy-dates-crumbling-artifacts-and-turf-wars-welcome-to-archaeology-2000840531",
-    "title": "Fuzzy Dates, Crumbling Artifacts, and Turf Wars: Welcome to Archaeology",
-    "description": "Science is never easy. But here's how archaeology takes things to the next level.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-24T12:30:13+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/11/Welcome-to-archaeology-top-image-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
