@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/",
+    "title": "‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford",
+    "description": "As the series passes the halfway mark for its final season, what would an ideal future look like for Uncle Clifford?",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T23:00:14+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/pvalley-season-3-unc-clifford-lil-murda.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261225/p14#a261225p14",
     "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
     "description": "Fang Wu / @wufang40615703:\nA researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns  —  A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns,...",
@@ -219,8 +230,7 @@
     "title": "METR’s AI risk warning is about Anthropic, not the industry, Sacks says",
     "description": "David Sacks, who co-chairs a White House science council, says an AI risk warning from a METR researcher should name Anthropic, not the whole industry. He was answering Ajeya Cotra, who led the writing of METR’s report on how Anthropic’s models behave. The debate began with Cotra’s post on X on Tuesday, the day the",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-25T19:14:22+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/david-sacks-speaking-white-house-east-room-2025.avif",
@@ -231,8 +241,7 @@
     "title": "Netflix quietly removed a widely mocked AI scene from David Fincher’s new film",
     "description": "Netflix quietly cut the AI scene from Devid Fincher movie, but it still feels weird with ghosts driving horse cart.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-25T19:10:17+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2023/08/David_Fincher_-_The_Social_Network_-_2010_New_York_Film_Festival.jpg?resize=440%2C292&ssl=1",
@@ -462,17 +471,6 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
-    "link": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-mogs-bad-thing",
-    "title": "How to watch Mog’s Bad Thing for FREE - stream the animated special from anywhere",
-    "description": "Judith Kerr's beloved tale comes to life in hand-drawn animation for Christmas. Here's how to watch Mog's Bad Thing online and for FREE.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T17:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Esyywc5RqHgzTLbHB7dwCH-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/televisions/blu-ray/6-new-4k-blu-rays-from-december-2026-to-add-to-your-collection-including-spider-mans-latest-solo-outing-and-a-david-lynch-noir",
     "title": "6 new 4K Blu-rays from December 2026 to add to your collection",
     "description": "December has been another top-notch month for 4K Blu-ray and I've tested 6 of the best",
@@ -481,6 +479,17 @@
     ],
     "pub_date": "2026-12-25T17:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/5d2QvjAa9hMSfeXwsH5b3G-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-mogs-bad-thing",
+    "title": "How to watch Mog’s Bad Thing for FREE - stream the animated special from anywhere",
+    "description": "Judith Kerr's beloved tale comes to life in hand-drawn animation for Christmas. Here's how to watch Mog's Bad Thing online and for FREE.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T17:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Esyywc5RqHgzTLbHB7dwCH-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2257,16 +2266,5 @@
     "pub_date": "2026-12-24T15:40:17+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/doordash-instacart-deal-second-request-antitrust-review",
-    "title": "US opens deeper antitrust review of DoorDash’s $17bn Instacart deal",
-    "description": "The US Justice Department has opened a deeper antitrust review of DoorDash’s $17bn Instacart deal. DoorDash told Bloomberg on Tuesday that it had received a “second request”, a formal demand for more information about a merger. The step could add several months to the process, Leah Nylen and Natalie Lung reported. It is not a",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-24T15:33:50+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/instacart-logo-smartphone-wooden-table.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
