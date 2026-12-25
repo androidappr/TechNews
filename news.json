@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://thenextweb.com/news/ubuntu-anacron-backdoor-google-debian-linux",
+    "title": "Google finds a year-old backdoor that shipped with Ubuntu 26.10",
+    "description": "Google’s security team has found a backdoor that sat for a year in a small Linux tool, and that shipped with the desktop edition of Ubuntu 26.10. It could give an attacker who already has a foothold on a computer full control of it. Ubuntu released a fix on Friday. The tool is anacron, which",
+    "categories": [
+      "AI & Machine Learning",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-25T15:58:56+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/laptop-code-editor-fairy-lights-desk-night.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+    "title": "Cyberattacks force 34 Bangladeshi banks to cut online services",
+    "description": "At least 34 banks in Bangladesh have suspended or limited online banking since Sunday, after a wave of cyberattacks on the country’s lenders. The central bank’s first assessment is that the attacks were coordinated, used AI, and came from inside the country, The Daily Star reported. Some services are back. Full digital banking will return",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-25T15:49:23+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/united-commercial-bank-atm-booth-dhaka.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+    "title": "Common reasons your iPhone battery can drain while charging",
+    "description": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-25T15:45:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages",
     "title": "Put people before machines, King Charles and Pope Leo say at Christmas",
     "description": "King Charles and Pope Leo both used Christmas Day to speak about the risks of new technology. The pope named artificial intelligence in his homily. The King did not, but a palace aide linked his words to AI. The King’s broadcast aired at 15:00 GMT, hours after the pope’s morning Mass in St Peter’s Basilica.",
@@ -404,7 +439,6 @@
     "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups",
       "Gadgets & Hardware",
       "Government & Policy"
@@ -418,7 +452,6 @@
     "title": "Volkswagen is the canary in China’s automotive coal mine",
     "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and",
     "categories": [
-      "Breaking News",
       "Government & Policy"
     ],
     "pub_date": "2026-12-25T12:00:00+00:00",
@@ -463,7 +496,6 @@
     "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
     "description": "Aaron Mok / Inc:\nAI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers  —  Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-25T11:50:00+00:00",
@@ -605,17 +637,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
-    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
     "title": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
     "description": "Ocarina of Time proved there's still a need for classic 3D Legend of Zelda, and Onimusha: Way of the Sword proved Capcom should return to the series",
@@ -624,6 +645,17 @@
     ],
     "pub_date": "2026-12-25T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
+    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
+    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2229,39 +2261,5 @@
     "pub_date": "2026-12-24T12:11:25+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261224/p16#a261224p16",
-    "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
-    "description": "Toby Sterling / Reuters:\nA Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines  —  A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-24T12:05:06+00:00",
-    "image_url": "http://www.techmeme.com/261224/i16.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill",
-    "title": "US and China extend their trade truce to July as the chip fight goes on",
-    "description": "The US and China have extended their trade truce by six months, to 10 July 2027. The deal caps tariffs and keeps Chinese rare earths flowing to the US, but it does not settle their fight over AI chips. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it on Wednesday, CNBC reported. China’s",
-    "categories": [
-      "Breaking News",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-24T12:04:09+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/trump-xi-jinping-kylin-villa-shenzhen-doorway.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/computer-gaming-accessories/will-the-ps6-have-a-controller-with-negative-latency-a-sony-patent-suggests-it-could-thanks-to-ai-and-magnets",
-    "title": "Will the PS6 have a controller with ‘negative latency’? A Sony patent suggests it could, thanks to AI and magnets",
-    "description": "Sony’s bright idea to reduce controller latency involves AI and… magnets.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-24T12:01:49+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/w9PGabWuvVWFw4rjaaf9Gd-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
