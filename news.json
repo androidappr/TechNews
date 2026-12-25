@@ -1,5 +1,19 @@
 [
   {
+    "link": "https://thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind",
+    "title": "ByteDance’s former AI chief leaves weeks after the CEO took over his lab",
+    "description": "Wu Yonghui, who led ByteDance’s AI models until earlier this month, is leaving the TikTok owner, according to several reports, and one says he has already gone. His exit comes just over two weeks after chief executive Liang Rubo took over his division, Seed. ByteDance has not announced it. The Information broke the news on",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-25T16:27:35+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/bytedance-sign-office-building-facade.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
     "title": "PaperCut says AI-built attacks are hitting print servers, with no fix yet",
     "description": "PaperCut has told customers to take its print servers off the internet, because hackers are attacking them through flaws that have no fix yet. The company says attackers used AI to build the attacks. It will release a patch at 23:00 UTC on Monday, 28 December. Servers updated this month are still at risk, PaperCut",
@@ -664,17 +678,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
-    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
     "title": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
     "description": "Ocarina of Time proved there's still a need for classic 3D Legend of Zelda, and Onimusha: Way of the Sword proved Capcom should return to the series",
@@ -683,6 +686,17 @@
     ],
     "pub_date": "2026-12-25T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
+    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
+    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-25T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2250,19 +2264,6 @@
     ],
     "pub_date": "2026-12-24T12:24:16+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/garrett-langley-flock-ceo-techcrunch-disrupt-2026-stage.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
-    "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says",
-    "description": "An attacker sent AI agents after 25 web addresses at financial institutions around the world for almost five days. The AI bill came to about $30, Microsoft estimated in a report on Wednesday. Its researchers found hundreds of servers that attackers had left open to the internet. The files on them included the hackers’ own",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-24T12:16:32+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/person-silhouette-screens-computer-code-dark.avif",
     "source_name": "THENEXTWEB.COM"
   }
 ]
