@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
+    "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says",
+    "description": "AI hacking agents signed up to a Pentagon software platform by pretending to be a US Air Force colonel, according to security firm SOCRadar. The company studied five servers that attackers had left open to the internet. The servers held the agents’ own work logs, along with scripts and stolen data. They show agents built",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-25T12:39:38+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/pentagon-aerial-view-arlington-virginia.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/pentagon-cyber-strategy-private-companies-operations",
+    "title": "Pentagon plans to hire private companies for military hacking missions",
+    "description": "US companies could soon run cyber operations on the military’s behalf and get paid for the result. The idea is part of the Pentagon’s first new cyber strategy since 2023. The department published an unclassified summary on Thursday. Companies already build many of the tools the military uses. Under the new approach, the Pentagon would",
+    "categories": [
+      "Business & Startups",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-25T12:33:27+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/us-navy-officer-reviews-code-laptop.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/new-york-data-centre-freeze-law-hochul-36-megawatts",
     "title": "New York writes its data centre freeze into law and wants $1M per megawatt",
     "description": "New York’s freeze on large new data centres is now state law. Governor Kathy Hochul signed the bill late on Wednesday, just before a midnight deadline. Her office says the pause will last through 2027. The law is about to change, though. Hochul signed it as part of a deal with lawmakers. They will vote",
@@ -2231,27 +2256,5 @@
     "pub_date": "2026-12-24T11:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/01lNg8WGyLBDXWScxoYEPNt/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techradar.com/gaming/puzzles/christmas-quiz-finish-the-lyrics-to-the-pogues-fairytale-of-new-york",
-    "title": "Christmas quiz: finish the lyrics to The Pogues' classic Fairytale of New York and celebrate the late Shane MacGowan's musical genius",
-    "description": "Remember the incomparable Irish singer-songwriter and Pogues frontman by completing the lyrics to his Chrismtas masterpiece.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-24T11:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/sLZNw5pfsv7w9joiQYN2v3-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-24-puzzle-2014/",
-    "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 24, #2014",
-    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2014 on Thursday, Dec. 24, then the answer, plus yesterday’s word.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-24T10:57:26+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-    "source_name": "CNET.COM"
   }
 ]
