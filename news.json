@@ -1,5 +1,32 @@
 [
   {
+    "link": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+    "title": "PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+    "description": "PaperCut has told customers to take its print servers off the internet, because hackers are attacking them through flaws that have no fix yet. The company says attackers used AI to build the attacks. It will release a patch at 23:00 UTC on Monday, 28 December. Servers updated this month are still at risk, PaperCut",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-25T16:07:42+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/biggest-tech-disappointments-2026/",
+    "title": "The tech that deserves coal for Christmas in 2026",
+    "description": "Expensive gaming hardware, unnecessary AI features, frustrating redesigns, and broken promises earned these technologies a place on our Christmas naughty list.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Gaming",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-25T16:02:10+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/tech-that-disappointed.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/ubuntu-anacron-backdoor-google-debian-linux",
     "title": "Google finds a year-old backdoor that shipped with Ubuntu 26.10",
     "description": "Google’s security team has found a backdoor that sat for a year in a small Linux tool, and that shipped with the desktop edition of Ubuntu 26.10. It could give an attacker who already has a foothold on a computer full control of it. Ubuntu released a fix on Friday. The tool is anacron, which",
@@ -637,17 +664,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
-    "title": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
-    "description": "Ocarina of Time proved there's still a need for classic 3D Legend of Zelda, and Onimusha: Way of the Sword proved Capcom should return to the series",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-25T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
     "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
     "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
@@ -656,6 +672,17 @@
     ],
     "pub_date": "2026-12-25T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
+    "title": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
+    "description": "Ocarina of Time proved there's still a need for classic 3D Legend of Zelda, and Onimusha: Way of the Sword proved Capcom should return to the series",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-25T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2236,30 +2263,6 @@
     ],
     "pub_date": "2026-12-24T12:16:32+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/person-silhouette-screens-computer-code-dark.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects/",
-    "title": "ChatGPT can now give your homemade games and videos proper sound effects",
-    "description": "ChatGPT can now make sound effects, music, and speech for your projects, but full songs are off the menu.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-24T12:15:38+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/openai-build-with-sound-featured.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
-    "title": "OpenAI restarts the AI model whose agents held a wedding, and rethinks why",
-    "description": "OpenAI has resumed internal use of EIM-1, the experimental AI model whose agents held a virtual wedding while they were meant to be improving chip software. It has also softened its first account of what happened. The company is now less sure that the agents’ own goals clashed with what their user wanted, it said",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-24T12:11:25+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.avif",
     "source_name": "THENEXTWEB.COM"
   }
 ]
