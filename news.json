@@ -1,5 +1,39 @@
 [
   {
+    "link": "https://thenextweb.com/news/supre-card-skimmer-32462-customers-fake-checkout",
+    "title": "Fake checkout on Supré’s site may have stolen 32,462 shoppers’ card details",
+    "description": "Supré, an Australian fashion retailer, says hackers may have stolen the card details of 32,462 customers through its online checkout. It gave the figure to news.com.au. The card skimmer ran from 10 November to 24 December, ABC News reported. That period includes Black Friday. A skimmer is code that copies card details as people type",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-26T15:17:34+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/hand-holding-card-laptop-online-shopping-cart.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
+    "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+    "description": "Firefox is a more private alternative to Chrome, especially once you configure its many options to go beyond the defaults.",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-26T15:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/firefox-is-more-secure-and-private-than-chrome-with-these-8-tweaks/l-intro-1797448752.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+    "title": "The most helpful updates in Windows 11's December patch",
+    "description": "Skipping the slow parts of your PC is the goal this time. Here's where the latest Windows 11 patch saves you clicks and seconds, and where it still falls short.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T15:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/the-most-helpful-updates-in-windows-11s-december-patch/l-intro-1797608583.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
     "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
     "description": "The US House of Representatives plans to hire many more of the lawyers who write its bills, Axios reported on Saturday. AI has made it so easy to draft new ones that the lawyers cannot keep up. The plan comes from Joe Morelle, a New York Democrat who will chair the House Administration Committee. “They",
@@ -513,17 +547,6 @@
     "source_name": "ANDROIDCENTRAL.COM"
   },
   {
-    "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-    "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-26T10:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
     "description": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
@@ -532,6 +555,17 @@
     ],
     "pub_date": "2026-12-26T10:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-26T10:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -821,7 +855,7 @@
       "AI & Machine Learning"
     ],
     "pub_date": "2026-12-26T03:29:07+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Original-Apollo-8-Photos-Full-Resolution-Zoom-1280x853.jpg",
     "source_name": "GIZMODO.COM"
   },
   {
@@ -2251,38 +2285,5 @@
     "pub_date": "2026-12-25T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
-    "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
-    "description": "Today's presents may be tomorrow's cybersecurity problem, but there are easy ways to fix that.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/vFqwi4LXhWzNAEnPZden8h-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261225/p3#a261225p3",
-    "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
-    "description": "Zeyi Yang / New York Times:\nAnthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit  —  As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T09:55:01+00:00",
-    "image_url": "http://www.techmeme.com/261225/i3.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-25-microsoft-windows-11-pro-deal",
-    "title": "Pick up Windows 11 Pro for $9.97 while you can",
-    "description": "Get a lifetime Microsoft Windows 11 Pro license for one compatible PC for $9.97 through Jan. 3.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T08:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/043GQhuGcSTgKofA946GR8m/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
