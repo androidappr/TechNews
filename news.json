@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
+    "title": "Iberia breach exposes passenger data through its lost-luggage system",
+    "description": "Spanish airline Iberia has told customers that someone broke into its lost-luggage system, and that their personal data may have leaked, EFE reported on Friday. The data includes names, phone numbers, flight details, and the addresses where passengers wanted their bags delivered. Company sources told EFE that the Iberia data breach affected a “very limited”",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-26T17:08:59+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/iberia-airbus-a321xlr-climbing-after-takeoff.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+    "title": "Protect your phone's SIM card in only a few simple steps",
+    "description": "Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T17:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/protect-your-phones-sim-card-in-only-a-few-simple-steps/l-intro-1797444528.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/geekoms-geekbook-x16-pro-ai-laptop-is-a-lightweight-productivity-powerhouse-with-a-12-core-amd-processor-and-you-can-save-8-percent-with-our-exclusive-code",
     "title": "Save $136 on the lightweight GeekBook X16 Pro AI laptop by using our exclusive code",
     "description": "Looking for a powerful laptop that won't weigh you down? Geekom's GeekBook X16 Pro AI laptop is now $136 cheaper with our exclusive code.",
@@ -21,6 +44,18 @@
     "pub_date": "2026-12-26T17:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/rn7XK7mXxoQKN9iuRcC3wZ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+    "title": "Iran threatens US AI investments in the Middle East if strikes resume",
+    "description": "Iran has threatened to turn US AI investments in the Middle East “into ashes” if air strikes on the country resume, Al Jazeera reported. Hossein Mohebbi, spokesman for the Islamic Revolutionary Guard Corps (IRGC), gave the warning on Friday. Mohebbi did not name any sites on Friday. US President Donald Trump says he is in",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-26T16:56:38+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/abu-dhabi-night-city-lights-from-space-station.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
@@ -2254,43 +2289,5 @@
     "pub_date": "2026-12-25T12:12:29+00:00",
     "image_url": "https://media.thenextweb.com/2026/10/masayoshi-son-softbank-headquarters-gold-screen.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china",
-    "title": "Trump says he will sign the AI chip bill he warned could start a trade war",
-    "description": "Donald Trump has ended days of doubt over the US chip export bill. He told NBC News by phone on Thursday that he will sign it “soon”, but he did not give a date. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News.",
-    "categories": [
-      "Breaking News",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-25T12:02:41+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/trump-waves-air-force-one-stairs-china-visit-2026.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430",
-    "title": "This Year’s Horror Success Means So Much More",
-    "description": "Yes, it's great for horror that 'Obsession' and 'Backrooms' crushed, but there's another larger win there too.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T12:00:19+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Backrooms-year-in-review-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Gadgets & Hardware",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-25T12:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
