@@ -1,5 +1,85 @@
 [
   {
+    "link": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/",
+    "title": "6 apps we wish we could use with Android Auto",
+    "description": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T18:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/6-apps-we-wish-we-could-use-with-android-auto/l-intro-1797441062.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
+    "title": "Canadian telecom Rogers warns of its second customer data breach this year",
+    "description": "Canadian telecoms company Rogers has warned some internet and TV customers that someone broke into an internal system. The Rogers data breach may have exposed their names, addresses, email addresses, phone numbers, and account numbers. Rogers staff use the system to serve customers in Ontario, New Brunswick, and Newfoundland and Labrador. The company has called",
+    "categories": [
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-26T18:12:15+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/rogers-fido-store-courtice-ontario.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261226/p8#a261226p8",
+    "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+    "description": "Cristina Criddle / Financial Times:\nSmall businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated  —  Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T18:01:17+00:00",
+    "image_url": "http://www.techmeme.com/261226/i8.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/",
+    "title": "Some of our favorite gadgets serve an extra purpose in winter",
+    "description": "Wear over-ear headphones and break out your styluses this holiday season.",
+    "categories": [
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-26T18:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/some-of-our-favorite-gadgets-serve-an-extra-purpose-in-winter/l-intro-1797367871.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.techradar.com/tablets/ipad/just-got-a-new-ipad-here-are-5-things-to-do-first-to-make-it-even-better",
+    "title": "Just got a new iPad? Here are 5 things to do first",
+    "description": "I've highlighted five iPadOS settings and features to tweak on your new iPad.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/2cagNsgJxjnw6Xz5KeHGcN-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/football/newcastle-vs-man-city-free-premier-league-2026-27",
+    "title": "How to watch Newcastle vs Man City: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+    "description": "How you can watch Newcastle vs Man City in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Dttb33Zzre9Zs9wvt6yTnX-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+    "title": "Nature’s website is down as publisher probes a cybersecurity incident",
+    "description": "The website of Nature, one of the world’s best-known science journals, has been offline since 24 December. Its publisher, Springer Nature, is investigating a cybersecurity incident. It has not said when the site will return. The company shut down some of its systems itself for security reasons, Springer Nature said in a LinkedIn statement on",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-26T17:58:27+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/springer-nature-sign-london-book-fair.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
     "title": "Blackboard goes offline worldwide over a security incident",
     "description": "Universities in several countries lost access to Blackboard on Saturday, after the company switched off its own learning platform. It is investigating a security incident. It has not said what happened, or whether anyone reached student data. The outage is a precaution, Blackboard wrote on its status page at 09:47 UTC on Saturday. At 16:59",
@@ -433,17 +513,6 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
-    "title": "Why your USB ports stop working after your PC wakes from sleep",
-    "description": "If the USB accessories you plugged into your PC suddenly aren't working after a sleep session, it may be the fault of one of Windows' USB power quirks.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-26T15:00:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/why-your-usb-ports-stop-working-after-your-pc-wakes-from-sleep/l-intro-1797605259.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
     "link": "https://www.techradar.com/home/air-fryers/so-you-got-an-air-fryer-for-christmas-here-are-10-things-you-need-to-cook-now-2026",
     "title": "So you got an air fryer for Christmas — here are 10 things you need to cook now",
     "description": "From quick snacks to tasty mains, here's what you should cook up first in your new air fryer.",
@@ -453,6 +522,17 @@
     "pub_date": "2026-12-26T15:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/vFTKCDatkgk5wxGEu49H6n-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
+    "title": "Why your USB ports stop working after your PC wakes from sleep",
+    "description": "If the USB accessories you plugged into your PC suddenly aren't working after a sleep session, it may be the fault of one of Windows' USB power quirks.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T15:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/why-your-usb-ports-stop-working-after-your-pc-wakes-from-sleep/l-intro-1797605259.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
@@ -744,17 +824,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/entertainment/football/everton-vs-sunderland-free-premier-league-2026-27",
-    "title": "How to watch Everton vs Sunderland: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-    "description": "How you can watch Everton vs Sunderland in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-26T13:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/RLKNpdWSon5A9t5DAyyNXf-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techmeme.com/261226/p6#a261226p6",
     "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
     "description": "Parmy Olson / Bloomberg:\nAn interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more  —  For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
@@ -888,17 +957,6 @@
     "source_name": "ANDROIDCENTRAL.COM"
   },
   {
-    "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-    "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-26T10:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
     "description": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
@@ -907,6 +965,17 @@
     ],
     "pub_date": "2026-12-26T10:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-26T10:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2215,73 +2284,5 @@
     "pub_date": "2026-12-25T13:15:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/5-ways-apples-accessibility-features-have-updated-with-ios-27/l-intro-1797282668.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning",
-    "title": "Canadians stock up on cash over cyberattack risk, and some branches run out",
-    "description": "Canadians are withdrawing more cash than usual after the government told them to prepare for cyberattacks, and some bank branches have run short. The Bank of Canada says it is meeting the extra demand. “While we are seeing an increase in demand for bank notes from financial institutions over and above regular holiday demand, the",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-25T13:09:44+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/atm-sign-lit-at-night-dark-street.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261225/p7#a261225p7",
-    "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
-    "description": "The Information:\nSources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work  —  Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T13:05:01+00:00",
-    "image_url": "http://www.techmeme.com/261225/i7.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
-    "title": "South Korea blames a suspected AI hack for leaking 860,000 travelers’ customs data",
-    "description": "South Korean Customs got hacked and 860,000 customers' data is out, and they are blaming AI for this.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-25T13:02:20+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/03/AdobeStock_1792204484-scaled.jpeg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
-    "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
-    "description": "A suspected AI-powered hack of South Korea’s customs website may have exposed the personal data of about 860,000 travellers, the Korea Customs Service said on Friday. The agency told the public three days after it found the breach. It has not named any suspects or explained why it thinks AI was used, Reuters reported. The",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-25T13:01:45+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/server-racks-network-cables-green-lights-dark.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214",
-    "title": "2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)",
-    "description": "At this point, crypto prices are the least of the industry’s worries.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T13:00:43+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/crypo-year-in-review-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.cnet.com/home/kitchen-and-household/how-to-adapt-any-recipe-for-the-air-fryer/",
-    "title": "A Foolproof Formula for Air Frying Almost Anything",
-    "description": "Most oven recipes will work for your air fryer once you adjust the temperature and cooking time.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T13:00:21+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/fbbd2748-a52b-41f2-ba05-79adb61f02f5.jpg",
-    "source_name": "CNET.COM"
   }
 ]
