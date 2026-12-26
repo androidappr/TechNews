@@ -1,5 +1,18 @@
 [
   {
+    "link": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+    "title": "US hospital group Orlando Health believes it has contained an AI attack",
+    "description": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days, it said in an update on Saturday. The group blames ARTEX, an AI hacking tool. “Based on our investigation to date, we believe the incident is contained,” Orlando Health wrote. Its systems are not all back yet. Consultants",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-26T16:07:31+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/orlando-health-bayfront-hospital-west-entrance-florida.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/avengers-secret-wars-has-a-little-holiday-tease-for-you-2000856721",
     "title": "‘Avengers: Secret Wars’ Has a Little Holiday Tease For You",
     "description": "Doom's making a list and checking it twice, but how many of these folks will make the cut for 'Avengers: Secret Wars'?",
@@ -21,6 +34,19 @@
     "pub_date": "2026-12-26T16:00:00+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+    "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+    "description": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-26T16:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/using-chatgpt-in-carplay-is-great-but-there-are-some-limitations/l-intro-1797518154.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.techradar.com/audio/portable-media-players/the-iconic-stylophone-is-back-and-its-been-hit-with-a-shrink-ray-its-still-more-toy-less-serious-musical-instrument-but-so-was-the-original-and-that-never-stopped-bowie",
@@ -506,17 +532,6 @@
     "source_name": "THEVERGE.COM"
   },
   {
-    "link": "https://www.techradar.com/audio/earbuds-airpods/2026s-biggest-audio-win-was-open-earbuds-finally-sounding-good",
-    "title": "2026 has been great for open earbuds, but here's how 2027 could be even better",
-    "description": "Open earbuds have been getting better and better sonically, and in 2027, I'm hoping they finally become good for features too",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-26T13:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/nfjRDWqTMF7UujNgnyuyo5-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/entertainment/football/everton-vs-sunderland-free-premier-league-2026-27",
     "title": "How to watch Everton vs Sunderland: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
     "description": "How you can watch Everton vs Sunderland in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
@@ -525,6 +540,17 @@
     ],
     "pub_date": "2026-12-26T13:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/RLKNpdWSon5A9t5DAyyNXf-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/audio/earbuds-airpods/2026s-biggest-audio-win-was-open-earbuds-finally-sounding-good",
+    "title": "2026 has been great for open earbuds, but here's how 2027 could be even better",
+    "description": "Open earbuds have been getting better and better sonically, and in 2027, I'm hoping they finally become good for features too",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T13:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/nfjRDWqTMF7UujNgnyuyo5-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -556,7 +582,6 @@
     "title": "How to watch Spurs vs Bournemouth: Free streams & TV channels for Premier League 2026/27 Boxing Day match",
     "description": "All the ways to watch Spurs vs Bournemouth live streams from anywhere in the Premier League 2026/27 for a Boxing Day clash at the Tottenham Hotspur Stadium.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-26T12:15:00+00:00",
@@ -732,6 +757,17 @@
     "source_name": "CNET.COM"
   },
   {
+    "link": "https://www.wired.com/story/att-vs-tmobile/",
+    "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+    "description": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-26T10:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
     "title": "You’ll Need to Update Your Phone More Often Now",
     "description": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
@@ -742,17 +778,6 @@
     ],
     "pub_date": "2026-12-26T10:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/att-vs-tmobile/",
-    "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-    "description": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-26T10:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -767,14 +792,14 @@
     "source_name": "GIZMODO.COM"
   },
   {
-    "link": "https://www.techradar.com/gaming/gaming-industry/i-never-thought-id-see-ikea-in-skyrim-or-estate-agents-in-world-of-warcraft-but-here-we-are-6-wonderfully-weird-gaming-crossovers-from-2026",
-    "title": "I never thought I'd see IKEA in Skyrim or estate agents in World of Warcraft, but here we are – 6 wonderfully weird gaming crossovers from 2026",
-    "description": "Even Fortnite would struggle to explain these 6 bizarre gaming crossovers from 2026.",
+    "link": "https://www.techradar.com/vpn/vpn-services/nordvpn-spent-2026-taking-on-bitdefender-norton-and-expressvpn-with-post-quantum-encryption-and-scam-blockers-so-why-are-renewal-bills-and-lawsuits-still-a-problem",
+    "title": "NordVPN spent 2026 taking on Bitdefender, Norton, and ExpressVPN with post-quantum encryption and scam blockers, so why are renewal bills and lawsuits still a problem?",
+    "description": "NordVPN expanded far beyond a standard VPN in 2026 with next-gen antivirus and default post-quantum encryption plans, but steep renewal hikes and feature gaps still test its all-in-one pitch heading into 2027.",
     "categories": [
-      "Gaming"
+      "Tech News"
     ],
     "pub_date": "2026-12-26T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/xdQ7BKrziBrGeTNotAFKqH-1920-80.jpg",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/BKMEyLDxYRs8d9ASpx65R6-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -800,14 +825,14 @@
     "source_name": "MASHABLE.COM"
   },
   {
-    "link": "https://www.techradar.com/vpn/vpn-services/nordvpn-spent-2026-taking-on-bitdefender-norton-and-expressvpn-with-post-quantum-encryption-and-scam-blockers-so-why-are-renewal-bills-and-lawsuits-still-a-problem",
-    "title": "NordVPN spent 2026 taking on Bitdefender, Norton, and ExpressVPN with post-quantum encryption and scam blockers, so why are renewal bills and lawsuits still a problem?",
-    "description": "NordVPN expanded far beyond a standard VPN in 2026 with next-gen antivirus and default post-quantum encryption plans, but steep renewal hikes and feature gaps still test its all-in-one pitch heading into 2027.",
+    "link": "https://www.techradar.com/gaming/gaming-industry/i-never-thought-id-see-ikea-in-skyrim-or-estate-agents-in-world-of-warcraft-but-here-we-are-6-wonderfully-weird-gaming-crossovers-from-2026",
+    "title": "I never thought I'd see IKEA in Skyrim or estate agents in World of Warcraft, but here we are – 6 wonderfully weird gaming crossovers from 2026",
+    "description": "Even Fortnite would struggle to explain these 6 bizarre gaming crossovers from 2026.",
     "categories": [
-      "Tech News"
+      "Gaming"
     ],
     "pub_date": "2026-12-26T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/BKMEyLDxYRs8d9ASpx65R6-1920-80.jpg",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/xdQ7BKrziBrGeTNotAFKqH-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2269,28 +2294,6 @@
     ],
     "pub_date": "2026-12-25T11:15:00+00:00",
     "image_url": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-    "title": "X's free users can now post long-form articles",
-    "description": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-25T11:02:53+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-    "title": "Folding Phones Finally Broke Through in 2026",
-    "description": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-25T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
     "source_name": "WIRED.COM"
   }
 ]
