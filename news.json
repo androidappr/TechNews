@@ -12,6 +12,18 @@
     "source_name": "TECHMEME.COM"
   },
   {
+    "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+    "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+    "description": "Would you rather have a nice chatbot or an accurate one?",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-27T16:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
     "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -190,17 +202,6 @@
     "source_name": "CNET.COM"
   },
   {
-    "link": "https://www.techradar.com/gaming/consoles-pc/from-the-virtual-boy-to-a-credit-card-sized-console-the-weirdest-gaming-hardware-of-2026",
-    "title": "From the Virtual Boy to a credit card-sized console — the weirdest gaming hardware of 2026",
-    "description": "I'm still not over Nintendo bringing back the Virtual Boy – these are 6 of 2026's weirdest gaming gadgets",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-27T15:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/8PnSkZidRJKxEsmhUL79TS-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/audio/headphones/grell-audio-oae2-review",
     "title": "Grell OAE2 headphones review: uncanny cans, in the best way",
     "description": "'The stereo field is wide as wide can be, to the point of uncanny immersion'.",
@@ -232,6 +233,17 @@
     ],
     "pub_date": "2026-12-27T15:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/rnKMh7SJWdoTJYong7L2WT-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/consoles-pc/from-the-virtual-boy-to-a-credit-card-sized-console-the-weirdest-gaming-hardware-of-2026",
+    "title": "From the Virtual Boy to a credit card-sized console — the weirdest gaming hardware of 2026",
+    "description": "I'm still not over Nintendo bringing back the Virtual Boy – these are 6 of 2026's weirdest gaming gadgets",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-27T15:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/8PnSkZidRJKxEsmhUL79TS-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -514,8 +526,7 @@
     "title": "The world’s most notorious hackers are abusing American AI to raise hell",
     "description": "A Wall Street Journal investigation reveals how North Korean hackers exploited ChatGPT, Gemini, Claude, and Grok in a cybercrime operation involving over $400 million in cryptocurrency theft.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-27T12:27:44+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Cyberattack-System-Failure.jpg?resize=440%2C292&ssl=1",
@@ -2246,18 +2257,5 @@
     "pub_date": "2026-12-26T13:30:00+00:00",
     "image_url": null,
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
-    "title": "Claude Opus silently cut protein data, a Stanford researcher says",
-    "description": "A Stanford researcher says Claude Opus removed protein data from his team’s AI training set without telling anyone. Fang Wu, a computer science PhD student, posted the warning on X on Friday. By Saturday afternoon, it had about 4 million views. Wu’s team was preparing data for Proteo-R2, an AI model that reasons about proteins.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-26T13:23:22+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/laboratory-bench-pipettes-sample-tubes.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
