@@ -1,5 +1,31 @@
 [
   {
+    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-27T10:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+    "title": "Climate Change Is Coming for Your Cup of Coffee",
+    "description": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-27T10:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/home-theater/airpods-are-the-best-ai-wearable-i-own-and-they-continue-to-surprise-me/",
     "title": "AirPods are the best AI wearable I own, and I highly recommend them for your workflow",
     "description": "From Wispr Flow dictation and AI voice chats to head gestures, hearing aid mode and heart-rate tracking, AirPods have quietly become my most important AI device.",
@@ -21,7 +47,7 @@
       "Tech News"
     ],
     "pub_date": "2026-12-27T10:01:03+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
+    "image_url": "http://www.techmeme.com/261227/i7.jpg",
     "source_name": "TECHMEME.COM"
   },
   {
@@ -101,6 +127,31 @@
     "pub_date": "2026-12-27T09:46:51+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/07q12RRbyvYYYDZB2ZvCEs6/hero-image.jpg",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/interpol-fraud-operation-haechi-142m-seized",
+    "title": "Interpol fraud operation seizes $142m, down from $439m last year",
+    "description": "An Interpol fraud operation across 48 countries and jurisdictions has identified 5,760 suspects and seized about $142m. That is about a third of the $439m that police recovered in the previous edition, in 2025. The results are provisional, Interpol said on 21 December. Operation HAECHI VII ran from July to November. It targeted online financial",
+    "categories": [
+      "Cybersecurity & Privacy",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-27T09:43:23+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/officers-marching-interpol-flag-general-assembly-hong-kong.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
+    "title": "State agency confirms collapse at Nscale’s data centre site for Anthropic",
+    "description": "A US state agency has confirmed a structural collapse at the data centre site that Nscale is building for Anthropic. It happened in early December, days before the British AI cloud company paused work there. High winds brought down part of a steel frame at the Monarch Compute Campus in West Virginia, the Financial Times",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-27T09:07:53+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/nscale-data-centre-construction-site-norway-dusk.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://www.techradar.com/home/robot-vacuums/got-a-new-robot-vacuum-for-christmas-dont-send-it-out-on-a-run-just-yet-here-are-6-quick-things-to-do-first-for-smarter-snag-free-cleaning",
@@ -2198,50 +2249,5 @@
     "pub_date": "2026-12-26T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-26-december-2026",
-    "title": "NYT Strands hints and answers for Saturday, December 26 (game #1028)",
-    "description": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-26T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-    "title": "A look back at the European unicorns of 2026",
-    "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-25T23:45:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.techradar.com/home/air-quality/i-paid-full-price-for-this-shark-fan-and-its-so-good-that-im-not-even-mad-you-can-get-it-for-48-percent-off-right-now",
-    "title": "I paid full price for this Shark fan, and it’s so good that I’m not even mad you can get it for 48% off right now",
-    "description": "Quiet, powerful and impressively versatile, the Shark FlexBreeze has been worth every cent I spent on it – and this 48% discount couldn't have come at a better time.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-25T23:28:38+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/n53AstxYHeQC7YJAsb6L8b-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "categories": [
-      "AI & Machine Learning",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-25T23:25:29+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
   }
 ]
