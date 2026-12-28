@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.techmeme.com/261228/p21#a261228p21",
+    "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+    "description": "Lava:\nAn attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates  —  Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting organizations worldwide …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-28T20:35:23+00:00",
+    "image_url": "http://www.techmeme.com/261228/i21.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/nearly-half-of-russian-smbs-have-considered-closing-as-economic-pressure-builds-and-the-ukraine-war-drags-on",
+    "title": "Nearly half of Russian SMBs have considered closing as economic pressure builds and the Ukraine war drags on",
+    "description": "Nearly half of Russian small businesses are considering closure as higher taxes, expensive borrowing, weaker demand, and declining investment intensify financial pressure.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-28T20:35:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/85kAnS2rcuxwyaibPRC4Ze-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-28T20:33:01+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
     "link": "https://gizmodo.com/philips-skylight-new-version-2000857289",
     "title": "Ultra-Realistic LED ‘Skylight’ Might Get the Smart Features It Should’ve Had All Along",
     "description": "A Philips Hue version of the three-foot-wide fake skylight may be on its way.",
@@ -418,6 +454,7 @@
     "title": "Ansible Galaxy was breached weeks ago, security firm Lava says",
     "description": "An attacker broke into Ansible Galaxy, a public library of code that IT teams use to set up and run their servers, security firm Lava said on Monday. It dates the attack to 7 December, almost three weeks before anyone took the site offline. The team behind the library has confirmed a security incident. In",
     "categories": [
+      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-28T18:13:58+00:00",
@@ -2271,38 +2308,5 @@
     "pub_date": "2026-12-28T08:29:59+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/trump-xi-shenzhen-summit-backdrop-walking-officials.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-28-december-2026",
-    "title": "Quordle hints and answers for Monday, December 28 (game #1799)",
-    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-28T08:29:48+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/",
-    "title": "Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018",
-    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2018 on Monday, Dec. 28, then the answer, plus yesterday’s word.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-28T08:25:43+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-28-puzzle-1030/",
-    "title": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 28, #1030",
-    "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1030 on Monday, Dec. 28.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-28T08:24:02+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-    "source_name": "CNET.COM"
   }
 ]
