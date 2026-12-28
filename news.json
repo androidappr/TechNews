@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techradar.com/phones/network-providers/its-about-anticipating-where-when-and-how-inside-t-mobiles-5g-network-at-f1s-las-vegas-grand-prix",
+    "title": "‘It’s about anticipating where, when and how’ — inside T-Mobile’s network at F1’s Las Vegas Grand Prix",
+    "description": "61 terabytes of data, nine flavors of 5G, and a digital twin of the race course — a behind-the-scenes look at T-Mobile's network engineering that goes into F1’s Las Vegas Grand Prix.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-28T22:35:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/hcqoQroix6J3gQpdpbdwRK-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/ai-generated-cake-designs-frustrate-bakers/",
     "title": "AI is not stealing bakers’ jobs, but it sure is making them lose their minds over absurd requests",
     "description": "In recent years, we have heard many concerns and even seen people lose their jobs to AI in fields like tech, banking and financial services, logistics, and customer support, among others. Folks who bake cakes for a living, on the other hand, probably aren’t concerned about losing their jobs to ChatGPT just yet. That said,",
@@ -671,7 +682,6 @@
     "title": "Nothing’s Next Phone Ditches Iconic Transparent Design and Glowing LEDs",
     "description": "Nothing to see here or was there nothing that the tech company could do because of RAMageddon?",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-28T18:35:31+00:00",
@@ -683,8 +693,7 @@
     "title": "AWS details its Codex-powered OpenAI agents, free during preview",
     "description": "AWS has published a detailed guide to Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI’s Codex harness on Bedrock. It is in preview in select Regions with no separate fee; customers pay for model inference and AWS resources. OpenAI and Amazon launched it in limited preview at DevDay in September. AWS has explained how",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-28T18:34:28+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.avif",
@@ -2285,16 +2294,5 @@
     "pub_date": "2026-12-28T10:05:01+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-u-s-air-force-reportedly-kicked-off-the-iran-war-with-one-tech-whoopsie-after-another-2000856818",
-    "title": "The U.S. Air Force Reportedly Kicked Off the Iran War With One Tech Whoopsie After Another",
-    "description": "This apparently comes from a secret report from the Rand Corporation that hasn't leaked.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-28T10:00:33+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/09/Pete-Hegseth-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
