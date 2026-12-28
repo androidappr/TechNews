@@ -1,5 +1,18 @@
 [
   {
+    "link": "https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio",
+    "title": "Higgsfield adds Meta’s Muse Video 2, which makes 30-second clips",
+    "description": "Higgsfield has added Meta’s Muse Video 2, which Meta launched on 16 December, to its AI video platform. It makes 4 to 30-second 720p clips with sound and takes up to 20 reference images, five video clips and five audio clips. Meta charges developers $0.08 a second on its own API. Higgsfield has added Meta’s",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-28T19:46:07+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/ai-text-inside-open-human-head-3d-render.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
     "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
     "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
@@ -559,7 +572,6 @@
     "title": "Your Android phone’s USB-C port is surprisingly handy: 7 clever ways to use it",
     "description": "The ‘U’ in USB-C stands for universal, after all. Here are 7 ways to unlock the full power of your device’s port.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T16:59:42+00:00",
@@ -641,7 +653,6 @@
     "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
     "description": "Jennifer Pattison Tuohy / The Verge:\nAmazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey  —  Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. … But its sheer size and high cost will be a deal-breaker for many.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T16:40:01+00:00",
@@ -837,7 +848,6 @@
     "title": "Springer Nature’s websites have been offline for days after a cyberattack",
     "description": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy",
       "Science & Environment"
     ],
@@ -1202,7 +1212,6 @@
     "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
     "description": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T14:00:00+00:00",
@@ -1214,7 +1223,6 @@
     "title": "2026 was the year of the wired headphones comeback: here are 3 pairs to plug into your Android phone",
     "description": "Wired earbuds and headphones are back in style. There are many reasons driving this trend, and cool new USB-C (and 3.5mm) models to consider.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T14:00:00+00:00",
@@ -1281,7 +1289,6 @@
     "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
     "description": "Zvi Mowshowitz / Don't Worry About the Vase:\nClaude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue”  —  I am a fan of both Opus 5.6 and Astra 6.3.  They are excellent models.  If you are not pushing what capabilities can do, it is hard to go wrong with either.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T13:55:00+00:00",
@@ -2296,18 +2303,6 @@
     ],
     "pub_date": "2026-12-28T07:24:49+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2021/12/samsung-logo-galaxy-a53-processor-options.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
-    "title": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it’s in damage-control mode",
-    "description": "Anthropic says it was only after resellers, but its hidden check could look up a lot about your computer.",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-28T07:12:23+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/Claude-feature.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
   }
 ]
