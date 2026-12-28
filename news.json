@@ -1,5 +1,27 @@
 [
   {
+    "link": "https://gizmodo.com/springer-nature-reels-from-cyberattack-with-services-still-down-days-later-2000857301",
+    "title": "Springer Nature Reels From Cyberattack, With Services Still Down Days Later",
+    "description": "The top academic publisher will being reinstating access to its platform later this week.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-28T22:00:43+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2025/06/GettyImages-2175714214-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://gizmodo.com/this-experimental-vaccine-may-stop-stomach-cancer-in-its-tracks-2000857211",
+    "title": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks",
+    "description": "Researchers in Sweden have developed a vaccine against Helicobacter pylori bacteria, the leading cause of stomach cancer.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-28T21:45:56+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Helicobacter-pylori-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330",
     "title": "Scientists Created Noodle-Shaped Batteries. Yes, You Can Eat Them",
     "description": "While the invention has yet to be tested on humans, it could revolutionize how sensitive in-body medical devices are powered.",
@@ -27,7 +49,6 @@
     "title": "Megaspeed now faces criminal charges in Singapore",
     "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2026-12-28T21:24:37+00:00",
@@ -681,7 +702,6 @@
     "title": "Streaming deals alert: Prime Video add-ons for Starz, AMC+, and more are as low as 99 cents",
     "description": "Prime Video add-on subscriptions for streaming services like Starz, AMC+, and MGM+ are on sale for as low as 99 cents.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T17:51:22+00:00",
@@ -1077,8 +1097,7 @@
     "title": "Singapore Becomes the First Country to File Criminal Charges Against Nvidia Partner Megaspeed",
     "description": "Megaspeed allegedly aided in the illegal transfer of $161 million worth of Nvidia chips.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-28T15:52:14+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/megaspeed-singapore-1280x853.jpg",
@@ -2280,31 +2299,5 @@
     "pub_date": "2026-12-28T09:47:47+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Meta-Ray-Ban-Glasses-taking-a-video-with-LED-featured.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/uae-forces-dh1-million-fine-on-ai-scammers/",
-    "title": "AI scams are getting hard to spot, so the UAE is reminding fraudsters of its Dh1 million penalty",
-    "description": "Scamming in UAE using AI could cost scammers some serious fine.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-28T09:34:09+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/02/ai-scam.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
-    "title": "Google bars Gemini from helping to break widely used encryption",
-    "description": "Google has begun to stop its AI from helping people to break widely used encryption. New safeguards are rolling out on its latest Gemini models, Carbon and Neon, Google DeepMind said on Sunday. Anthropic banned such work on 8 December, and OpenAI followed on 17 December. Google will also change its usage policy to make",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-28T09:33:39+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/gemini-logo-gitex-global-2026-dubai-1.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
