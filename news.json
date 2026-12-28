@@ -1,5 +1,30 @@
 [
   {
+    "link": "https://www.techmeme.com/261228/p8#a261228p8",
+    "title": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
+    "description": "Bloomberg:\nSources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks  —  Several Chinese banks and companies are tightening controls on direct payment systems after a wave of cyberattacks exploited …",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-28T10:55:01+00:00",
+    "image_url": "http://www.techmeme.com/261228/i8.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer",
+    "title": "SK Hynix starts HBM4E mass production early, with 8 layers, not 12",
+    "description": "SK Hynix has started mass production of HBM4E, its next generation of memory for AI chips, ahead of schedule. The first version stacks eight layers of memory, not the 12 that it showed customers in June, the company said on Sunday. One analyst expects large volumes to come later. High-bandwidth memory (HBM) sits beside an",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-28T10:46:19+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/sk-hynix-hbm4e-memory-chip-front-back.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261228/p7#a261228p7",
     "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
     "description": "Reuters:\nSources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption  —  China's largest state-owned banks will increase their cybersecurity budgets for 2027 to defend against AI-assisted hacking …",
@@ -487,8 +512,7 @@
     "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch",
     "description": "After NSA expressed concerns over AI breaking the code, DeepMind updated the safeguards, but they are not reflected in their policies.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-28T06:53:33+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2024/11/pexels-googledeepmind-17484975-sml.jpg?resize=440%2C292&ssl=1",
@@ -2235,28 +2259,5 @@
     "pub_date": "2026-12-27T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "title": "Vibe Printing Is the Future of Manufacturing",
-    "description": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-27T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/whatsapp-post-quantum-encryption-security-update/",
-    "title": "WhatsApp is future-proofing your chats, but don’t let your guard down just yet",
-    "description": "WhatsApp is rolling out post-quantum encryption to protect private conversations against future quantum computing threats, with automatic protection across Android, iOS, and the web.",
-    "categories": [
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-27T10:58:57+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/11/Untitled-design-2025-11-25T040106.287.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
