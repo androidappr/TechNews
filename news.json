@@ -1,5 +1,78 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/moore-threads-is-coming-for-nvidia-with-a-96gb-gpu-and-its-own-dlss-rival/",
+    "title": "Moore Threads is coming for Nvidia with a 96GB GPU and its own DLSS rival",
+    "description": "Moore Threads has unveiled the MTT S180, a gaming GPU with 96GB of memory, new upscaling and frame generation tech, and a promise to run AAA games smoothly.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-29T13:29:18+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Moore-Threads-MTT-S180.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/citrix-endpoint-management-cloud-breach-credentials",
+    "title": "Hacker breached Citrix’s cloud using a flaw CISA flagged 36 days earlier",
+    "description": "Citrix has confirmed that an attacker broke into its Endpoint Management cloud service on Christmas Eve and copied customer data. The stolen data can include login credentials, access tokens, and API keys. Companies use the service to manage the phones and computers of their staff. The attacker got in through a known flaw, Citrix said",
+    "categories": [
+      "Cybersecurity & Privacy",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-29T13:28:05+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/hand-holding-smartphone-lines-of-code-unsplash.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/us-regulator-widens-tesla-door-handle-probe-to-3-7-million-vehicles",
+    "title": "US regulator widens Tesla door handle probe to 3.7 million vehicles",
+    "description": "The US road safety regulator has stepped up its investigation into Tesla door handles that can trap people inside, widening it to an estimated 3.7 million vehicles. The move upgrades a preliminary check into a deeper engineering analysis, the stage that can end with a recall demand. The probe adds to a thick file of US",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T13:23:13+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/tesla-store-crowd-shoppers-entrance.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
+    "title": "How you can give your old router new life as a guest network access point",
+    "description": "Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-29T13:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000",
+    "title": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+    "description": "AI is devouring jobs in “significant swathes” of the UK labour market, the head of recruitment company Reed said on Tuesday. James Reed told the BBC’s Today programme that entry-level work was hit first. His own website shows the change. The company advertised 40,000 graduate jobs this year, down from 180,000 four years ago, the",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-29T13:11:44+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/james-reed-chief-executive-navy-suit-polka-dot-tie.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+    "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+    "description": "Seven current and former researchers at OpenAI, Anthropic, and Meta have told a US court, under oath, that the companies lowered safety standards to get products out of the door. The declarations, reported by Reuters, back a lawsuit from four states that want advanced AI releases paused until an independent review proves them safe. The",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-29T13:10:43+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys",
     "title": "Citrix confirms hackers hit its Endpoint Management service, stole sensitive data, including credentials and API keys",
     "description": "We don't know exactly how many people are affected, but everyone is advised to install the patch.",
@@ -2191,73 +2264,5 @@
     "pub_date": "2026-12-28T16:39:26+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/anker-eufy-video-doorbell-s4-review-2000851519",
-    "title": "Anker Eufy Video Doorbell S4 Review: You Can See Everything (in Front of Your Door)",
-    "description": "The first doorbell camera I’ve ever tried that actually has a 180-degree field of view.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T16:30:46+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Eufy-Doorbell-S4threequarters-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/artemis-iii-rocket-rollout-hydrogen-leak-test",
-    "title": "NASA’s Artemis III rocket heads to the pad to test a fix for fuel leaks",
-    "description": "NASA started moving its Artemis III rocket to the launch pad in Florida on Monday. On 6 January, engineers will fill it with fuel to find out if they have fixed the hydrogen leaks that delayed the last two Artemis missions. The rocket left its assembly building at Kennedy Space Center shortly after 06:00 local",
-    "categories": [
-      "Breaking News",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-28T16:28:47+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/nasa-sls-artemis-iii-short-stack-rollout-kennedy.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-28-barnes-and-noble-hardcover-sale",
-    "title": "Missed Barnes & Nobles in-person sale? Select hardcovers are 50% off online.",
-    "description": "Barnes and Noble is holding its biggest sale of the year with 50% off select hardcover titles in all genres.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T16:25:01+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/03cdHFUi1XzWf0S2rzaxWQM/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras",
-    "title": "Greek central bank chief says keep a little cash as hackers target banks",
-    "description": "Greece’s central bank governor, Yannis Stournaras, has advised households to keep a little cash at home in case a cyberattack disrupts electronic payments. He spoke to SKAI radio on Monday, Proto Thema reported. His advice follows a run of cyberattacks in Greece since 18 December. The targets include the company that moves money between Greek",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-28T16:21:41+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/sklavenitis-supermarket-argos-greece.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes",
-    "title": "'We cannot confirm precisely what data was present': Mistral reveals security incident hit AI 'vibe' sandboxes",
-    "description": "If you used Vibe on November 3 and 4 2026, make sure to rotate your secrets, because someone most likely stole API keys and authentication tokens.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-28T16:15:46+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/PAztEScphfxGJfYno5NjrL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
-    "title": "This car gadget might be illegal to use in your state",
-    "description": "Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T16:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/this-car-gadget-might-be-illegal-to-use-in-your-state/l-intro-1797270958.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
