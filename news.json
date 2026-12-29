@@ -1,5 +1,64 @@
 [
   {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-29T11:11:29+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+    "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+    "description": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T11:01:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug",
+    "title": "An AirPods Pro 3 bug is gobbling up iPhone storage for a few users online",
+    "description": "An AirPods Pro 3 bug causes the earbuds to repeatedly download the same firmware, and there's currently no fix for it.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T11:00:12+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/jjwpZomkJnjAtPgdYR2TMh-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "title": "Get Ready for AI in Your Brain",
+    "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+    "title": "Getting Government Contracts Is the New Government Efficiency",
+    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
     "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
     "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\nIn this episode of Apple @ Work, Allen Houchins, CIO at Fleet, joins the show to talk about Fleet 5. We talk about generating configuration profiles from plain language with a 10-second, 95% accuracy bar, the new native MCP server, and much more.\n\n\n\n\n\n\n\n more…",
@@ -10,6 +69,17 @@
     "pub_date": "2026-12-29T11:00:00+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/games-you-might-have-missed-in-2026-our-picks-for-games-that-might-have-flown-under-your-radar-this-year",
+    "title": "Games you might have missed in 2026 — our picks for games that may have flown under your radar this year",
+    "description": "In another massive year for gaming, we've been treated to some amazing heavy hitters, — but these are our picks for some of those games that might have slipped your net in 2026.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/fmZ93x66vPoNkYgujzxm5T-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.techmeme.com/261229/p3#a261229p3",
@@ -300,7 +370,6 @@
     "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
     "description": "Douglas Belkin / Wall Street Journal:\nA look at Ohio State's bet on an “AI first” curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more  —  Universities say they need to embrace artificial intelligence to stay relevant.  But students and faculty …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T07:10:01+00:00",
@@ -312,7 +381,6 @@
     "title": "LG’s new 17-inch gram Pro packs RTX 5060 graphics into a surprisingly light body",
     "description": "LG’s 2027 gram Pro lineup brings lighter laptops, a 17-inch RTX model and AI tools that can help you prep for meetings. Here’s what you can expect.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T07:06:52+00:00",
@@ -673,17 +741,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-december-2026",
-    "title": "Quordle hints and answers for Tuesday, December 29 (game #1800)",
-    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-29T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-29-december-2026",
     "title": "NYT Strands hints and answers for Tuesday, December 29 (game #1031)",
     "description": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
@@ -692,6 +749,17 @@
     ],
     "pub_date": "2026-12-29T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-december-2026",
+    "title": "Quordle hints and answers for Tuesday, December 29 (game #1800)",
+    "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-29T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2175,75 +2243,5 @@
     "pub_date": "2026-12-28T14:50:14+00:00",
     "image_url": "http://www.techmeme.com/261228/i16.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/otter-ceo-sam-liang-always-on-ai-work-recording-privacy-lawsuit",
-    "title": "Otter CEO expects always-on AI at work while his firm faces a privacy suit",
-    "description": "The AI assistant that you use at work will one day listen all the time and record what you say, according to Sam Liang, chief executive of Otter.ai. Your boss could then search those recordings, Fortune wrote on Monday, after interviewing him at Web Summit in Lisbon. Liang runs one of the best-known AI notetakers,",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-28T14:45:48+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/otter-ai-cofounders-sam-liang-yun-fu.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
-    "title": "Common problems with FaceTime and how to fix them",
-    "description": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-28T14:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/indian-banks-cyber-incidents-regulators-meet-axis-saraswat",
-    "title": "India’s regulators meet after 9 banks report cyber incidents in 2 weeks",
-    "description": "India’s government met regulators and cybersecurity agencies on Monday, after nine Indian banks reported cyber incidents in two weeks. The count comes from the business group Assocham and starts on 14 December, ThePrint reported. “The price, of course, we pay is eternal vigilance,” said S. Krishnan, the top civil servant at India’s IT ministry. The",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-28T14:39:05+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/mumbai-marine-drive-skyline-dusk.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
-    "title": "AI scribes linked to higher billing as some US patients get surprise bills",
-    "description": "A woman in the US went for her free annual check-up in February and told her doctor that she was trying to have a baby. Weeks later, she got a bill for more than $700. Her insurance statement listed a prenatal blood test, but she was not pregnant and nobody had taken her blood. The",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-28T14:25:29+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/doctor-white-coat-talking-to-patient-desk-computer.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
-    "title": "How to stop the endless spinning wheel on your MacBook Pro",
-    "description": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T14:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/how-to-stop-the-endless-spinning-wheel-on-your-macbook-pro/l-intro-1797269312.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-28-whoop-5-mg-screenless-fitness-tracker-deal",
-    "title": "Whoops screenless 5.0/MG tracker with a 12-month membership drops to $305 — save 15%",
-    "description": "Snag the screenless Whoop 5.0/MG wearable with a 12-month Whoop Life membership for $305 at Amazon — 15% off its $359 list price.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T14:14:45+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04O4KkWHbpid0axUJoSqjGg/hero-image.png",
-    "source_name": "MASHABLE.COM"
   }
 ]
