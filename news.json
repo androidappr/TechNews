@@ -1,5 +1,38 @@
 [
   {
+    "link": "https://www.digitaltrends.com/phones/apple-reportedly-locked-in-samsungs-m17-oled-for-the-iphone-20-and-the-color-upgrade-sounds-wild/",
+    "title": "Apple reportedly locked in Samsung’s M17 OLED for the iPhone 20, and the color upgrade sounds wild",
+    "description": "Apple Approves Samsung Display’s M17 OLED Material Set for 2027 20th-Anniversary iPhone.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-29T17:25:15+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/Apple-The-Exchange-TRX-Kuala-Lumpur-iPhone-18-Pro-lineup-260918-scaled.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
+    "title": "What is considered a mid-range CPU?",
+    "description": "If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T17:15:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/what-is-considered-a-mid-range-cpu/l-intro-1798037858.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/dec-29-garmin-dash-cam-mini-3-deal",
+    "title": "The Garmin Dash Cam Mini 3 is on sale at Amazon for under $85 — save $65",
+    "description": "The Garmin Dash Cam Mini 3 is on sale at Amazon for $84.99 with code HHGSTOCKUP. That's a 43% discount.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T17:12:22+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/05d1hrjnwwy4Id4gZADoeLM/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/qemu-flaw-netcup-contabo-restart-virtual-servers",
     "title": "Netcup makes customers restart their servers to fix a serious QEMU flaw",
     "description": "German hosting company netcup is making customers turn their virtual servers off and on again to fix a serious QEMU flaw. In lab tests, the bug let someone who rents one server take over the physical machine that hosts it. Anyone who misses the deadline will have the restart done for them, netcup says. QEMU,",
@@ -904,8 +937,7 @@
     "title": "My First Time Using the Gemini Agent Was Both Frustrating and Impressive",
     "description": "Sometimes Google’s new AI agent is great, and sometimes it doesn’t even know what it can do.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-29T13:30:08+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-14-at-1.15.37-PM.png",
@@ -916,7 +948,6 @@
     "title": "Moore Threads is coming for Nvidia with a 96GB GPU and its own DLSS rival",
     "description": "Moore Threads has unveiled the MTT S180, a gaming GPU with 96GB of memory, new upscaling and frame generation tech, and a promise to run AAA games smoothly.",
     "categories": [
-      "Breaking News",
       "Gadgets & Hardware",
       "Gaming"
     ],
@@ -1383,6 +1414,17 @@
     "source_name": "TECHRADAR.COM"
   },
   {
+    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+    "title": "Getting Government Contracts Is the New Government Efficiency",
+    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "title": "Get Ready for AI in Your Brain",
     "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
@@ -1392,17 +1434,6 @@
     ],
     "pub_date": "2026-12-29T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-    "title": "Getting Government Contracts Is the New Government Efficiency",
-    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-29T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2243,38 +2274,5 @@
     "pub_date": "2026-12-28T22:05:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/22wor5zabvQx45LnjDAFpb-1920-80.png",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://gizmodo.com/springer-nature-reels-from-cyberattack-with-services-still-down-days-later-2000857301",
-    "title": "Springer Nature Reels From Cyberattack, With Services Still Down Days Later",
-    "description": "The top academic publisher will being reinstating access to its platform later this week.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T22:00:43+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2025/06/GettyImages-2175714214-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://gizmodo.com/this-experimental-vaccine-may-stop-stomach-cancer-in-its-tracks-2000857211",
-    "title": "This Experimental Vaccine May Stop Stomach Cancer in Its Tracks",
-    "description": "Researchers in Sweden have developed a vaccine against Helicobacter pylori bacteria, the leading cause of stomach cancer.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T21:45:56+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Helicobacter-pylori-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330",
-    "title": "Scientists Created Noodle-Shaped Batteries. Yes, You Can Eat Them",
-    "description": "While the invention has yet to be tested on humans, it could revolutionize how sensitive in-body medical devices are powered.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T21:30:53+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Spaghetti_di_Gragnano_e_colatura_di_alici-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
