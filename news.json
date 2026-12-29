@@ -1,5 +1,43 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+    "title": "Apple TV’s latest canceled shows make sense, except for one",
+    "description": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T18:39:50+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/apple-tv-logo.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+    "title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+    "description": "Over Christmas, a hacker used a vulnerability tied to an employee login credentials to get into a separate Google cloud testing space and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-29T18:39:35+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Google-Gemini-Logo-Featured-Official.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+    "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+    "description": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-29T18:23:59+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://gizmodo.com/windows-3-1-source-code-leaks-so-now-you-can-see-exactly-how-minesweeper-worked-2000858198",
     "title": "Windows 3.1 Source Code Leaks, So Now You Can See Exactly How Minesweeper Worked",
     "description": "Also featured: proto-Wingdings, Rod Sirloin's Redmond lunch zone, and \"MAGIC SHIT THAT SAVED MY BALLS.\" And also serious stuff.",
@@ -84,17 +122,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering",
-    "title": "Forget buying a new mid-range phone in 2027 — last year's flagships might be the smarter choice",
-    "description": "If you're looking for a new phone in 2027, I'd recommend starting your search with last year's flagships.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-29T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/zd4YXkNvZysN8x8y9773iT-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt-was-supposed-to-make-my-life-easier-but-ive-realized-im-relying-on-it-too-much-here-are-5-things-ill-stop-asking-it-in-2027",
     "title": "5 things I'll stop asking ChatGPT in 2027, and why",
     "description": "Using ChatGPT is taking away my thinking time. Here are 5 requests I'm not going to use it for in 2027.",
@@ -104,6 +131,17 @@
     ],
     "pub_date": "2026-12-29T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/wncUAP5PLS39JvTMbV63hi-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering",
+    "title": "Forget buying a new mid-range phone in 2027 — last year's flagships might be the smarter choice",
+    "description": "If you're looking for a new phone in 2027, I'd recommend starting your search with last year's flagships.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-29T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/zd4YXkNvZysN8x8y9773iT-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -1375,8 +1413,7 @@
     "title": "Days after getting caught, Anthropic pulls the plug on Claude’s secret system checks",
     "description": "Anthropic Removes Claude Desktop “Umber Finch” Device Scanner, Commits to Deleting Collected Data, but users are not buying it.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-29T12:44:56+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/anthropic-agents-escaping-safe-guards.jpg?resize=440%2C292&ssl=1",
@@ -1632,17 +1669,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-    "title": "Getting Government Contracts Is the New Government Efficiency",
-    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-29T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "title": "Get Ready for AI in Your Brain",
     "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
@@ -1652,6 +1678,17 @@
     ],
     "pub_date": "2026-12-29T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+    "title": "Getting Government Contracts Is the New Government Efficiency",
+    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2250,38 +2287,5 @@
     "pub_date": "2026-12-29T01:30:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/developer-turns-a-usd20-microcontroller-board-into-a-4g-base-station-for-an-iphone-just-dont-expect-more-than-dial-up-speeds",
-    "title": "Developer turns a $20 microcontroller board into a 4G base station for an iPhone — just don't expect more than dial-up speeds",
-    "description": "ChipCell squeezes an LTE cell onto one ESP32-S31, but it comes with significant limitations in tow.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T01:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/r2kpJcUv9hiWSEHTCEBCD9-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/science/robotics/embracing-our-inner-robots-the-brains-of-study-participants-adapted-to-a-robotic-third-thumb-after-just-a-week-and-could-detect-textures-through-it",
-    "title": "Brains of study participants adapted to a robotic thumb in just a week",
-    "description": "Participants in a new study adjusted impressively quickly to having a third thumb attached to their palms.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-29T01:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/GApMVqzVhmkpjRktcTSAo-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261228/p22#a261228p22",
-    "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-    "description": "Financial Times:\nRein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes  —  Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T00:50:32+00:00",
-    "image_url": "http://www.techmeme.com/261228/i22.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
