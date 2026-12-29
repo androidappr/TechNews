@@ -1,5 +1,63 @@
 [
   {
+    "link": "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack",
+    "title": "I've used this Anker power bank for years, and I'd happily buy another at just $26",
+    "description": "Anker’s 10,000mAh power bank with a built-in USB-C cable and 30W charging has been a staple in my backpack for years — and it’s now just $25.99 at Amazon.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T15:26:14+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ethepswoQSnPKDuvv9JhDn-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
+    "title": "Musk, Altman, and Zuckerberg agree to testify on AI safety, NYT reports",
+    "description": "The heads of five big AI companies have agreed to answer questions in the US Congress on 9 February, The New York Times reported on Tuesday. They are Elon Musk of SpaceX, Sam Altman of OpenAI, Mark Zuckerberg of Meta, Sundar Pichai of Google, and Dario Amodei of Anthropic. They will appear before the House",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-29T15:25:59+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/online-learning-giant-blackboard-forced-to-take-systems-offline-following-security-breach",
+    "title": "Online learning giant Blackboard forced to take systems offline following security breach",
+    "description": "The systems were subsequently restored save for a few directly affected customers.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-29T15:25:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/kCbP2VkzMgQpYqJDgMQ8UZ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://mashable.com/life/dec-29-etekcity-smart-scale-deal",
+    "title": "This Etekcity smart scale tracks 14 body metrics without making you squint at an app — and it is 25% off right now",
+    "description": "The Etekcity smart scale with a TFT color display is on sale for $59.99 at Amazon — 25% off its $79.99 list price.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T15:19:18+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/04T67OgncFID9vE2ssB9M0n/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/lenovo-6-in-1-laptop-concept-2000858056",
+    "title": "Lenovo’s 6-in-1 Concept Laptop Has Me Questioning My Multitasking Fixation",
+    "description": "You've heard of 2-in-1 laptops; now try on a 6-in-1 clamshell that lets you put two screens anywhere.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-29T15:15:55+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/10/Lenovo-Yoga-9n-2-in-1-review-10-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261229/p8#a261229p8",
     "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
     "description": "Cecilia Kang / New York Times:\nThe House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9  —  In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
@@ -10,6 +68,19 @@
     "pub_date": "2026-12-29T15:15:01+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+    "title": "Google says an attacker stole code from two Gemini AI models",
+    "description": "An attacker broke into a Google testing environment over Christmas and copied code from two of its Gemini AI models. The company disclosed the theft in a blog post on Tuesday. The models are Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on 24 and 25 December. The attacker exploited “a vulnerability",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-29T15:11:38+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.avif",
+    "source_name": "THENEXTWEB.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving/",
@@ -76,6 +147,7 @@
     "title": "Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code (Google)",
     "description": "Google:\nGoogle says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code  —  Security teams recently identified unauthorized external access to a standalone testing environment.  Here's what we know.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T14:52:33+00:00",
@@ -791,7 +863,6 @@
     "title": "Researchers develop a robot system to find locations without GPS",
     "description": "A team of researchers from MIT has developed an algorithm called Meridian for pinpointing positions without GPS.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-29T11:30:00+00:00",
@@ -803,7 +874,6 @@
     "title": "Nearly half of workers have been forced to take on former colleagues’ duties after AI-linked layoffs",
     "description": "Employers are blaming AI for layoffs, but human colleagues are actually the ones picking up the slack.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T11:25:00+00:00",
@@ -815,8 +885,7 @@
     "title": "AI is ‘devouring’ jobs in one of the world’s biggest economies, and the outlook is utterly bleak",
     "description": "Graduate job listings on a major British recruitment platform have plunged nearly 80% in four years, and its CEO believes the disruption could accelerate in 2027.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-29T11:19:04+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/01/AdobeStock_574183420-scaled-e1798542654741.jpeg?resize=440%2C292&ssl=1",
@@ -2202,71 +2271,5 @@
     "pub_date": "2026-12-28T19:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/S5DPBRG69UPcc3pHmHhYcG-1920-80.jpg",
     "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
-    "title": "Using my Mac to research family history",
-    "description": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just a name and a hometown. Try it with ChatGPT, Claude, or whichever AI tool you prefer.\n\n\n\nI’d only gotten as far back as my great-grandparents in MacFamilyTree when I asked Codex to pick up where I’d left off.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T18:55:51+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macfamilytree.webp?w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/the-arctic-ocean-is-so-acidic-prize-crabs-are-dissolving-2000857207",
-    "title": "The Arctic Ocean Is So Acidic Prize Crabs Are Dissolving",
-    "description": "The waters surrounding the Arctic are now the first in the world to display “extensive corrosive conditions.\"",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T18:52:36+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Alaska_King_Crab.jpeg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-    "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
-    "description": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T18:52:22+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
-    "title": "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash",
-    "description": "The company called the hidden device check a test targeted at unauthorized account farms.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-28T18:45:08+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/08/Claude2-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://mashable.com/life/internet-reacts-to-us-invasion-of-cuba",
-    "title": "Internet reacts to U.S. strikes on Cuba",
-    "description": "The US bombed military targets in Havana. Here's how people online are reacting.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T18:38:21+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01QGyIrIHugwJ64pJ3WkAIh/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/nothing-phone-4c-no-transparent-design-2000857220",
-    "title": "Nothing’s Next Phone Ditches Iconic Transparent Design and Glowing LEDs",
-    "description": "Nothing to see here or was there nothing that the tech company could do because of RAMageddon?",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-28T18:35:31+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/nothing4c-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
