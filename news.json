@@ -430,17 +430,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering",
-    "title": "Forget buying a new mid-range phone in 2027 — last year's flagships might be the smarter choice",
-    "description": "If you're looking for a new phone in 2027, I'd recommend starting your search with last year's flagships.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-29T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/zd4YXkNvZysN8x8y9773iT-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt-was-supposed-to-make-my-life-easier-but-ive-realized-im-relying-on-it-too-much-here-are-5-things-ill-stop-asking-it-in-2027",
     "title": "5 things I'll stop asking ChatGPT in 2027, and why",
     "description": "Using ChatGPT is taking away my thinking time. Here are 5 requests I'm not going to use it for in 2027.",
@@ -450,6 +439,17 @@
     ],
     "pub_date": "2026-12-29T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/wncUAP5PLS39JvTMbV63hi-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering",
+    "title": "Forget buying a new mid-range phone in 2027 — last year's flagships might be the smarter choice",
+    "description": "If you're looking for a new phone in 2027, I'd recommend starting your search with last year's flagships.",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-29T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/zd4YXkNvZysN8x8y9773iT-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -732,7 +732,6 @@
     "title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
     "description": "Jess Weatherbed / The Verge:\nSony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out  —  The policy update took effect in September and doesn't give gamers a clear way to opt out.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T16:35:01+00:00",
@@ -1251,7 +1250,6 @@
     "title": "Your future sore muscles will thank you: This heat-and-cold Renpho mini massage gun is now 37% off",
     "description": "As of Dec. 29, the Renpho Active Mini Thermacool massage gun with heat and cold is $56.97 at Amazon — 37% off its $89.98 list price.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T14:32:12+00:00",
@@ -1978,17 +1976,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-    "title": "Getting Government Contracts Is the New Government Efficiency",
-    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-29T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "title": "Get Ready for AI in Your Brain",
     "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
@@ -1998,6 +1985,17 @@
     ],
     "pub_date": "2026-12-29T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+    "title": "Getting Government Contracts Is the New Government Efficiency",
+    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2235,8 +2233,8 @@
   },
   {
     "link": "https://www.techmeme.com/261229/p2#a261229p2",
-    "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
-    "description": "Yuval Goel / Notebookcheck:\nWindows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS  —  More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump.",
+    "title": "Windows 3.1's source code seems to have leaked onto the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled it for MS-DOS (Yuval Goel/Notebookcheck)",
+    "description": "Yuval Goel / Notebookcheck:\nWindows 3.1's source code seems to have leaked onto the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled it for MS-DOS  —  More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump.",
     "categories": [
       "Tech News"
     ],
