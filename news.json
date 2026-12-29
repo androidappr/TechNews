@@ -1,5 +1,68 @@
 [
   {
+    "link": "https://gizmodo.com/scientists-think-they-finally-know-why-cats-keep-purring-after-you-stop-petting-them-2000858084",
+    "title": "Scientists Think They Finally Know Why Cats Keep Purring After You Stop Petting Them",
+    "description": "“It’s a lovely example of mathematics bringing together pieces of a biological puzzle.\"",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T16:07:15+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Ed-cara-cheddar-bowtie-picture-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-29T16:05:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261229/p10#a261229p10",
+    "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+    "description": "Jeff Stone / Bloomberg:\nGoogle says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data  —  Alphabet Inc.'s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models over the Christmas holiday.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T16:05:00+00:00",
+    "image_url": "http://www.techmeme.com/261229/i10.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+    "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-29T16:04:50+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed",
+    "title": "Tipsy Chat, the AI app Apple removed, is worth over $1B, Bloomberg reports",
+    "description": "Tipsy Chat, a Chinese AI companion app that Apple removed from its App Store in October, is now worth more than $1B, Bloomberg reported on Tuesday. That is double its previous valuation. The new value comes from a funding round of about $30M, according to people familiar with the matter who spoke to Bloomberg. The",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-29T16:03:36+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/apple-logo-glass-store-facade-dusk-silhouettes.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
     "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
     "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -9,6 +72,17 @@
     "pub_date": "2026-12-29T16:00:00+00:00",
     "image_url": null,
     "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/software/the-ram-crisis-could-have-an-unexpected-upside-in-2027-better-software",
+    "title": "The RAM crisis could have an unexpected upside in 2027 – better software",
+    "description": "The RAM crisis has been awful in 2026, but could 2027 bring the unexpected benefit of better software?",
+    "categories": [
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-29T16:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ErELMBTefc8hgJCoGTJjuH-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://thenextweb.com/news/liberty-global-wyre-stake-ardian-711m-belgium-broadband",
@@ -1128,6 +1202,7 @@
     "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
     "description": "Bloomberg:\nSources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content  —  Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T10:45:02+00:00",
@@ -1205,8 +1280,7 @@
     "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
     "description": "Google is responding to the government's warnings around AI and cybersecurity.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-29T10:06:37+00:00",
     "image_url": "https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg",
@@ -1245,17 +1319,6 @@
     "pub_date": "2026-12-29T10:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
     "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.techradar.com/vpn/vpn-services/expressvpn-in-2026-ai-for-every-plan-a-new-router-and-its-27th-security-audit-but-can-it-take-on-nordvpn-without-a-built-in-antivirus",
-    "title": "ExpressVPN in 2026: AI for every plan, a new router, and its 27th security audit – but can it take on NordVPN without a built-in antivirus?",
-    "description": "ExpressVPN spent 2026 rebuilding its entire lineup around private AI and better value at every tier – will the gamble pay off?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/gdAowPVB5WAG8wcwd7H3QW-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://mashable.com/life/16-best-memes-2026",
@@ -1322,6 +1385,17 @@
     "pub_date": "2026-12-29T10:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/02x7EUVqZzMJ5rIas4142KW/hero-image.jpg",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/vpn/vpn-services/expressvpn-in-2026-ai-for-every-plan-a-new-router-and-its-27th-security-audit-but-can-it-take-on-nordvpn-without-a-built-in-antivirus",
+    "title": "ExpressVPN in 2026: AI for every plan, a new router, and its 27th security audit – but can it take on NordVPN without a built-in antivirus?",
+    "description": "ExpressVPN spent 2026 rebuilding its entire lineup around private AI and better value at every tier – will the gamble pay off?",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/gdAowPVB5WAG8wcwd7H3QW-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://mashable.com/entertainment/best-british-tv-shows-2026",
@@ -2208,72 +2282,5 @@
     "pub_date": "2026-12-28T20:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/W7fnyba5Bn3Y8yzfjioENF-1920-80.png",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio",
-    "title": "Higgsfield adds Meta’s Muse Video 2, which makes 30-second clips",
-    "description": "Higgsfield has added Meta’s Muse Video 2, which Meta launched on 16 December, to its AI video platform. It makes 4 to 30-second 720p clips with sound and takes up to 20 reference images, five video clips and five audio clips. Meta charges developers $0.08 a second on its own API. Higgsfield has added Meta’s",
-    "categories": [
-      "AI & Machine Learning",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-28T19:46:07+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/ai-text-inside-open-human-head-3d-render.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-    "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-28T19:41:10+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve/",
-    "title": "Apple Offers Free Human-Created DJ Mixes for New Year’s Eve",
-    "description": "Tune in to 12 playlists of music from all over the world on Dec. 31.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T19:40:50+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/f6119abc-deff-4ff6-bcf4-66720603d4ae.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-    "title": "Scientists turned fish cells into lasers",
-    "description": "No word on whether the fish were ill-tempered, before or after the lasers.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-28T19:35:02+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
-    "title": "There's a good reason why USBs have decimal point formats",
-    "description": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T19:30:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-    "title": "Apple wins document order against OpenAI, but must narrow its searches",
-    "description": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search terms. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T19:29:00+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
