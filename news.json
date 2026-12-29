@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techradar.com/pro/developer-turns-a-usd20-microcontroller-board-into-a-4g-base-station-for-an-iphone-just-dont-expect-more-than-dial-up-speeds",
+    "title": "Developer turns a $20 microcontroller board into a 4G base station for an iPhone — just don't expect more than dial-up speeds",
+    "description": "ChipCell squeezes an LTE cell onto one ESP32-S31, but it comes with significant limitations in tow.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T01:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/r2kpJcUv9hiWSEHTCEBCD9-1920-80.png",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/science/robotics/embracing-our-inner-robots-the-brains-of-study-participants-adapted-to-a-robotic-third-thumb-after-just-a-week-and-could-detect-textures-through-it",
+    "title": "Brains of study participants adapted to a robotic thumb in just a week",
+    "description": "Participants in a new study adjusted impressively quickly to having a third thumb attached to their palms.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-29T01:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/GApMVqzVhmkpjRktcTSAo-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261228/p22#a261228p22",
     "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
     "description": "Financial Times:\nRein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes  —  Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
@@ -49,7 +72,6 @@
     "title": "What causes your phone to get hot while charging and when should you be worried?",
     "description": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T00:00:00+00:00",
@@ -348,7 +370,6 @@
     "title": "Trump's attempts to prop up coal aren't working",
     "description": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-28T21:06:04+00:00",
@@ -406,7 +427,6 @@
     "description": "Codex Cloud can now build iPhone and iPad apps and show a live, interactive preview in the browser without Xcode, according to an OpenAI support page reported by Digital Trends. It is open to ChatGPT Plus, Pro and Business users with Codex Cloud access. Installing an app on an iPhone still needs a Mac with",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Software & Apps"
     ],
@@ -633,7 +653,6 @@
     "description": "OpenAI has just announced that you can now build iPhone apps right on your iPhone. The new feature relies on Codex Cloud, where you can simply write a prompt and ask ChatGPT to build you an app. As the build progresses, you can see a live preview of the app and even interact with it.",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Software & Apps"
     ],
@@ -691,7 +710,6 @@
     "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
     "description": "Zac Hall / 9to5Mac:\nOpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode  —  OpenAI has added live iPhone and iPad app previews to Codex Cloud.  You can now describe an app in ChatGPT on your iPhone …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-28T19:05:20+00:00",
@@ -2250,30 +2268,5 @@
     "pub_date": "2026-12-28T11:20:00+00:00",
     "image_url": "http://www.techmeme.com/261228/i10.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261228/p9#a261228p9",
-    "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
-    "description": "Claudia Chong / The Information:\nXinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations  —  China's National People's Congress, the rubber-stamp legistlature, will review a draft artificial intelligence law this week …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T11:15:01+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms",
-    "title": "China’s state banks plan up to 15% more for cybersecurity, Reuters reports",
-    "description": "Three of China’s biggest state banks plan to spend about 10% to 15% more on cybersecurity in 2027, Reuters reported on Monday. The money will help them to fend off hackers who use AI. It will also pay for trials of stronger encryption. The report comes days after AI-assisted hackers reached company accounts linked to",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Cybersecurity & Privacy",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-28T11:11:57+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/beijing-skyline-business-district-sunset.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
