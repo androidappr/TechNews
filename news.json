@@ -1,5 +1,51 @@
 [
   {
+    "link": "https://thenextweb.com/news/qemu-flaw-netcup-contabo-restart-virtual-servers",
+    "title": "Netcup makes customers restart their servers to fix a serious QEMU flaw",
+    "description": "German hosting company netcup is making customers turn their virtual servers off and on again to fix a serious QEMU flaw. In lab tests, the bug let someone who rents one server take over the physical machine that hosts it. Anyone who misses the deadline will have the restart done for them, netcup says. QEMU,",
+    "categories": [
+      "Business & Startups",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-29T17:05:30+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
+    "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
+    "description": "I am someone who constantly installs new iOS beta updates, stress-tests my iPhone by charging it at the fastest possible rate, and, admittedly, does not follow the best battery-health practices. Because of this, I notice my iPhone gets warm to the touch from time to time (especially during those Beta updates). This is why I have been gravitating towards chargers with built-in active cooling. The cooling helps protect battery health and provides the best possible environment for sustained fast charging. And now, Kuxiu’s new CL2 takes that idea a step further with 25W MagSafe charging, variable active cooling, a built-in kickstand, and a real-time diagnostic display, all in one package. Here is everything you need to know.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T17:03:22+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-2.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2358912/polymega-remix-review/",
+    "title": "Polymega Remix Review: Retro console emulation made easy",
+    "description": "Polymega's latest system isn't a console, but it makes playing your old games easy, and potentially even legal, if you play by the rules.",
+    "categories": [
+      "Breaking News",
+      "Gaming"
+    ],
+    "pub_date": "2026-12-29T17:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/polymega-remix-review-retro-console-emulation-made-easy/l-intro-1798560915.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
+    "link": "https://www.techradar.com/audio/earbuds-airpods/prediction-after-the-resounding-success-of-boses-anc-equipped-wired-earbuds-im-expecting-even-more-wired-models-to-feature-noise-cancelling-capabilities-in-2027-heres-why",
+    "title": "Prediction: after the resounding success of Bose’s ANC-equipped wired earbuds, I’m expecting even more wired models to feature noise cancelling capabilities in 2027 — here’s why",
+    "description": "The Bose Noise Cancelling Wired Earbuds blew me away with their impressive ANC and stellar sound, and I’m expecting more brands to replicate the model’s success in 2027.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-29T17:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/bwRN6HCWdX3Bv9eBfQwnLc-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/tiktok-settlement-300m-commerce-department-wire-senators-lutnick",
     "title": "TikTok was told to wire $300M to the Commerce Department, senators say",
     "description": "The US government told TikTok to name the Commerce Department as the recipient of a $300M privacy settlement, Democratic senators said on Monday. They were citing the company’s lawyers. The money later reached a National Park Service account used for President Donald Trump’s building projects in Washington. That does not match what the Justice Department",
@@ -1308,7 +1354,6 @@
     "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-29T11:11:29+00:00",
@@ -1338,17 +1383,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
-    "title": "Getting Government Contracts Is the New Government Efficiency",
-    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-29T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "title": "Get Ready for AI in Your Brain",
     "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
@@ -1358,6 +1392,17 @@
     ],
     "pub_date": "2026-12-29T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+    "title": "Getting Government Contracts Is the New Government Efficiency",
+    "description": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+    "categories": [
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-29T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2230,50 +2275,6 @@
     ],
     "pub_date": "2026-12-28T21:30:53+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/Spaghetti_di_Gragnano_e_colatura_di_alici-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "title": "Can a word-guessing game keep AI under control?",
-    "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-28T21:27:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-    "title": "Megaspeed now faces criminal charges in Singapore",
-    "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-    "categories": [
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-28T21:24:37+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://mashable.com/life/disney-plus-away-from-home-streaming-limit-backlash",
-    "title": "Disney+ subscribers are furious after being locked out of their own accounts over Christmas",
-    "description": "Disney+ subscribers are criticizing the streamer's household restrictions after being locked out of their own accounts while traveling over Christmas.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T21:18:29+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/031kgdmX1vTyZygbDLrHFTR/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/trump-warns-that-ai-chip-export-bill-could-spark-world-war-iii-2000857227",
-    "title": "Trump Warns That AI Chip Export Bill Could Spark World War III",
-    "description": "The president refused to sign the legislation—but he has not yet vetoed it, either.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-28T21:16:09+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Trump-1280x853.jpeg",
     "source_name": "GIZMODO.COM"
   }
 ]
