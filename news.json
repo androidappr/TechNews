@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/cool-tech/students-hack-starlink-to-show-that-the-satellite-dish-can-be-hacked-without-physical-access/",
+    "title": "Students hack Starlink to show that the satellite dish can be hacked without physical access",
+    "description": "Two TU Wien students found a way to take full control of a Starlink dish. Here's how they did it, and whether yours is still at risk.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-29T05:01:04+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Starlink-terminal.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/wearables/oxtak-is-a-new-breed-of-smartwatch-that-puts-an-unfiltered-ai-agent-at-the-center-of-everything/",
     "title": "Oxtak is a new breed of smartwatch that puts an unfiltered AI agent at the center of everything",
     "description": "The Oxtak Watch puts Grok Bot on your wrist and skips phone pairing entirely, but the AI could cost more than the watch.",
@@ -214,7 +226,6 @@
     "title": "Brains of study participants adapted to a robotic thumb in just a week",
     "description": "Participants in a new study adjusted impressively quickly to having a third thumb attached to their palms.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-29T01:00:00+00:00",
@@ -226,7 +237,6 @@
     "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
     "description": "Financial Times:\nRein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes  —  Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T00:50:32+00:00",
@@ -2255,16 +2265,5 @@
     "pub_date": "2026-12-28T12:18:50+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/samsung-digital-city-suwon-headquarters-gate.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261228/p12#a261228p12",
-    "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
-    "description": "Elisabeth Rosenthal / Washington Post:\nA look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor  —  One patient owed over $700 after her appointment bill included a test she never took.  —  In February, Camila Francolin went …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-28T12:05:01+00:00",
-    "image_url": "http://www.techmeme.com/261228/i12.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
