@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+    "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+    "description": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an SEC filing.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-29T21:30:28+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Gemini-1280x853.jpeg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/nvidia-chips-found-in-iranian-drones-that-attacked-us-soldiers-thought-to-have-travelled-there-from-asia",
     "title": "Nvidia chips found in Iranian drones that attacked US soldiers, having possibly travelled there from Asia",
     "description": "Nvidia processors discovered in Iranian drones expose weaknesses in American export controls, with Asian intermediaries reportedly supplying restricted chips to military buyers.",
@@ -9,6 +21,18 @@
     "pub_date": "2026-12-29T21:25:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/xm2FoydEcmYtb54jdHMDfT-1920-80.png",
     "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.cnet.com/tech/mobile/iphone-2027-details/",
+    "title": "What New Reports Tell Us About Apple’s 2027 iPhone Lineup",
+    "description": "The iPhone 20 display could get a major upgrade as Apple marks the device’s 20th anniversary.",
+    "categories": [
+      "Breaking News",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-29T21:20:37+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1235391605.jpg",
+    "source_name": "CNET.COM"
   },
   {
     "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
@@ -249,6 +273,7 @@
     "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
     "description": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1.\n\n\n\n more…",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T20:00:35+00:00",
@@ -1009,6 +1034,7 @@
     "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
     "description": "Jeff Stone / Bloomberg:\nGoogle says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data  —  Alphabet Inc.'s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-29T16:05:00+00:00",
@@ -2270,28 +2296,5 @@
     "pub_date": "2026-12-29T10:00:35+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/Freenet-Decentralized-Web-Launch-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://gizmodo.com/bill-gates-quietly-created-a-new-nonprofit-with-lobbying-intentions-2000857539",
-    "title": "Bill Gates Quietly Created a New Nonprofit With Lobbying Intentions",
-    "description": "A $10 billion donation made Gates Global Philanthropy one of America’s largest 501(c)4 nonprofits.",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-29T10:00:02+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/08/BillGates-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-    "title": "The Worst Hacks of 2026",
-    "description": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-29T10:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
-    "source_name": "WIRED.COM"
   }
 ]
