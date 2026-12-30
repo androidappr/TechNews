@@ -1,5 +1,31 @@
 [
   {
+    "link": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+    "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+    "description": "Google expects contract chipmakers such as TSMC to make about as many AI chips for it in 2027 as they make for Nvidia, Reuters reported on Tuesday. The news agency cited two unnamed people who know Google’s plans. Google declined to comment, and Nvidia did not respond to Reuters. Google designs its own AI chips,",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-30T13:38:49+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/google-headquarters-glass-facade-logo-birch-tree.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/1x-neo-home-robot-first-deliveries-friends-family",
+    "title": "1X ships its first home robots, but only to friends and family",
+    "description": "1X has delivered its first NEO home robots, but only to friends and family of the company who had already ordered one. It has no date yet for its other customers. Chief executive Bernt Børnich announced the deliveries in a year-end letter on 29 December, two days before the company’s own deadline. 1X, which began",
+    "categories": [
+      "AI & Machine Learning",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T13:30:37+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/1x-neo-robot-older-man-arm-around-shoulders.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261230/p21#a261230p21",
     "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
     "description": "Pranav Mathur / Reuters:\nNRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW  —  NRG Energy (NRG.N) on Wednesday signed a 15-year deal to supply about 1 GW of power to a cloud and AI hyperscaler in Texas …",
@@ -704,7 +730,6 @@
     "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
     "description": "Mark Anderson / Bloomberg:\nFiling: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027  —  SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T09:35:02+00:00",
@@ -1598,7 +1623,7 @@
   },
   {
     "link": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
-    "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+    "title": "Two of Google’s Most Powerful AI Models Were Stolen Over Christmas",
     "description": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an SEC filing.",
     "categories": [
       "AI & Machine Learning"
@@ -2241,28 +2266,5 @@
     "pub_date": "2026-12-29T17:45:00+00:00",
     "image_url": "http://www.techmeme.com/261229/i14.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/spacex-lunarlink-moon-satellite-network-605-fcc",
-    "title": "SpaceX wants to build a 605-satellite Starlink for the Moon",
-    "description": "SpaceX wants to build a version of Starlink for the Moon. On Monday, it asked the US regulator for permission to launch 605 satellites that would connect people, rovers, and spacecraft on the lunar surface and on the way there. It calls the network Lunarlink. SpaceX had not disclosed the network before, Bloomberg reported on",
-    "categories": [
-      "Business & Startups",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-29T17:40:18+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/earth-setting-behind-moon-artemis-ii.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/scientists-link-widely-used-drugs-to-a-common-heart-rhythm-problem-2000858064",
-    "title": "Scientists Link Widely Used Drugs to a Common Heart Rhythm Problem",
-    "description": "Recent research has found a link between anticholinergic drugs and a higher risk of atrial fibrillation.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T17:30:09+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Pills-and-bottle-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
