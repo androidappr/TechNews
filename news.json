@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+    "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
+    "description": "Anthropic’s new rule on data retention for Claude Opus 5.6 is angering some business customers, The Information reported on Tuesday. Many had a promise that the company would not store what they send to Claude. For its newest Opus model, that promise no longer applies by default. Anthropic calls that promise zero data retention. Without",
+    "categories": [
+      "AI & Machine Learning",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T17:31:19+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/anthropic-sign-office-building-entrance.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/dune-part-three-will-open-in-china-after-all-2000858887",
     "title": "‘Dune: Part Three’ Will Open in China After All",
     "description": "Controversy arose after the costume designer for Denis Villeneuve's sci-fi epic said the Dalai Lama had served as an inspiration.",
@@ -20,6 +32,17 @@
     "pub_date": "2026-12-30T17:26:41+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/05w3bf0dChx1QQML6s1WvK4/hero-image.png",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+    "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+    "description": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
+    "categories": [
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-30T17:24:54+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg",
+    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://www.techradar.com/entertainment/disney-world-is-using-surprisingly-simple-tech-to-reinvent-one-of-its-most-iconic-attractions",
@@ -817,7 +840,6 @@
     "description": "Google expects contract chipmakers such as TSMC to make about as many AI chips for it in 2027 as they make for Nvidia, Reuters reported on Tuesday. The news agency cited two unnamed people who know Google’s plans. Google declined to comment, and Nvidia did not respond to Reuters. Google designs its own AI chips,",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware",
       "Social & Media"
     ],
@@ -1272,17 +1294,6 @@
     "source_name": "TECHMEME.COM"
   },
   {
-    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-    "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
     "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
     "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
@@ -1292,6 +1303,17 @@
     ],
     "pub_date": "2026-12-30T11:30:00+00:00",
     "image_url": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+    "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2245,27 +2267,5 @@
     "pub_date": "2026-12-29T23:18:55+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/02eK8Au9hjBkNOZmtDn55uk/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
-    "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-    "description": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T23:11:35+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
-    "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-    "description": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T23:05:08+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
