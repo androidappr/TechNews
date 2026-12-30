@@ -1,5 +1,42 @@
 [
   {
+    "link": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+    "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
+    "description": "Alexandr Wang, who runs AI at Meta, told a room of startup founders this summer that AI will make people like them obsolete, and called humans “so stupid”. The New York Times obtained a recording of the private event and published parts of it on Tuesday. “AI is definitely going to be better at building",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Social & Media"
+    ],
+    "pub_date": "2026-12-30T11:39:22+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/alexandr-wang-jul-2025.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+    "title": "Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe",
+    "description": "No threat actors have yet claimed responsibility for the theft.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T11:35:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/jkHErKeeCcwM22cip6uTEe-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/cars/teslas-top-rival-unleashes-electric-sports-car-that-humbles-the-top-dogs-at-price-tech-and-performance/",
+    "title": "Tesla’s top rival unleashes electric sports car that humbles the top dogs at price, tech, and performance",
+    "description": "BYD's Denza Z packs 1,582 horsepower and a Nürburgring record, yet it costs far less than a basic Porsche 911 in China.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:32:14+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/denza-z-racing-nurburgring-featured.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261230/p17#a261230p17",
     "title": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times)",
     "description": "New York Times:\nSources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her  —  Alice Huang stepped out of the heat and into the air-conditioned lobby of Ocean Financial Centre in Singapore's central business district on June 24, 2025.",
@@ -9,6 +46,30 @@
     "pub_date": "2026-12-30T11:30:07+00:00",
     "image_url": "http://www.techmeme.com/261230/i17.jpg",
     "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+    "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+    "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+    "categories": [
+      "Breaking News",
+      "Government & Policy",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-30T11:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+    "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+    "source_name": "WIRED.COM"
   },
   {
     "link": "https://www.techmeme.com/261230/p16#a261230p16",
@@ -45,6 +106,17 @@
     "source_name": "THEVERGE.COM"
   },
   {
+    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+    "title": "Focal Diva Mezza Utopia Review: A Class of One",
+    "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
     "description": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
@@ -55,17 +127,6 @@
     ],
     "pub_date": "2026-12-30T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-    "title": "Focal Diva Mezza Utopia Review: A Class of One",
-    "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -844,17 +905,6 @@
     "source_name": "ENGADGET.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-30-december-2026",
-    "title": "NYT Strands hints and answers for Wednesday, December 30 (game #1032)",
-    "description": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-30T00:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-30-december-2026",
     "title": "Quordle hints and answers for Wednesday, December 30 (game #1801)",
     "description": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
@@ -863,6 +913,17 @@
     ],
     "pub_date": "2026-12-30T00:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-30-december-2026",
+    "title": "NYT Strands hints and answers for Wednesday, December 30 (game #1032)",
+    "description": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-30T00:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -1042,18 +1103,6 @@
     "pub_date": "2026-12-29T23:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/H8VXXfcHzWUzCUjNCkoPNY-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
-    "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-    "description": "He also described the company's previous AI work as a \"s**t show.\"",
-    "categories": [
-      "AI & Machine Learning",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-29T22:49:58+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
-    "source_name": "ENGADGET.COM"
   },
   {
     "link": "https://gizmodo.com/the-hunger-games-sunrise-on-the-reaping-is-now-on-digital-and-a-lavish-physical-release-is-coming-2000858451",
@@ -2192,50 +2241,6 @@
     ],
     "pub_date": "2026-12-29T16:03:36+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/apple-logo-glass-store-facade-dusk-silhouettes.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-29-cosy-family-christmas-tree-storage-bag-deal",
-    "title": "Stow your Christmas tree with this $10 storage bag",
-    "description": "As of Dec. 29,  get the Cosy Family Christmas tree storage bag at Amazon for $9.99,",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T16:02:44+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/04tFILDII1qwgCo1sAZPbNT/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-    "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-29T16:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.techradar.com/computing/software/the-ram-crisis-could-have-an-unexpected-upside-in-2027-better-software",
-    "title": "The RAM crisis could have an unexpected upside in 2027 – better software",
-    "description": "The RAM crisis has been awful in 2026, but could 2027 bring the unexpected benefit of better software?",
-    "categories": [
-      "Software & Apps"
-    ],
-    "pub_date": "2026-12-29T16:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ErELMBTefc8hgJCoGTJjuH-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/liberty-global-wyre-stake-ardian-711m-belgium-broadband",
-    "title": "Liberty Global sells control of Belgian broadband network Wyre for €711M",
-    "description": "Liberty Global has agreed to sell most of its stake in Wyre, the company that owns the broadband network behind Telenet in Belgium. The French investment firm Ardian will pay €711M for 56.8% of it, Liberty Global said on Tuesday. The price values all of Wyre’s shares at about €1.25bn. But the company also carries",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-29T15:55:51+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/blue-fibre-optic-light-strands-abstract.avif",
     "source_name": "THENEXTWEB.COM"
   }
 ]
