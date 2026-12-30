@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+    "title": "NSA names encryption at risk from AI, and much of the web relies on it",
+    "description": "The US government has named the types of encryption that recent AI discoveries put at risk. One of them, P-256, is in wide use across the web. Companies should replace all of them faster than planned, the National Security Agency and four other agencies said in a joint statement on Wednesday. Computers use these methods",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T23:10:43+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/nsa-headquarters-fort-meade-night.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+    "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+    "description": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T23:09:50+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+    "title": "Hackers also tried to break into Anthropic and failed, Reuters reports",
+    "description": "Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The company has seen no sign that anything was stolen, the source said. The source said that the attempts did not affect Anthropic’s source",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T23:03:00+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
+    "title": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
+    "description": "Joseph Culp, who starred in the shelved 1994 'Fantastic Four' film as Doctor Doom, is asking fans to sign a petition lobbying for its release.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T23:00:42+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Joseph-Culp-Avengers-Doomsday-premiere-main-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/quote-of-the-day-by-tech-veteran-mo-gawdat-ai-isnt-the-real-threat-human-choices-are-grounding-collective-worries-about-ai-in-context",
+    "title": "Quote of the day by tech veteran Mo Gawdat: \"AI isn't the real threat, human choices are\"",
+    "description": "Although AI is increasingly capable of performing impressive tasks, it remains a tool that can be wielded for good or bad",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T23:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/93DxrwiHav2VXZUDUbLphd-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
     "title": "The EPA won’t pull the plug on its online archive just yet",
     "description": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on",
@@ -317,7 +377,6 @@
     "title": "Bets on war, deaths, terrorism banned under new law",
     "description": "Trump signs DEATH BETS Act into law, banning specific types of trading that were previously regulated by the Commodity Futures Trading Commission.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T20:58:26+00:00",
@@ -500,7 +559,6 @@
     "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
     "description": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex®",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T19:07:59+00:00",
@@ -513,7 +571,6 @@
     "description": "D-Link, known for its home routers, has launched four data centre switches and seven optical parts for AI and cloud networks. It gave no prices and named no customers. The launch is part of a plan to win business from smaller AI data centres, after sales fell for three years in a row. D-Link, known",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Business & Startups"
     ],
     "pub_date": "2026-12-30T19:07:53+00:00",
@@ -525,6 +582,7 @@
     "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
     "description": "A.J. Vicens / Reuters:\nSource: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen  —  Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T19:05:00+00:00",
@@ -692,17 +750,6 @@
     "source_name": "TECHRADAR.COM"
   },
   {
-    "link": "https://www.techradar.com/how-to-watch-the-secret-genius-of-the-traitors-online",
-    "title": "How to watch 'The Secret Genius of The Traitors' online from anywhere – stream for free",
-    "description": "Professor Hannah Fry puts trust, betrayal and deception under the microscope. Here's how to watch 'The Secret Genius of the Traitors' online from anywhere, and for free in the UK.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/bKa4783FP2NpbFBpn9VzSN-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/phones/robots-trypophobia-and-trump-2026-was-a-mix-of-weird-and-wonderful-phones-here-are-5-of-the-strangest-ranked",
     "title": "5 weirdest phones of 2026 — from the Honor Robot Phone to the Trump Mobile T1",
     "description": "I've ranked the 5 weirdest smartphones of 2026, from the Honor Robot Phone to the Trump Mobile T1.",
@@ -711,6 +758,17 @@
     ],
     "pub_date": "2026-12-30T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/T842an9q5yCfgxENjd59W5-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/how-to-watch-the-secret-genius-of-the-traitors-online",
+    "title": "How to watch 'The Secret Genius of The Traitors' online from anywhere – stream for free",
+    "description": "Professor Hannah Fry puts trust, betrayal and deception under the microscope. Here's how to watch 'The Secret Genius of the Traitors' online from anywhere, and for free in the UK.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/bKa4783FP2NpbFBpn9VzSN-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -926,7 +984,6 @@
     "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
     "description": "Cassandra Dumay / Politico:\nTrump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death  —  President Donald Trump signed into law bipartisan legislation banning prediction markets from offering trading tied to terrorism …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T17:05:00+00:00",
@@ -991,8 +1048,8 @@
   },
   {
     "link": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
-    "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
-    "description": "Engineers at Elon Musk’s SpaceX secretly used Anthropic’s Claude models to train their own chatbot, Grok, The New York Times reported on Wednesday. SpaceX used Claude to improve Grok for more than a year. Last month, Anthropic complained, and SpaceX told its engineers that their access was over. Tesla’s engineers lost Claude too, but got",
+    "title": "Musk disputes report on SpaceX’s use of Claude to train Grok",
+    "description": "Update, 30 December Elon Musk has disputed the report on X. We have added his response, the long-term deal that he says Tesla signed with Anthropic, and what Anthropic’s terms say about who owns customers’ data. Engineers at Elon Musk’s SpaceX secretly used Anthropic’s Claude models to train their own chatbot, Grok, The New York",
     "categories": [
       "AI & Machine Learning",
       "Business & Startups"
@@ -2217,61 +2274,5 @@
     "pub_date": "2026-12-30T10:15:02+00:00",
     "image_url": "http://www.techmeme.com/261230/i14.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/most-london-businesses-expect-big-profits-in-2027-with-ai-playing-a-key-role",
-    "title": "Most London businesses expect big profits in 2027 — with AI playing a key role",
-    "description": "Businesses face rising prices, and they can’t all be passed on to customers – but AI could help.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T10:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/cvUbbQwxuHbLsEVEuaWGcL-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
-    "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
-    "description": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
-    "categories": [
-      "Government & Policy",
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-30T10:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b2a9ef42a46246f0c62fb02/master/pass/GettyImages-2291885807.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://mashable.com/life/mark-rober-schooled-made-netflix-think-like-youtube",
-    "title": "How Mark Rober made Netflix think like YouTube",
-    "description": "The YouTube star talks to Mashable about the science of storytelling, his new Netflix series \"Schooled!,\" and what Hollywood can learn from digital creators.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T10:00:00+00:00",
-    "image_url": "https://cdn.ex.co/transformations-account/production/a0be6317-e085-43f9-8cb5-7b125d25af4b/6177bf09-e43a-4b9b-9866-c8c2d583c818/master.m3u8",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/dec-30-hostdeal-unlimited-plan-lifetime-subscription",
-    "title": "Host unlimited websites for life with a single $129.97 payment",
-    "description": "Manage multiple websites without recurring hosting fees with Hostdeal's $129.97 lifetime plan, featuring unlimited storage, bandwidth, and daily backups.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/0675bMDKVsf04A5RX73UpJe/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/best-horror-movies-2026-list",
-    "title": "Best horror movies of 2026, and where to stream them now",
-    "description": "From \"Obsession\" and \"Backrooms\" to the scary under-seen gems you can't miss, here are the best horror movies of 2026 so far.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T10:00:00+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01wanK8e5dd4HQ5lOY6up8F/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
