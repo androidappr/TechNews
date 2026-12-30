@@ -1,5 +1,92 @@
 [
   {
+    "link": "https://thenextweb.com/news/roll-call-iphone-attack-code-darksword-2000-websites",
+    "title": "Roll Call and 2,000 websites carried iPhone attack code, ReconX says",
+    "description": "Roll Call, a news site that covers the US Congress, loaded iPhone attack code for its readers this week, security firm ReconX says. It found the same kind of code, or a script that leads to it, on more than 2,000 websites. On an iPhone with old software, opening a page can be enough. Someone",
+    "categories": [
+      "Cybersecurity & Privacy",
+      "Gadgets & Hardware",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2026-12-30T17:11:24+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/app-store-icon-iphone-home-screen-close-up.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model",
+    "title": "Alibaba says its new AI can edit an image 100 times without spoiling it",
+    "description": "Alibaba has launched Qwen-Image-3.5, an AI image model that it says keeps the rest of a picture intact through more than 100 edits. It charges $0.012 for a 1K image and ranks near the top for editing in blind votes on Arena. Alibaba has published no measurements to back the 100-edit claim, and the model",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-30T17:10:38+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/qwen-logo-phone-alibaba-logo-orange-screen.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/big-tech-giants-are-offering-huge-salaries-on-community-manager-jobs-in-areas-with-new-data-centers-up-to-usd295-000-on-offer-as-companies-look-to-win-over-local-residents",
+    "title": "Big tech giants are offering huge salaries on 'community manager' jobs in areas with new data centers — up to $295,000 on offer as companies look to win over local residents",
+    "description": "The world’s biggest tech giants are struggling with local opposition to data center projects.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T17:10:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/h9FPaFYfhhJphNafgKnCET-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+    "title": "The worst hacks, breaches, and cyberattacks of 2026",
+    "description": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-30T17:05:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261230/p28#a261230p28",
+    "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
+    "description": "Cassandra Dumay / Politico:\nTrump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death  —  President Donald Trump signed into law bipartisan legislation banning prediction markets from offering trading tied to terrorism …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T17:05:00+00:00",
+    "image_url": "http://www.techmeme.com/261230/i28.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/snap-settlement-39-attorneys-general-teens-90-minute-limit",
+    "title": "Snap to pay up to $500M and limit US teens to 90 minutes a day",
+    "description": "Snap will pay up to $500M in a settlement with US states over child safety on Snapchat. Teenagers in those states will get a default limit of 90 minutes a day and a block on feeds at night. Chats are exempt from both. Snap signed the deal on Tuesday with 38 attorneys general, and reached",
+    "categories": [
+      "Social & Media",
+      "Software & Apps"
+    ],
+    "pub_date": "2026-12-30T17:02:42+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/snapchat-app-store-page-tablet-stylus.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://gizmodo.com/lg-gram-pro-17-laptop-2000858873",
+    "title": "LG Stresses How Thin It Can Make a Laptop Before It Stops Making Sense",
+    "description": "LG has chopped several grams of weight off its latest Gram laptops, even with an RTX 5060 GPU.",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-30T17:00:49+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/LG-Gram-Pro-17-with-RTX-Graphics-1-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techradar.com/entertainment/football/watch-man-utd-vs-sunderland-premier-league-2026-27",
     "title": "How to watch Man Utd vs Sunderland: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
     "description": "How you can watch Man Utd vs Sunderland in the Premier League online from anywhere in the world with TV channels, kick-off time included.",
@@ -415,7 +502,7 @@
   },
   {
     "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-    "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
+    "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
     "description": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
     "categories": [
       "Tech News"
@@ -734,8 +821,7 @@
     "title": "AI chatbots don’t want to argue with you, even if it means giving bad medical advice",
     "description": "AI chatbots can give solid health advice at first, but a new study found they often cave when you push back. Here’s what to know before you ask one about your symptoms.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-30T13:05:16+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/stethoscope-on-blue-background.jpg?resize=440%2C292&ssl=1",
@@ -873,6 +959,7 @@
     "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
     "description": "Qwen:\nAlibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images  —  · QwenTeam丨Translations:.体中文  —  Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing.",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T12:35:01+00:00",
@@ -1096,6 +1183,17 @@
     "source_name": "TECHMEME.COM"
   },
   {
+    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+    "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:30:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
     "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
     "description": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
@@ -1108,22 +1206,10 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-    "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.techmeme.com/261230/p16#a261230p16",
     "title": "Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)",
     "description": "Wall Street Journal:\nSources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines  —  The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T11:10:13+00:00",
@@ -1153,6 +1239,17 @@
     "source_name": "THEVERGE.COM"
   },
   {
+    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+    "title": "Focal Diva Mezza Utopia Review: A Class of One",
+    "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
     "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
     "description": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
@@ -1162,17 +1259,6 @@
     ],
     "pub_date": "2026-12-30T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-    "title": "Focal Diva Mezza Utopia Review: A Class of One",
-    "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2181,82 +2267,5 @@
     "pub_date": "2026-12-29T22:15:22+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2261973888.jpeg",
     "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261229/p21#a261229p21",
-    "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
-    "description": "Jeffrey Kampman / Tom's Hardware:\nChina's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability  —  Moore Threads throws down with the most VRAM of any consumer GPU. … Chinese GPU and AI accelerator company Moore Threads …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T22:10:01+00:00",
-    "image_url": "http://www.techmeme.com/261229/i21.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261229/p20#a261229p20",
-    "title": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
-    "description": "Douglas Gillison / Reuters:\nA US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures  —  A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms Kalshi …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T22:00:46+00:00",
-    "image_url": "http://www.techmeme.com/261229/i20.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-30-puzzle-2020/",
-    "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 30, #2020",
-    "description": "Need a Wordle hint today? Get spoiler-free hints for NYT Wordle #2020 on Wednesday, Dec. 30, then the answer, plus yesterday’s word.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-29T22:00:23+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-30-puzzle-1032/",
-    "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 30, #1032",
-    "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1032 on Wednesday, Dec. 30.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2026-12-29T22:00:02+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/samsung-galaxy-s27-ultra-latest-rumors-release-timeline-cameras-features",
-    "title": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes",
-    "description": "Samsung's new flagship smartphone, the Samsung Galaxy S27 Ultra, is likely coming in February, and it's already leaking.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T21:50:08+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05YKiwoE5McXmi1zQ8qzP52/hero-image.webp",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261229/p19#a261229p19",
-    "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
-    "description": "glib*hit:\nResearchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password  —  For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-29T21:50:00+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
-    "title": "Two of Google’s Most Powerful AI Models Were Stolen Over Christmas",
-    "description": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an SEC filing.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-29T21:30:28+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Gemini-1280x853.jpeg",
-    "source_name": "GIZMODO.COM"
   }
 ]
