@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.digitaltrends.com/wearables/samsung-galaxy-buds-hearing-aid-us-rollout/",
+    "title": "Samsung’s Galaxy Buds Pro can finally double as hearing aids in the US",
+    "description": "One thing that always impresses me about Apple’s AirPods Pro is the ability to use them as hearing aids. Well, a little over two years after the feature’s debut on the second-gen AirPods Pro, Samsung is finally extending the same courtesy to its Galaxy Buds in the US. A few months after receiving FDA clearance",
+    "categories": [
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2026-12-30T04:11:47+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/DT-2026-08-11T203707.446.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/",
     "title": "Higgsfield wants to turn your Claude chat into a creative studio",
     "description": "Higgsfield MCP 3.0 Brings Anime, 3D Model, Roblox, and Music Generation to Claude",
@@ -236,7 +247,6 @@
     "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
     "description": "Laura Bratton / The Information:\nAnthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies  —  Anthropic is already under fire from some users over limits it introduced with its newest AI model.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T00:05:00+00:00",
@@ -248,7 +258,6 @@
     "title": "IBM joins California’s push to train students in quantum computing",
     "description": "IBM will help to train about 410 students in quantum software through two California projects, led by UCLA and Cal State Long Beach. Each gets $100,000 from a $5M state programme. California also plans a $23.5M network of shared quantum labs, but that agreement is still pending. IBM will help California train students in quantum",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T00:04:44+00:00",
@@ -260,8 +269,7 @@
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-30T00:02:26+00:00",
     "image_url": null,
@@ -2250,17 +2258,5 @@
     "pub_date": "2026-12-29T13:29:18+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Moore-Threads-MTT-S180.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/citrix-endpoint-management-cloud-breach-credentials",
-    "title": "Hacker breached Citrix’s cloud using a flaw CISA flagged 36 days earlier",
-    "description": "Citrix has confirmed that an attacker broke into its Endpoint Management cloud service on Christmas Eve and copied customer data. The stolen data can include login credentials, access tokens, and API keys. Companies use the service to manage the phones and computers of their staff. The attacker got in through a known flaw, Citrix said",
-    "categories": [
-      "Cybersecurity & Privacy",
-      "Mobile & Telecom"
-    ],
-    "pub_date": "2026-12-29T13:28:05+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/hand-holding-smartphone-lines-of-code-unsplash.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
