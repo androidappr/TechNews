@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T14:28:47+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261230/p23#a261230p23",
+    "title": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
+    "description": "The Information:\nSources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development  —  When Intel CEO Lip-Bu Tan was interviewed on stage last month by investor Gavin Baker, Tan talked about putting together …",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T14:25:02+00:00",
+    "image_url": "http://www.techmeme.com/261230/i23.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
+    "title": "France tells people to expect more online shutdowns as cyberattacks surge",
+    "description": "French Prime Minister Sébastien Lecornu has told the public to expect more temporary shutdowns of online public services, as cyberattacks on the country surge. He posted the warning on X on Wednesday, franceinfo reported. Hours earlier, a hacker had taken over the home pages of the National Assembly and the parliamentary elections website. Lecornu called",
+    "categories": [
+      "AI & Machine Learning",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-30T14:20:14+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/french-national-assembly-chamber-empty-red-seats.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261230/p22#a261230p22",
     "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
     "description": "Jonathan Weil / Wall Street Journal:\nHow a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks  —  Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess",
@@ -620,17 +656,6 @@
     "source_name": "THEVERGE.COM"
   },
   {
-    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-    "title": "Focal Diva Mezza Utopia Review: A Class of One",
-    "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
     "description": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
@@ -641,6 +666,17 @@
     ],
     "pub_date": "2026-12-30T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+    "title": "Focal Diva Mezza Utopia Review: A Class of One",
+    "description": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-30T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2232,40 +2268,5 @@
     "pub_date": "2026-12-29T18:10:40+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/03/airpods-max-2-review-05-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-    "description": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-    "categories": [
-      "Science & Environment"
-    ],
-    "pub_date": "2026-12-29T18:10:01+00:00",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
-    "source_name": "ARSTECHNICA.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
-    "title": "AWS ends discounts on new AI chip bookings, The Register reports",
-    "description": "Amazon Web Services has stopped its biggest customers from using their negotiated discounts on new bookings of AI chips. It made the change on Monday by adding two lines to a list that its contracts refer to, The Register reported. Corey Quinn, a cloud economist who writes a column for the site, spotted it. He",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-29T18:09:42+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/aws-logo-gitex-global-2026-dubai-1.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents",
-    "title": "Wand AI buys Quantillium to feed company filings to its AI agents",
-    "description": "Wand AI has acquired Quantillium, which standardises corporate filings from more than 50,000 listed companies in 58 countries, for an undisclosed price. Wand plans to use the data so its autonomous AI agents can do financial research, credit checks and due diligence, within set permissions. Wand AI, a Palo Alto startup that builds autonomous AI",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-29T18:06:51+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
