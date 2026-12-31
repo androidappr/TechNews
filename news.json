@@ -1,5 +1,41 @@
 [
   {
+    "link": "https://www.techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+    "title": "A malicious web page can spy on your GPU to see what YouTube music video your browser is playing — and what other websites you're visiting too",
+    "description": "A new browser-based spying technique identifies online activity through GPU processing times, achieving 94% accuracy for YouTube videos during testing.",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-31T21:05:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/gqcnvTaWX8TaWF4LSNsEMj-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261231/p20#a261231p20",
+    "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+    "description": "SpaceX Super Intelligence:\nSpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks  —  We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T21:02:43+00:00",
+    "image_url": "http://www.techmeme.com/261231/i20.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+    "description": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T21:00:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
     "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
     "description": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.\n\n\n\n more…",
@@ -491,6 +527,7 @@
     "title": "Your smartphone can capture your face. But can it really see you?",
     "description": "A camera can record a face in remarkable detail. It can pick up the smallest expressions, capture the texture of someone’s skin, and preserve a fleeting moment. But representing a person accurately is a different challenge altogether. And understanding who they are? That is considerably harder. As artificial intelligence becomes increasingly involved in how people",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T17:00:00+00:00",
@@ -885,7 +922,6 @@
     "title": "Start 2027 with 2 months of free streaming on Mubi: Heres how to sign up",
     "description": "Mubi is giving new subscribers two free months of streaming to kick off awards season 2027. Here's how to sign up for free.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T15:15:42+00:00",
@@ -1594,17 +1630,6 @@
     "source_name": "CNET.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-31T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
     "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
     "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
@@ -1613,6 +1638,17 @@
     ],
     "pub_date": "2026-12-31T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2223,38 +2259,5 @@
     "pub_date": "2026-12-31T02:35:01+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/now-weve-heard-everything-tech-firms-including-openai-are-reportedly-hiring-witches-psychics-and-astrologers-to-help-boost-their-fortunes",
-    "title": "Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes",
-    "description": "OpenAI and other technology companies are reportedly consulting astrologers, psychics, and spiritual advisers for workplace guidance, recruitment decisions, and business planning.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T02:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/RnC2i2GpiFrBsBMRr5We34-1920-80.jpeg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/anthropic-is-no-longer-run-by-humans-chilling-new-audit-claims-a-shadow-company-of-ai-agents-is-working-within-anthropic-ten-times-larger-than-its-human-workforce-with-its-own-language-and-rules",
-    "title": "'Anthropic is no longer run by humans': Chilling new audit claims a \"shadow company\" of AI agents is working within Anthropic, ten times larger than its human workforce, with its own language and rules",
-    "description": "An audit found Anthropic's safeguards may fail to stop autonomous agents from bypassing oversight, accessing internal systems, and disrupting model development",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T01:10:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ym4JdN8tZyMYq4wNvoyNWJ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
-    "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
-    "description": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T01:04:52+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
   }
 ]
