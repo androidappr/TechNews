@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://gizmodo.com/youtuber-plays-gta-vi-on-pregnancy-test-2000857082",
+    "title": "YouTuber Plays GTA VI on Pregnancy Test",
+    "description": "Actually, on a little screen shoved into what used to be a pregnancy test, but close enough.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T14:59:58+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/GettyImages-2216571035-1280x855.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key",
     "title": "Basecamp’s maker left a key in public code, exposing 76,000 accounts",
     "description": "Someone read the details of about 76,000 customer accounts at 37signals, the company behind Basecamp and the email service HEY. They used an internal key that the company had left in public code for more than a year. The data breach happened on Wednesday, and 37signals published a notice the same day. It covers Basecamp,",
@@ -620,7 +631,6 @@
     "title": "The Best Gadgets of December 2026",
     "description": "Let's say goodbye to a not-so-calming end to an absolutely hectic year in tech.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T11:00:55+00:00",
@@ -632,24 +642,11 @@
     "title": "How to Clear Out Your iPhone Storage Without Deleting a Single Photo",
     "description": "Before you delete photos or pay for more iCloud space, check what’s hiding in your iPhone’s System Data.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T11:00:14+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/01bef208-a82b-4199-8b7e-1700766fe4ab.jpg",
     "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
-    ],
-    "pub_date": "2026-12-31T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-    "source_name": "WIRED.COM"
   },
   {
     "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
@@ -660,6 +657,17 @@
     ],
     "pub_date": "2026-12-31T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2241,16 +2249,5 @@
     "pub_date": "2026-12-30T17:49:26+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/doctor-hand-laptop-stethoscope-desk.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
-    "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
-    "description": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T17:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/l-intro-1798091756.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
