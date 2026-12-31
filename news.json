@@ -1,5 +1,31 @@
 [
   {
+    "link": "https://thenextweb.com/news/basecamp-data-breach-37signals-public-key",
+    "title": "Basecamp’s maker left a key in public code, exposing 76,000 accounts",
+    "description": "Someone read the details of about 76,000 customer accounts at 37signals, the company behind Basecamp and the email service HEY. They used an internal key that the company had left in public code for more than a year. The data breach happened on Wednesday, and 37signals published a notice the same day. It covers Basecamp,",
+    "categories": [
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-31T14:42:57+00:00",
+    "image_url": "https://media.thenextweb.com/2026/10/source-code-terminal-dark-monitor-close-up.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts",
+    "title": "China warns again that AI hackers are stealing from company bank accounts",
+    "description": "China’s industry ministry warned on Thursday that hackers are using AI tools to steal money straight from company bank accounts. It is Beijing’s second urgent alert in three days, the South China Morning Post reported. The police ministry issued the first on Tuesday. The attackers do not break into the bank. They take over a",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-31T14:36:28+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/hands-typing-laptop-keyboard-desk-monitor.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://gizmodo.com/a-mysterious-germ-may-have-killed-a-dog-in-illinois-scientists-want-to-know-if-its-spreading-2000858322",
     "title": "A Mysterious Germ May Have Killed a Dog in Illinois. Scientists Want to Know If It’s Spreading",
     "description": "The dog was infected by bacteria related to those that can cause scrub typhus in humans.",
@@ -535,6 +561,7 @@
     "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
     "description": "Marcus Mendes / 9to5Mac:\n37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products  —  37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T11:25:00+00:00",
@@ -687,7 +714,6 @@
     "title": "US lists which cybersecurity standards are most at risk from AI cracking",
     "description": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T10:42:58+00:00",
@@ -2226,27 +2252,5 @@
     "pub_date": "2026-12-30T17:45:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/l-intro-1798091756.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/football/watch-aston-villa-vs-liverpool-premier-league-2026-27",
-    "title": "How to watch Aston Villa vs Liverpool: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture",
-    "description": "How you can watch Aston Villa vs Liverpool in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T17:45:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Z8bdzH83GhYQqwrdQBA3q-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://mashable.com/life/dec-30-planners-2027-deals",
-    "title": "Some of the best 2027 planners are on sale for up to 60% off — shop Papier, Moleskine, Muji, and more",
-    "description": "Save on 2027 planners at Papier, Plum Paper, Rifle Paper Co., and more. Some planners are on sale for up to 60% off.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T17:38:03+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/06e6dSE6ROXZx6FXiZ9xyAS/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
   }
 ]
