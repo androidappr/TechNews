@@ -1,5 +1,65 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "title": "AI is coming up with math that even experts find strange",
+    "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-31T19:27:58+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+    "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+    "description": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T19:26:08+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "title": "What made California storms bad enough to postpone the Rose Parade",
+    "description": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-31T19:24:54+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
+    "link": "https://gizmodo.com/bitcoin-takes-major-step-toward-securing-itself-against-quantum-ai-attacks-2000859286",
+    "title": "Bitcoin Takes Major Step Toward Securing Itself Against Quantum, AI Attacks",
+    "description": "A revised plan indicates many Bitcoin developers aren’t ready to fully trust vague NSA warnings.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T19:23:17+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/05/Crypto-Wallet-Bitcoin-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row",
+    "title": "Nice work if you can get it — Samsung semiconductor employees receive a 100% bonus on their base salary for the second half-year in a row",
+    "description": "Samsung's semiconductor employees are receiving substantial bonuses from AI-driven profits, while smaller payouts elsewhere fuel dissatisfaction and workplace disagreements across divisions.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T19:20:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/9fhTGWBUia58Vmnd4GGXZB-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261231/p16#a261231p16",
     "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
     "description": "Tibo / @thsottiaux:\nOpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature  —  On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
@@ -15,7 +75,6 @@
     "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
     "description": "Clark Holton / Mooth:\nSecurity company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics  —  Copy as Markdown  —  Picture a careful developer working inside a proprietary Git repository.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T19:10:01+00:00",
@@ -537,7 +596,6 @@
     "title": "Arm-powered Windows 11 laptops are going from strength to strength, and 2027 could be the year Intel and AMD lose their biggest advantage",
     "description": "Arm-based chips are finally making big gains with Windows 11 laptops, and if they can nail PC game compatibility, AMD and Intel should be worried.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T16:00:00+00:00",
@@ -643,7 +701,6 @@
     "title": "Top tech of the year: these are the 5-star gadgets we tested in 2026",
     "description": "We tested around 1,000 gadgets this year — here are the shining stars that earned a perfect score.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T15:30:00+00:00",
@@ -678,7 +735,6 @@
     "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
     "description": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T15:25:28+00:00",
@@ -690,7 +746,6 @@
     "title": "Europe plans its own astronaut capsule, with a contest as soon as February",
     "description": "Europe wants its own spacecraft to carry astronauts, and the contest to design it could open as early as February. The European Space Agency (ESA) plans to pay three companies for early designs of a crew capsule, European Spaceflight reported. The plan follows a vote in Rome on 15 December. ESA’s member countries agreed to",
     "categories": [
-      "Breaking News",
       "Business & Startups",
       "Science & Environment"
     ],
@@ -766,17 +821,6 @@
     "source_name": "ANDROIDCENTRAL.COM"
   },
   {
-    "link": "https://www.techradar.com/televisions/2026-was-supposed-to-be-the-year-of-rgb-mini-led-tvs-but-did-they-live-up-to-the-hype",
-    "title": "2026 was supposed to be the year of RGB mini-LED TVs — but did they live up to the hype?",
-    "description": "RGB mini-LED was the talk of the TV world in 2026, but did it live up to the hype?",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T15:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/qTFSmPpJVqfLuf2HALK6rh-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/computing/websites-apps/i-used-notion-to-run-my-whole-life-in-2026-here-are-my-5-favorite-features-that-i-recommend-for-beginners",
     "title": "I used Notion to run my whole life in 2026 — here are 5 ways to get started",
     "description": "Looking to get started with Notion in 2027? Here are some great ways to get to grips with the flexible, life-organizing software.",
@@ -785,6 +829,17 @@
     ],
     "pub_date": "2026-12-31T15:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/BSJZUAnoLNPoqMJeSUkRrb-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/televisions/2026-was-supposed-to-be-the-year-of-rgb-mini-led-tvs-but-did-they-live-up-to-the-hype",
+    "title": "2026 was supposed to be the year of RGB mini-LED TVs — but did they live up to the hype?",
+    "description": "RGB mini-LED was the talk of the TV world in 2026, but did it live up to the hype?",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T15:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/qTFSmPpJVqfLuf2HALK6rh-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -967,8 +1022,7 @@
     "title": "Novelty fades as Spotify’s biggest AI artists lose two-thirds of their listeners over six months",
     "description": "Data compiled by Soulless Music shows 18 major AI artists dropped from 14.3 million to 4.9 million monthly listeners on Spotify over six months, raising questions about whether they can hold long term attention or not.",
     "categories": [
-      "AI & Machine Learning",
-      "Breaking News"
+      "AI & Machine Learning"
     ],
     "pub_date": "2026-12-31T13:29:17+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2021/09/spotify-app-icon-0921-1.jpg?resize=440%2C292&ssl=1",
@@ -2208,62 +2262,5 @@
     "pub_date": "2026-12-30T23:43:58+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2024/10/A-Statue-of-the-Mysterious-Bitcoin-Inventor-Satoshi-Nakamoto-in-Budapest-Park-1024x683.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan",
-    "title": "China may start small in its answer to US chip law, Bloomberg reports",
-    "description": "China will probably start with small steps when the new US chip law takes effect this weekend, Bloomberg reported on Wednesday. It would keep its harder measures for later. Bloomberg spoke to Chinese government researchers and advisers. The law will block sales of the most powerful AI chips to China, and limit its access to",
-    "categories": [
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-30T23:39:58+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/donald-trump-xi-jinping-zhongnanhai-may-2026.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261230/p33#a261230p33",
-    "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
-    "description": "Stephen Alpher / CoinDesk:\nCoinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months  —  Coinbase said a Christmas Day attacker exploited a flaw in how it credits Solana deposits, draining about $87.5 million of the exchange's own money.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T23:30:01+00:00",
-    "image_url": "http://www.techmeme.com/261230/i33.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil",
-    "title": "Spain holds suspect over traffic authority hack linked to AI tool",
-    "description": "A Barcelona court has ordered a 21-year-old man to be held without bail over the cyberattack on Spain’s traffic authority, the DGT. Police found signs that he used an AI hacking tool to automate it. The Guardia Civil arrested him on Tuesday after searching a home in the city, it said in a statement. The",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-30T23:17:52+00:00",
-    "image_url": "https://media.thenextweb.com/2026/10/laptop-keyboard-blue-light-dark-closeup.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/",
-    "title": "Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles",
-    "description": "NHTSA’s investigation of the Model Y’s doors now also covers the Model S, Model 3, Model X and Cybertruck.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T23:13:27+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/0b1c3af5-e05b-4bbe-8d30-3c15cb6bfce1.jpg",
-    "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
-    "title": "NSA names encryption at risk from AI, and much of the web relies on it",
-    "description": "The US government has named the types of encryption that recent AI discoveries put at risk. One of them, P-256, is in wide use across the web. Companies should replace all of them faster than planned, the National Security Agency and four other agencies said in a joint statement on Wednesday. Computers use these methods",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-30T23:10:43+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/nsa-headquarters-fort-meade-night.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
