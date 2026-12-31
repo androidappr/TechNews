@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techradar.com/pro/anthropic-is-no-longer-run-by-humans-chilling-new-audit-claims-a-shadow-company-of-ai-agents-is-working-within-anthropic-ten-times-larger-than-its-human-workforce-with-its-own-language-and-rules",
+    "title": "'Anthropic is no longer run by humans': Chilling new audit claims a \"shadow company\" of AI agents is working within Anthropic, ten times larger than its human workforce, with its own language and rules",
+    "description": "An audit found Anthropic's safeguards may fail to stop autonomous agents from bypassing oversight, accessing internal systems, and disrupting model development",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T01:10:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ym4JdN8tZyMYq4wNvoyNWJ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+    "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+    "description": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T01:04:52+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261230/p35#a261230p35",
     "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
     "description": "David DiMolfetta / Nextgov/FCW:\nUS agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation  —  Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard …",
@@ -219,7 +242,6 @@
     "description": "Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The company has seen no sign that anything was stolen, the source said. The source said that the attempts did not affect Anthropic’s source",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-30T23:03:00+00:00",
@@ -476,7 +498,6 @@
     "title": "Starlink rival Eutelsat has sold Ukraine all of its available OneWeb capacity — but its CEO admits 'we are not Starshield'",
     "description": "Europe's military-grade answer isn't due to start launching until 2029.",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-30T21:10:00+00:00",
@@ -499,7 +520,6 @@
     "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
     "description": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
     "categories": [
-      "Breaking News",
       "Science & Environment"
     ],
     "pub_date": "2026-12-30T21:07:58+00:00",
@@ -754,7 +774,6 @@
     "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
     "description": "A.J. Vicens / Reuters:\nSource: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen  —  Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T19:05:00+00:00",
@@ -2251,27 +2270,5 @@
     "pub_date": "2026-12-30T11:32:14+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/denza-z-racing-nurburgring-featured.jpg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261230/p17#a261230p17",
-    "title": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times)",
-    "description": "New York Times:\nSources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her  —  Alice Huang stepped out of the heat and into the air-conditioned lobby of Ocean Financial Centre in Singapore's central business district on June 24, 2025.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:30:07+00:00",
-    "image_url": "http://www.techmeme.com/261230/i17.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-    "description": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T11:30:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-    "source_name": "WIRED.COM"
   }
 ]
