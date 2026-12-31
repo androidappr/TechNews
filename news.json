@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+    "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+    "description": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.\n\n\n\n more…",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T20:58:52+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
     "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
     "description": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details.\n\n\n\n more…",
@@ -446,7 +458,6 @@
     "title": "What’s Up: January 2027 Skywatching Tips from NASA",
     "description": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T17:00:05+00:00",
@@ -491,7 +502,6 @@
     "title": "Anthropic and SpaceX are AI rivals with 120 billion reasons to get along",
     "description": "SpaceX reportedly used Claude to improve Grok, but its computing partnership with Anthropic reveals how two competing AI developers stand to benefit financially from each other's success despite their disagreements.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T17:00:00+00:00",
@@ -503,7 +513,6 @@
     "title": "NSA Names Vulnerable Cryptographic Algorithms, Reiterates Urgent Advisory",
     "description": "The agency says advances in quantum computing and AI greatly increase the risk of cyberattacks.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-31T16:59:39+00:00",
@@ -1585,17 +1594,6 @@
     "source_name": "CNET.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-    "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-    "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-31T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
     "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
@@ -1604,6 +1602,17 @@
     ],
     "pub_date": "2026-12-31T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+    "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+    "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+    "categories": [
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2247,16 +2256,5 @@
     "pub_date": "2026-12-31T01:04:52+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261230/p35#a261230p35",
-    "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-    "description": "David DiMolfetta / Nextgov/FCW:\nUS agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation  —  U.S. officials on Wednesday urged organizations to immediately secure systems relying on four categories of cryptography …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T00:35:02+00:00",
-    "image_url": "http://www.techmeme.com/261230/i35.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
