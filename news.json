@@ -1,5 +1,40 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+    "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+    "description": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category. Here’s what that means.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T21:25:30+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Screenshot-2026-12-31-at-18.23.49.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261231/p21#a261231p21",
+    "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+    "description": "Zac Hall / 9to5Mac:\nGrok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta  —  SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.  The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T21:20:01+00:00",
+    "image_url": "http://www.techmeme.com/261231/i21.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
+    "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
+    "description": "Most of the officials elected in November on a wave of data center backlash won’t take office until January.",
+    "categories": [
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2026-12-31T21:13:39+00:00",
+    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
+    "source_name": "CNET.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
     "title": "A malicious web page can spy on your GPU to see what YouTube music video your browser is playing — and what other websites you're visiting too",
     "description": "A new browser-based spying technique identifies online activity through GPU processing times, achieving 94% accuracy for YouTube videos during testing.",
@@ -403,7 +438,6 @@
     "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
     "description": "Stephanie Palazzolo / The Information:\nIn a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys  —  An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information …",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T17:55:00+00:00",
@@ -589,18 +623,6 @@
     "pub_date": "2026-12-31T16:38:21+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/french-interior-ministry-gate-paris-flags.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
-    "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
-    "description": "Most of the officials elected in November on a wave of data center backlash won’t take office until January.",
-    "categories": [
-      "Breaking News",
-      "Government & Policy"
-    ],
-    "pub_date": "2026-12-31T16:35:42+00:00",
-    "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2288038629.jpg",
-    "source_name": "CNET.COM"
   },
   {
     "link": "https://mashable.com/tech/anthropic-holiday-ai-hack-google-gemini-models",
@@ -2237,27 +2259,5 @@
     "pub_date": "2026-12-31T03:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/07C7J59UvqXCIE1uqv6OTxn/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
-    "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
-    "description": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raising the hair on some experts' necks.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-31T02:48:24+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261230/p36#a261230p36",
-    "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
-    "description": "Dario Amodei / @darioamodei:\nDario Amodei says Anthropic is “making security its top priority in the new year” and supports legislation tying AI labs' R&D compute to security milestones  —  Anthropic is making security its top priority in the new year—we've been reallocating some of our best capabilities staff …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T02:35:01+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
   }
 ]
