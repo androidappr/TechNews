@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/anthropic-reportedly-had-hackers-at-its-own-doors-around-the-time-google-was-being-robbed-of-geminis-code/",
+    "title": "Anthropic reportedly had hackers at its own doors around the time Google was being robbed of Gemini’s code",
+    "description": "The attempts failed, but CEO Dario Amodei says Anthropic's defenses still need to get far stronger, and soon.",
+    "categories": [
+      "AI & Machine Learning",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-31T08:41:48+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-anthropic-hack-story-featured.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/chatgpts-vanishing-edit-button-is-turning-a-quick-typo-fix-into-a-real-headache/",
     "title": "ChatGPT’s vanishing Edit button is turning a quick typo fix into a real headache",
     "description": "Fixing a sloppy prompt in ChatGPT used to be as simple as tapping Edit and trying again. Lately, some users are finding the button missing altogether, which turns a small slip into a full rewrite. Android Authority reportsthat the pencil icon beside a sent message has gone missing or stopped working for some people, after",
@@ -211,7 +223,6 @@
     "title": "LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror",
     "description": "LG Onspire uses a master agent to run your car's screens, sensors, and AI tools, so you can spend less time in menus.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T04:36:29+00:00",
@@ -364,7 +375,7 @@
   {
     "link": "https://www.techmeme.com/261230/p35#a261230p35",
     "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-    "description": "David DiMolfetta / Nextgov/FCW:\nUS agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation  —  Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard …",
+    "description": "David DiMolfetta / Nextgov/FCW:\nUS agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation  —  U.S. officials on Wednesday urged organizations to immediately secure systems relying on four categories of cryptography …",
     "categories": [
       "Tech News"
     ],
@@ -2229,16 +2240,5 @@
     "pub_date": "2026-12-30T13:15:00+00:00",
     "image_url": "https://www.engadget.com/img/gallery/will-face-id-ever-be-available-on-mac-and-why-it-isnt-already/l-intro-1798063949.jpg",
     "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/cool-tech/ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "title": "AI chatbots don’t want to argue with you, even if it means giving bad medical advice",
-    "description": "AI chatbots can give solid health advice at first, but a new study found they often cave when you push back. Here’s what to know before you ask one about your symptoms.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-30T13:05:16+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/stethoscope-on-blue-background.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
