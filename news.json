@@ -1,5 +1,18 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/spacex-used-anthropics-claude-to-train-elon-musks-grok-report-says/",
+    "title": "SpaceX reportedly used Anthropic’s Claude to make Elon Musk’s Grok smarter",
+    "description": "SpaceX and Tesla engineers lost access to Claude after SpaceX reportedly used Anthropic’s AI to train Grok. Elon Musk says he’s the one who pulled the plug.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-31T07:04:53+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/Grok-Bot-app-open-on-iPhone.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261231/p5#a261231p5",
     "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
     "description": "Soulless:\nAnalysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better  —  14.3 million monthly listeners in June.  4.9 million in December.  That is the combined Spotify audience of the 18 biggest AI artists we track, down 66% in six months.",
@@ -2227,18 +2240,5 @@
     "pub_date": "2026-12-30T13:00:06+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/4133455c-6f9b-4e90-a9c2-f5662b613ebc.jpg",
     "source_name": "CNET.COM"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-    "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-30T13:00:00+00:00",
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "source_name": "THEVERGE.COM"
   }
 ]
