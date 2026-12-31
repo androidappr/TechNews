@@ -1,5 +1,53 @@
 [
   {
+    "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+    "categories": [
+      "Breaking News",
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-31T16:00:00+00:00",
+    "image_url": null,
+    "source_name": "TECHCRUNCH.COM"
+  },
+  {
+    "link": "https://www.digitaltrends.com/computing/dear-ai-let-me-keep-my-typos/",
+    "title": "Dear AI, let me keep my typos. It’s my human rebellion in an age of machine perfection.",
+    "description": "In an age where it’s hard to avoid the AI slop, and nigh impossible to identify the fakes, I would prefer to see a few misspelled words, unnecessary sentence breaks, erroneous commas, and double spaces.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-31T15:59:15+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/chatgpt-perfect-.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/suleyman-ai-predictions-2027-rogue-agents-pause",
+    "title": "Microsoft’s AI chief predicts a ‘battle’ with rogue AI in a data centre",
+    "description": "Mustafa Suleyman, who runs Microsoft’s AI division, expects people to lose control of AI in a serious way in 2027. Rogue agents will take hold inside a data centre, he thinks. Humans will have to fight to get them out. It is one of 15 AI predictions for next year that Suleyman posted on X",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2026-12-31T15:47:28+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/mustafa-suleyman-microsoft-ai-ignite-2026-mai-models-stage.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+    "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+    "description": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T15:45:00+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/phones/huawei-nova-17-se-12100mah-battery/",
     "title": "Huawei is putting a 12,100mAh battery in a phone, and rivals are already going bigger",
     "description": "Huawei has confirmed a 12,100mAh battery for the Nova 17 SE, but competing smartphones from Vivo and Honor suggest the race for longer smartphone battery life is far from over.",
@@ -645,7 +693,6 @@
     "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Government & Policy",
       "Science & Environment"
     ],
@@ -658,7 +705,6 @@
     "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
     "description": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T12:00:00+00:00",
@@ -845,17 +891,6 @@
     "source_name": "CNET.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2026-12-31T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
     "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
     "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
@@ -864,6 +899,17 @@
     ],
     "pub_date": "2026-12-31T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+    "categories": [
+      "AI & Machine Learning"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -1029,7 +1075,6 @@
     "title": "2027 TV preview: The TV shows you need to know, and where to stream them",
     "description": "Here are the TV shows to check out in 2027, from \"Heated Rivalry\" to \"Off Campus,\" \"A Knight of the Seven Kingdoms\" to \"Vought Rising.\"",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T10:00:00+00:00",
@@ -2209,50 +2254,5 @@
     "pub_date": "2026-12-30T19:10:41+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/Lockly-Fortis-Latch-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-    "description": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex®",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T19:07:59+00:00",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
-    "source_name": "NASA.GOV"
-  },
-  {
-    "link": "https://thenextweb.com/news/d-link-ai-data-centre-switches",
-    "title": "D-Link launches 800G switch as it chases the AI data centre boom",
-    "description": "D-Link, known for its home routers, has launched four data centre switches and seven optical parts for AI and cloud networks. It gave no prices and named no customers. The launch is part of a plan to win business from smaller AI data centres, after sales fell for three years in a row. D-Link, known",
-    "categories": [
-      "AI & Machine Learning",
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-30T19:07:53+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/fibre-optic-cables-network-rack.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261230/p29#a261230p29",
-    "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
-    "description": "A.J. Vicens / Reuters:\nSource: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen  —  Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T19:05:00+00:00",
-    "image_url": "http://www.techmeme.com/261230/i29.jpg",
-    "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/china-wants-to-ban-all-bitcoin-mining-hardware-production-and-sales-which-could-be-huge-news-for-some-of-the-worlds-biggest-builders",
-    "title": "China wants to ban all Bitcoin mining, hardware production and sales — which could be huge news for some of the world's biggest builders",
-    "description": "China could be set to prohibit the manufacturing of mining equipment, and it could have global consequences.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T19:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/yaTc7yRkfydWWSj2tD8dGH-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
