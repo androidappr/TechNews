@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+    "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+    "description": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details.\n\n\n\n more…",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T20:27:31+00:00",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&strip=all&w=1600",
+    "source_name": "9TO5MAC.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261231/p19#a261231p19",
     "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
     "description": "Summer Maxwell / Bloomberg:\nThe FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November  —  The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
@@ -1621,8 +1632,8 @@
   },
   {
     "link": "https://www.techmeme.com/261231/p7#a261231p7",
-    "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
-    "description": "David Bellamy / @davidrbellamy:\nResearcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more  —  I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
+    "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)",
+    "description": "David Bellamy / @davidrbellamy:\nResearcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more  —  I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
     "categories": [
       "Tech News"
     ],
@@ -2249,16 +2260,5 @@
     "pub_date": "2026-12-31T00:35:02+00:00",
     "image_url": "http://www.techmeme.com/261230/i35.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks",
-    "title": "'AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do': Microsoft reveals 'rare firsthand look' at the tactics used by hackers to get AI agents to sow havoc with smarter and more developed cyberattacks",
-    "description": "Microsoft uncovers hackers using AI agents to coordinate cyberattacks, steal financial information, monitor users, and cheaply extract millions of database records.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-31T00:20:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/2BXK9rhzJj3TYVMotiBpk4-1920-80.png",
-    "source_name": "TECHRADAR.COM"
   }
 ]
