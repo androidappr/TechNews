@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.techradar.com/tech/ces-2027-the-9-most-futuristic-gadgets-were-looking-forward-to-seeing-at-this-years-show",
+    "title": "CES 2027 — the 9 most futuristic gadgets we’re looking forward to seeing at this year’s show",
+    "description": "From a device that turns regular glasses into AI specs, to a full-leg exoskeleton, to a gadget that turns food waste into edible mushrooms, and much more.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2026-12-31T08:50:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/D8HSsRovZjKejyZtgWj3qQ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/computing/anthropic-reportedly-had-hackers-at-its-own-doors-around-the-time-google-was-being-robbed-of-geminis-code/",
     "title": "Anthropic reportedly had hackers at its own doors around the time Google was being robbed of Gemini’s code",
     "description": "The attempts failed, but CEO Dario Amodei says Anthropic's defenses still need to get far stronger, and soon.",
@@ -2228,17 +2240,5 @@
     "pub_date": "2026-12-30T13:18:38+00:00",
     "image_url": "https://media.thenextweb.com/2026/11/smartphone-social-media-folder-x-app-icon-notification-badge.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
-    "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
-    "description": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
-    "categories": [
-      "Cybersecurity & Privacy",
-      "Gadgets & Hardware"
-    ],
-    "pub_date": "2026-12-30T13:15:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/will-face-id-ever-be-available-on-mac-and-why-it-isnt-already/l-intro-1798063949.jpg",
-    "source_name": "ENGADGET.COM"
   }
 ]
