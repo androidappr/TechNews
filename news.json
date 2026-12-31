@@ -1,5 +1,28 @@
 [
   {
+    "link": "https://www.techmeme.com/261231/p16#a261231p16",
+    "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+    "description": "Tibo / @thsottiaux:\nOpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature  —  On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T19:15:03+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261231/p15#a261231p15",
+    "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+    "description": "Clark Holton / Mooth:\nSecurity company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics  —  Copy as Markdown  —  Picture a careful developer working inside a proprietary Git repository.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T19:10:01+00:00",
+    "image_url": "http://www.techmeme.com/261231/i15.jpg",
+    "source_name": "TECHMEME.COM"
+  },
+  {
     "link": "https://www.cnet.com/tech/services-and-software/turn-off-apple-intelligence-siri-ai/",
     "title": "Apple Intelligence on iPhone Annoying You? How to Turn Off Features in iOS 27",
     "description": "AI is getting woven throughout the iPhone’s system, but you can still disable some Apple Intelligence features.",
@@ -10,6 +33,29 @@
     "pub_date": "2026-12-31T19:00:14+00:00",
     "image_url": "https://www.cnet.com/wp-content/uploads/sites/2/1_1c93bb.png",
     "source_name": "CNET.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/gone-but-not-forgotten-6-video-games-we-lost-in-2026",
+    "title": "Gone but not forgotten: 6 video games we lost in 2026",
+    "description": "We're in a world where beloved games are closing for good all the time — here are six notable examples from 2026",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2026-12-31T19:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/JqC2JCs6xm24DHi5Xks9yd-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/how-to-watch-jools-annual-hootenanny-2026-online",
+    "title": "How to watch Jools' Annual Hootenanny 2026 online from anywhere – stream for free",
+    "description": "Jools Holland welcomes a host of musical guests to ring in 2027. Here's how to watch Jools' Annual Hootenanny online from anywhere, and for free in the UK.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T19:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/SCu5dDrMUYJ6n7TrtJRQyS-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency",
@@ -679,7 +725,6 @@
     "title": "Jabees 7Seven Air review: I finally have a soundtrack for swimming",
     "description": "I wouldn't trade my gym earbuds for the Jabees 7Seven Air, but after listening to music underwater for the first time, I'd happily buy a pair for swimming.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T15:14:23+00:00",
@@ -703,7 +748,6 @@
     "title": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data",
     "description": "Customers were getting phishing emails from official domains, asking them to update payment information.",
     "categories": [
-      "Breaking News",
       "Cybersecurity & Privacy"
     ],
     "pub_date": "2026-12-31T15:05:22+00:00",
@@ -2221,50 +2265,5 @@
     "pub_date": "2026-12-30T23:10:43+00:00",
     "image_url": "https://media.thenextweb.com/2026/12/nsa-headquarters-fort-meade-night.avif",
     "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
-    "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
-    "description": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T23:09:50+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
-    "title": "The TVs from CES 2027 that have been announced so far",
-    "description": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T23:04:48+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
-    "title": "Hackers also tried to break into Anthropic and failed, Reuters reports",
-    "description": "Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The company has seen no sign that anything was stolen, the source said. The source said that the attempts did not affect Anthropic’s source",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-30T23:03:00+00:00",
-    "image_url": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
-    "source_name": "THENEXTWEB.COM"
-  },
-  {
-    "link": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
-    "title": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
-    "description": "Joseph Culp, who starred in the shelved 1994 'Fantastic Four' film as Doctor Doom, is asking fans to sign a petition lobbying for its release.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T23:00:42+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Joseph-Culp-Avengers-Doomsday-premiere-main-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
