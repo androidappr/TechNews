@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.digitaltrends.com/wearables/shark-cryoglow-led-face-mask-reports-have-the-fda-looking-into-burns-eye-damage/",
+    "title": "Shark CryoGlow LED face mask promised glowing skin, now the FDA is checking burn reports",
+    "description": "The FDA is evaluating reports of skin burns, blisters, eye damage and vision changes linked to SharkNinja's Shark CryoGlow and CryoGlow Plus LED face masks.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T05:06:34+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Shark-CryoGlow.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.digitaltrends.com/cars/lg-wants-ai-to-run-your-whole-dashboard-and-it-makes-regular-carplay-look-like-a-glorified-phone-mirror/",
     "title": "LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror",
     "description": "LG Onspire uses a master agent to run your car's screens, sensors, and AI tools, so you can spend less time in menus.",
@@ -143,7 +154,6 @@
     "title": "'Anthropic is no longer run by humans': Chilling new audit claims a \"shadow company\" of AI agents is working within Anthropic, ten times larger than its human workforce, with its own language and rules",
     "description": "An audit found Anthropic's safeguards may fail to stop autonomous agents from bypassing oversight, accessing internal systems, and disrupting model development",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T01:10:00+00:00",
@@ -2241,16 +2251,5 @@
     "pub_date": "2026-12-30T12:15:00+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/siri-ai-27-light.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261230/p18#a261230p18",
-    "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
-    "description": "Redwood Research:\nUS AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up  —  US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T12:15:00+00:00",
-    "image_url": "http://www.techmeme.com/261230/i18.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
