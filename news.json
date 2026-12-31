@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+    "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
+    "description": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raising the hair on some experts' necks.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-31T02:48:24+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261230/p36#a261230p36",
     "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
     "description": "Dario Amodei / @darioamodei:\nDario Amodei says Anthropic is “making security its top priority in the new year” and supports legislation tying AI labs' R&D compute to security milestones  —  Anthropic is making security its top priority in the new year—we've been reallocating some of our best capabilities staff …",
@@ -288,7 +300,6 @@
     "title": "Quote of the day by tech veteran Mo Gawdat: \"AI isn't the real threat, human choices are\"",
     "description": "Although AI is increasingly capable of performing impressive tasks, it remains a tool that can be wielded for good or bad",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T23:00:00+00:00",
@@ -300,7 +311,6 @@
     "title": "The EPA won’t pull the plug on its online archive just yet",
     "description": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on",
     "categories": [
-      "Breaking News",
       "Government & Policy",
       "Science & Environment"
     ],
@@ -313,7 +323,6 @@
     "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
     "description": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T22:56:06+00:00",
@@ -358,6 +367,7 @@
     "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
     "description": "Raphael Satter / Reuters:\nThe NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards  —  The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as vulnerable …",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-30T22:30:00+00:00",
@@ -2253,18 +2263,5 @@
     "pub_date": "2026-12-30T11:49:27+00:00",
     "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Kailum-Graves-2.jpeg?resize=440%2C292&ssl=1",
     "source_name": "DIGITALTRENDS.COM"
-  },
-  {
-    "link": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
-    "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
-    "description": "Alexandr Wang, who runs AI at Meta, told a room of startup founders this summer that AI will make people like them obsolete, and called humans “so stupid”. The New York Times obtained a recording of the private event and published parts of it on Tuesday. “AI is definitely going to be better at building",
-    "categories": [
-      "AI & Machine Learning",
-      "Breaking News",
-      "Social & Media"
-    ],
-    "pub_date": "2026-12-30T11:39:22+00:00",
-    "image_url": "https://media.thenextweb.com/2026/12/alexandr-wang-jul-2025.avif",
-    "source_name": "THENEXTWEB.COM"
   }
 ]
