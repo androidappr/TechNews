@@ -1,5 +1,87 @@
 [
   {
+    "link": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
+    "title": "The Best Gadgets of December 2026",
+    "description": "Let's say goodbye to a not-so-calming end to an absolutely hectic year in tech.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T11:00:55+00:00",
+    "image_url": "https://gizmodo.com/app/uploads/2026/12/Gizmodo_BestGadgets_DEC2026-1280x853.jpg",
+    "source_name": "GIZMODO.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+    "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+    "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+    "categories": [
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+    "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+    "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://mashable.com/tech/google-meta-tiktok-california-bill-social-media-addiction",
+    "title": "Google, Meta, and TikTok lose bid to block social media law",
+    "description": "Google, Meta, and TikTok have failed to block a California law designed to reduce youth social media addiction.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T10:53:06+00:00",
+    "image_url": "https://helios-i.mashable.com/imagery/articles/02tPTjNwZmIq3XsvhQLnQXF/hero-image.jpg",
+    "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://www.techmeme.com/261231/p7#a261231p7",
+    "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+    "description": "David Bellamy / @davidrbellamy:\nResearcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more  —  I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T10:45:01+00:00",
+    "image_url": "http://www.techmeme.com/img/pml.png",
+    "source_name": "TECHMEME.COM"
+  },
+  {
+    "link": "https://www.androidcentral.com/phones/honor-phones/honor-set-a-new-guinness-world-record-by-dropping-its-latest-phone-300-times-heres-what-you-need-to-know",
+    "title": "Honor set a new Guinness World Record by dropping its latest phone 300 times — here's what you need to know",
+    "description": "Honor set a new Guinness World Record by creating a 300-person relay to drop one of its new phones.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T10:44:32+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/kDisuMRzamasbob2USUvfZ-1920-80.jpg",
+    "source_name": "ANDROIDCENTRAL.COM"
+  },
+  {
+    "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+    "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+    "description": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
+    "categories": [
+      "Breaking News",
+      "Tech News"
+    ],
+    "pub_date": "2026-12-31T10:42:58+00:00",
+    "image_url": "https://www.engadget.com/img/gallery/us-lists-which-cybersecurity-standards-are-most-at-risk-from-ai-cracking/l-intro-1798713722.jpg",
+    "source_name": "ENGADGET.COM"
+  },
+  {
     "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
     "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
     "description": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
@@ -130,6 +212,7 @@
     "title": "2027 TV preview: The TV shows you need to know, and where to stream them",
     "description": "Here are the TV shows to check out in 2027, from \"Heated Rivalry\" to \"Off Campus,\" \"A Knight of the Seven Kingdoms\" to \"Vought Rising.\"",
     "categories": [
+      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T10:00:00+00:00",
@@ -315,7 +398,6 @@
     "title": "How to watch USC vs. Ole Miss in the Las Vegas Bowl online for free",
     "description": "How to watch college football bowl games for free. Live stream USC vs. Ole Miss in 2026 without cable.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2026-12-31T07:00:00+00:00",
@@ -2158,83 +2240,5 @@
     "pub_date": "2026-12-30T15:00:49+00:00",
     "image_url": "https://gizmodo.com/app/uploads/2026/12/BioGaia-WanPark-dog-park-1280x853.jpg",
     "source_name": "GIZMODO.COM"
-  },
-  {
-    "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-    "title": "Got a new Oura Ring? 7 exceptional features I’d start using – from day one",
-    "description": "Spot illness, beat jet lag, track nutrition – there’s way more to the Oura Ring than sleep-tracking.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T15:00:13+00:00",
-    "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/5f043965-d4e3-40e0-9e3c-0596ff218af0.jpg",
-    "source_name": "ZDNET.COM"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-    "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-30T15:00:00+00:00",
-    "image_url": null,
-    "source_name": "TECHCRUNCH.COM"
-  },
-  {
-    "link": "https://www.androidcentral.com/wearables/ive-spent-years-wearing-smartwatches-but-2026-made-me-question-whether-i-need-one",
-    "title": "I've spent years wearing smartwatches, but 2026 made me question whether I need one",
-    "description": "It turns out I don't need another screen in my life to keep track of my health and fitness.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T15:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/S8HxaBJdWbtX3GoJp56NtK-1920-80.jpg",
-    "source_name": "ANDROIDCENTRAL.COM"
-  },
-  {
-    "link": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-vs-sennheiser-cx-80u",
-    "title": "Bose Noise Cancelling Wired Earbuds vs Sennheiser CX 80U: my favorite wired earbuds of 2026 go head-to-head",
-    "description": "I compared Bose's new noise-cancelling-equipped wired buds and Sennheiser's impossibly cheap USB-C model — here's which set of in-ears I'd buy today.",
-    "categories": [
-      "Breaking News",
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T15:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/ZVbzTNj6rPq7Y3jhyZP3QY-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/health-fitness/fitness-trackers/from-apple-watches-to-smart-rings-wearables-in-2027-are-becoming-ai-voice-recorders-and-im-not-sure-whos-asking-for-this",
-    "title": "2027 is set to be the year of voice-recording AI wearables — but I have no idea why",
-    "description": "2026 saw a sudden influx of AI wearable voice recorders, and it's not stopping.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T15:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/6JnBN6HgcabWW2jW6L3R9n-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
-    "title": "New iPhone 20 Pro leak signals an unexpected size change",
-    "description": "Next year’s iPhone 20 Pro will reportedly come with larger screens, but per a new leak, the 20th anniversary models might also be slightly smaller in overall size.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T14:58:50+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/phones/i-left-my-tiny-e-readers-for-the-galaxy-z-flip-7-the-flip-phones-cover-screen-is-just-dreamy-and-all-you-need/",
-    "title": "I left my tiny e-readers for a Galaxy Z Flip 7. The clamshell’s cover screen is just dreamy",
-    "description": "Ever since I switched to reading on the cover screen of my flip phone, I haven't even touched my standalone tiny readers. The difference is night and day.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-30T14:52:57+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/samsung-galaxy-zflip8-leaf-reader-scaled.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
