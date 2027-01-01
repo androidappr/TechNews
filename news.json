@@ -23,6 +23,20 @@
     "source_name": "TECHRADAR.COM"
   },
   {
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2027-01-01T21:08:31+00:00",
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+    "source_name": "THEVERGE.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/d0wnp0ur-iphone-attack-ios-27-website-visitors",
     "title": "Hackers are testing an unfinished iPhone attack on real website visitors",
     "description": "Hackers are building a new iPhone attack on live websites. They test unfinished code on the people who visit, then use the results to improve it. If your iPhone runs any version from iOS 27.0 to 27.2.1, update it now. Two security firms, iVerify and Report URI, shared the findings with Reuters on Thursday and",
@@ -728,7 +742,6 @@
     "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
     "description": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details.\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-01T15:31:51+00:00",
@@ -1385,17 +1398,6 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
-    "link": "https://www.wired.com/story/canon-promo-code/",
-    "title": "30% Off Canon Promo Codes | January 2026",
-    "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/columbia-promo-code/",
     "title": "Columbia Promo Codes: 15% Off | January 2027",
     "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
@@ -1503,6 +1505,17 @@
     ],
     "pub_date": "2027-01-01T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/canon-promo-code/",
+    "title": "30% Off Canon Promo Codes | January 2026",
+    "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2266,16 +2279,5 @@
     "pub_date": "2026-12-31T19:20:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/9fhTGWBUia58Vmnd4GGXZB-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261231/p16#a261231p16",
-    "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
-    "description": "Tibo / @thsottiaux:\nOpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature  —  On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T19:15:03+00:00",
-    "image_url": "http://www.techmeme.com/img/pml.png",
-    "source_name": "TECHMEME.COM"
   }
 ]
