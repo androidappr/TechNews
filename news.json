@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+    "title": "US startups raised a record $618.5B in 2026, and AI took 80% of it",
+    "description": "US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewer venture funds raised money, and few startups look ready to go public. The figures come from PitchBook, which tracks private companies. They are",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News"
+    ],
+    "pub_date": "2027-01-01T22:29:24+00:00",
+    "image_url": "https://media.thenextweb.com/2026/11/jeff-bezos-blue-origin-blue-moon-lander-cape-canaveral.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techradar.com/pro/every-minute-it-takes-to-do-maintenance-counts-towards-saving-someones-life-the-us-navy-reveals-why-it-is-pushing-3d-printing-in-a-big-way-in-2027",
     "title": "'Every minute it takes to do maintenance counts towards saving someone's life': The US Navy reveals why it is pushing 3D printing in a big way in 2027",
     "description": "Making parts in hours instead of waiting weeks sounds simple until you try it on a moving ship.",
@@ -222,17 +234,6 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
-    "link": "https://www.techradar.com/entertainment/streaming/how-much-useless-simpsons-trivia-is-taking-up-space-in-your-brain-find-out-with-our-30-question-quiz",
-    "title": "Grew up watching The Simpsons? Only Springfield superfans can ace our 30-question quiz",
-    "description": "Put your decades of Simpsons knowledge to good use with 30 questions about Springfield, its residents and the people who brought them to life.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T20:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Rtu2wU9MX6sBszbitrPXAA-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/tech/techradars-year-in-review-2026-ai-everywhere-spy-drama-the-retro-revival-and-the-game-that-changed-everything",
     "title": "TechRadar's Year in Review 2026: the trends, controversies, and launches that got you talking",
     "description": "The TechRadar team walk you through down the biggest trends, hottest controversies, and stories that got you talking.",
@@ -242,6 +243,17 @@
     ],
     "pub_date": "2027-01-01T20:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/8RchMTyd33yktyUVcswuHJ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/streaming/how-much-useless-simpsons-trivia-is-taking-up-space-in-your-brain-find-out-with-our-30-question-quiz",
+    "title": "Grew up watching The Simpsons? Only Springfield superfans can ace our 30-question quiz",
+    "description": "Put your decades of Simpsons knowledge to good use with 30 questions about Springfield, its residents and the people who brought them to life.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T20:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Rtu2wU9MX6sBszbitrPXAA-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -490,17 +502,6 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.techradar.com/gaming/our-most-anticipated-games-of-2027",
-    "title": "These are TechRadar Gaming's most anticipated games for 2027 — the year looks to be stacked already",
-    "description": "2026 was a huge year for gaming, but now we're looking ahead to some of the most exciting releases of 2027.",
-    "categories": [
-      "Gaming"
-    ],
-    "pub_date": "2027-01-01T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/VUP5HBG5VJYScmzuw6ULse-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/phones/5-phone-scams-to-watch-out-for-in-2027-and-how-to-spot-them",
     "title": "5 common phone scams to watch out for in 2027",
     "description": "There are lots of ways to scammed via your phone, and many of these scams are getting increasingly sophisticated.",
@@ -509,6 +510,17 @@
     ],
     "pub_date": "2027-01-01T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/z7YMfH58e2jpmr6TUmi6GG-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/gaming/our-most-anticipated-games-of-2027",
+    "title": "These are TechRadar Gaming's most anticipated games for 2027 — the year looks to be stacked already",
+    "description": "2026 was a huge year for gaming, but now we're looking ahead to some of the most exciting releases of 2027.",
+    "categories": [
+      "Gaming"
+    ],
+    "pub_date": "2027-01-01T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/VUP5HBG5VJYScmzuw6ULse-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -667,7 +679,6 @@
     "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
     "description": "Financial Times:\nIncoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity”  —  Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-01T16:45:31+00:00",
@@ -1463,20 +1474,9 @@
     "source_name": "DIGITALTRENDS.COM"
   },
   {
-    "link": "https://www.wired.com/story/doordash-promo-code/",
-    "title": "50% Off DoorDash Promo Code | January 2027",
-    "description": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/home-depot-promo-code/",
-    "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
-    "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+    "link": "https://www.wired.com/story/columbia-promo-code/",
+    "title": "Columbia Promo Codes: 15% Off | January 2027",
+    "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
     "categories": [
       "Tech News"
     ],
@@ -1493,39 +1493,6 @@
     ],
     "pub_date": "2027-01-01T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/turbotax-coupon/",
-    "title": "TurboTax Full Service Coupons This January 2027",
-    "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/disney-plus-discounts/",
-    "title": "Disney Plus Discount Codes: 52% Off January 2027",
-    "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
-    "link": "https://www.wired.com/story/columbia-promo-code/",
-    "title": "Columbia Promo Codes: 15% Off | January 2027",
-    "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T06:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
     "source_name": "WIRED.COM"
   },
   {
@@ -1581,6 +1548,50 @@
     ],
     "pub_date": "2027-01-01T06:00:00+00:00",
     "image_url": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/doordash-promo-code/",
+    "title": "50% Off DoorDash Promo Code | January 2027",
+    "description": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/home-depot-promo-code/",
+    "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+    "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/turbotax-coupon/",
+    "title": "TurboTax Full Service Coupons This January 2027",
+    "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/disney-plus-discounts/",
+    "title": "Disney Plus Discount Codes: 52% Off January 2027",
+    "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T06:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2267,16 +2278,5 @@
     "pub_date": "2026-12-31T19:45:01+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288",
-    "title": "Basecamp Owner Reports Breach of 76,000 Accounts, Says It Accidentally Left Key in Public for a Year",
-    "description": "37signals says no full card numbers or passwords were affected.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T19:37:12+00:00",
-    "image_url": "https://gizmodo.com/app/uploads/2026/12/Basecamp-Data-Breach-1280x853.jpg",
-    "source_name": "GIZMODO.COM"
   }
 ]
