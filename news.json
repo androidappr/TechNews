@@ -1,5 +1,52 @@
 [
   {
+    "link": "https://thenextweb.com/news/eutelsat-oneweb-capacity-ukraine-starlink-backup",
+    "title": "Eutelsat says Ukraine has bought all the satellite capacity it had to sell",
+    "description": "Ukraine has already bought all the capacity that Europe’s main Starlink alternative had to sell. Eutelsat has sold the country the entire capacity of its OneWeb satellite network, chief executive Jean-François Fallacher told Reuters in mid-December. Ukraine’s problems with Starlink have grown since then. Troops said this week that new Russian jammers are cutting the",
+    "categories": [
+      "Breaking News",
+      "Business & Startups",
+      "Science & Environment"
+    ],
+    "pub_date": "2027-01-01T19:06:06+00:00",
+    "image_url": "https://media.thenextweb.com/2027/01/falcon-9-oneweb-launch-night-streak-cape-canaveral-2023.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "description": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+    "categories": [
+      "Breaking News",
+      "Science & Environment"
+    ],
+    "pub_date": "2027-01-01T19:01:50+00:00",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+    "source_name": "ARSTECHNICA.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-traitors-on-bbc-iplayer-its-free",
+    "title": "How to watch The Traitors on BBC iPlayer — it's *FREE*",
+    "description": "Here's our guide on how to watch The Traitors for free from anywhere in the world.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T19:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/bkTbbWogi4BvowDJgL3Ti9-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-doctor-foster-online-from-anywhere-stream-for-free",
+    "title": "How to watch Doctor Foster online from anywhere – stream for free",
+    "description": "Doctor Foster returns or season 3. Here's how to watch Doctor Foster online from anywhere, and for free in the UK.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T19:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/64YdTH8NSY8zunt2KCPZNH-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/maybank-hack-two-flaws-security-checks-singapore",
     "title": "Maybank hacker used two flaws to beat security checks, Singapore says",
     "description": "The Maybank hack in Singapore worked because the bank’s own website had two security flaws, the authorities there have found. The first let the attacker start transfers from customers’ accounts. The second let the attacker skip the extra check that should have stopped them. Singapore’s cyber agency and its financial regulator published the finding in",
@@ -953,28 +1000,6 @@
     "source_name": "WIRED.COM"
   },
   {
-    "link": "https://www.techradar.com/computing/cyber-security/your-browser-is-storing-your-passwords-and-metas-muse-ai-wants-your-inbox-this-new-years-privacy-reset-locks-down-both",
-    "title": "A New Year's privacy reset guide for 2027: reduce your risk of data breaches, shrink your digital footprint, and more",
-    "description": "An hour in January can do more for your privacy than going off the grid ever could.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/LPeB4hD8t62y7mPgkHJspQ-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/sport/watch-pdc-world-darts-championship-2027-quarter-finals-free",
-    "title": "Watch World Darts Championship 2027 quarter-finals for FREE",
-    "description": "Here's how to watch the PDC World Darts Championship 2027 quarter-finals for free online from anywhere, on Day 18 of the tournament at Alexandra Palace.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/3hqgw83JGrrGn8eQHe4dLN-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://mashable.com/tech/jan-1-microsoft-windows-11-pro",
     "title": "Give your work laptop the Windows 11 Pro treatment for just $9.97",
     "description": "Get a lifetime Microsoft Windows 11 Pro license for one compatible PC for $9.97 through Jan. 3.",
@@ -1017,6 +1042,28 @@
     "pub_date": "2027-01-01T10:00:00+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/019rSkHwrO4GqbHrvmMWeZX/hero-image.jpg",
     "source_name": "MASHABLE.COM"
+  },
+  {
+    "link": "https://www.techradar.com/computing/cyber-security/your-browser-is-storing-your-passwords-and-metas-muse-ai-wants-your-inbox-this-new-years-privacy-reset-locks-down-both",
+    "title": "A New Year's privacy reset guide for 2027: reduce your risk of data breaches, shrink your digital footprint, and more",
+    "description": "An hour in January can do more for your privacy than going off the grid ever could.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/LPeB4hD8t62y7mPgkHJspQ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/sport/watch-pdc-world-darts-championship-2027-quarter-finals-free",
+    "title": "Watch World Darts Championship 2027 quarter-finals for FREE",
+    "description": "Here's how to watch the PDC World Darts Championship 2027 quarter-finals for free online from anywhere, on Day 18 of the tournament at Alexandra Palace.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T10:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/3hqgw83JGrrGn8eQHe4dLN-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
   },
   {
     "link": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
@@ -2209,49 +2256,5 @@
     "pub_date": "2026-12-31T17:20:40+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/03li4yc9tYougysi0V6BU4m/hero-image.jpg",
     "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/entertainment/dec-31-kindle-plus-99-cents-deal",
-    "title": "Dont miss this last-chance offer to get 3 months of Kindle+ for 99 cents",
-    "description": "It's your last chance to subscribe to Kindle+ for three months for only 99 cents and save nearly $35 on unlimited books.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T17:13:58+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/01Z7gMudPUfNTQO4jUsUEyb/hero-image.png",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
-    "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
-    "description": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T17:10:35+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techradar.com/pro/security/its-worth-getting-those-sites-moved-or-covered-now-experts-warn-over-30-000-top-websites-could-soon-be-running-unsupported-php",
-    "title": "'It's worth getting those sites moved or covered now': Experts warn over 30,000 top websites could soon be running unsupported PHP",
-    "description": "PHP 8.2 has officially reached end of life, meaning tens of thousands of websites are now exposed to whatever flaws are found tomorrow.",
-    "categories": [
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-31T17:05:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/B73DML5s9XT2asace74Gnd-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-    "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-    "description": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T17:00:05+00:00",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
-    "source_name": "SCIENCE.NASA.GOV"
   }
 ]
