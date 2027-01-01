@@ -1,5 +1,31 @@
 [
   {
+    "link": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
+    "title": "All six big AI developers join New York’s register as public reports open",
+    "description": "All six of the biggest AI developers are now on New York’s AI register: Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX. Members of the public can now also report a serious AI incident to the state themselves. The state published the names on Friday, the day its AI safety law took effect. Earlier this week,",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Government & Policy"
+    ],
+    "pub_date": "2027-01-01T19:36:55+00:00",
+    "image_url": "https://media.thenextweb.com/2027/01/new-york-state-capitol-albany-sheridan-statue.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/google-quantum-safe-encryption-android-12-apps",
+    "title": "Google brings quantum-safe encryption to phones as old as Android 12",
+    "description": "Google is bringing quantum-safe encryption to apps on Android phones, including models that still run Android 12, which came out in 2021. The update is due in January, for apps that use Android’s standard tools to connect. Users will not have to change any settings. The Android team announced the plan in a blog post",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Mobile & Telecom"
+    ],
+    "pub_date": "2027-01-01T19:28:34+00:00",
+    "image_url": "https://media.thenextweb.com/2027/01/google-pixel-samsung-galaxy-blue-phones-camera-close-up.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/spacex-rural-broadband-programme-bead-scrap-starlink",
     "title": "SpaceX tells the US to scrap its $42.5B rural broadband programme",
     "description": "SpaceX wants the US to scrap its $42.5B rural broadband programme and give the money back to taxpayers. It says that Starlink, its satellite internet service, already does the job. Democratic senators say that officials bent the programme’s rules to help the company, and they want answers by Monday. The programme is called BEAD. Congress",
@@ -198,17 +224,6 @@
     "source_name": "TECHCRUNCH.COM"
   },
   {
-    "link": "https://www.techradar.com/phones/5-phone-scams-to-watch-out-for-in-2027-and-how-to-spot-them",
-    "title": "5 common phone scams to watch out for in 2027",
-    "description": "There are lots of ways to scammed via your phone, and many of these scams are getting increasingly sophisticated.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T18:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/z7YMfH58e2jpmr6TUmi6GG-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/gaming/our-most-anticipated-games-of-2027",
     "title": "These are TechRadar Gaming's most anticipated games for 2027 — the year looks to be stacked already",
     "description": "2026 was a huge year for gaming, but now we're looking ahead to some of the most exciting releases of 2027.",
@@ -217,6 +232,17 @@
     ],
     "pub_date": "2027-01-01T18:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/VUP5HBG5VJYScmzuw6ULse-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/phones/5-phone-scams-to-watch-out-for-in-2027-and-how-to-spot-them",
+    "title": "5 common phone scams to watch out for in 2027",
+    "description": "There are lots of ways to scammed via your phone, and many of these scams are getting increasingly sophisticated.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T18:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/z7YMfH58e2jpmr6TUmi6GG-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -509,7 +535,6 @@
     "title": "Security Bite: Apple threat landscape review (December)",
     "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening & Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple.\n\n\n\n\n\n\n\nDecember is usually when news goes into hibernation. However, much like November, this was anything but. We saw Apple’s Full Disk Access changes finally ship to the masses, an iPhone zero-day used in the wild, an exploit kit going after hundreds of millions of iPhones, and another new Mac stealer signed with a real Apple Developer ID.\n\n\n\nHere’s a look back at the top stories that closed out 2026…\n\n\n\n more…",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-01T15:35:55+00:00",
@@ -2238,27 +2263,5 @@
     "pub_date": "2026-12-31T17:55:00+00:00",
     "image_url": "http://www.techmeme.com/img/pml.png",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
-    "title": "5 free diagnostic apps any PC owner can use",
-    "description": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T17:45:00+00:00",
-    "image_url": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
-    "source_name": "ENGADGET.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/american-football/how-to-watch-las-vegas-bowl-2026-usc-vs-ole-miss-free",
-    "title": "Watch USC vs Ole Miss: Stream Las Vegas Bowl 2026 for FREE",
-    "description": "All the ways to watch Las Vegas Bowl 2026 for free online from anywhere, as USC Trojans face Ole Miss Rebels at Allegiant Stadium.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T17:45:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/9qDeh6iZp7jV2LUij7QYeU-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
   }
 ]
