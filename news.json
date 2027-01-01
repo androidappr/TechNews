@@ -1,5 +1,29 @@
 [
   {
+    "link": "https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million",
+    "title": "Four people trained a giant open AI model for $7.5M, River AI says",
+    "description": "Four people took about 60 days to build one of the largest AI models that anyone can download, River AI says. The startup, founded by an xAI co-founder, puts the computing bill for training it at about $7.5 million. The model is called River-1-Base, and it came out on 31 December. It has 2.66 trillion",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Gadgets & Hardware"
+    ],
+    "pub_date": "2027-01-01T20:33:29+00:00",
+    "image_url": "https://media.thenextweb.com/2026/09/data-centre-server-racks-dim-hall-3d-render.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://www.techradar.com/pro/vrooom-a-google-engineers-cpu-only-vulkan-driver-gets-its-first-release-and-a-warning-label",
+    "title": "VROOOM, a Google engineer's CPU-only Vulkan driver, gets its first release — and a warning label",
+    "description": "It needs no graphics card and claims to outrun its rivals, but Google does not officially support it",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T20:30:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/DgMm96Hdb2z2TifD6qoc7N-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://thenextweb.com/news/california-age-law-phones-computers-age-range-apps",
     "title": "California now makes phones and computers ask how old you are",
     "description": "Phones and computers in California must now ask how old their user is, and pass an age range on to apps. A new state age law took effect on Friday, 1 January, and it covers adults as well as children. The Digital Age Assurance Act applies to the companies behind operating systems, such as Apple,",
@@ -2245,28 +2269,5 @@
     "pub_date": "2026-12-31T18:54:34+00:00",
     "image_url": "http://www.techmeme.com/261231/i14.jpg",
     "source_name": "TECHMEME.COM"
-  },
-  {
-    "link": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
-    "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
-    "description": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both.\n\n\n\n more…",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T18:42:12+00:00",
-    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/hbo-max-paramount-plus-apps.jpg?quality=82&strip=all&w=1600",
-    "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
-    "title": "Anthropic is now being sued for snooping around Claude users’ computers",
-    "description": "On Tuesday, Anthropic apologized for secretly running device checks on Claude Desktop, and by Wednesday, two of their paying customers had sued them. It seems that Claude Desktop did actually ask for permission, but only from Anthropic, not the customer. This is according to the 56-page complaint, which states, “It asked Anthropic. It never asked",
-    "categories": [
-      "AI & Machine Learning",
-      "Cybersecurity & Privacy"
-    ],
-    "pub_date": "2026-12-31T18:40:00+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Claude-Anthropic-featured-image.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
