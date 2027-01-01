@@ -1,5 +1,17 @@
 [
   {
+    "link": "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/",
+    "title": "Musk’s smartest Grok yet is finally here, but you’ll need an invite or $200 a month to touch it for now",
+    "description": "Grok 5 is out in beta just 19 days after training began, and it already trails ChatGPT's flagship by a single point.",
+    "categories": [
+      "AI & Machine Learning",
+      "Business & Startups"
+    ],
+    "pub_date": "2027-01-01T04:21:51+00:00",
+    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/grok-5-featured-image.jpg?resize=440%2C292&ssl=1",
+    "source_name": "DIGITALTRENDS.COM"
+  },
+  {
     "link": "https://www.techmeme.com/261231/p27#a261231p27",
     "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
     "description": "@anthropicai:\nAnthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices  —  Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes. I feel those deeply as the head of engi...",
@@ -164,7 +176,6 @@
     "title": "The government squeezes in one more startup stake before 2027",
     "description": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
     "categories": [
-      "Breaking News",
       "Government & Policy"
     ],
     "pub_date": "2027-01-01T00:27:13+00:00",
@@ -176,7 +187,6 @@
     "title": "Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion",
     "description": "Google DeepMind developed two AI systems that could reduce electricity grid congestion by identifying equipment adjustments faster than conventional optimization software.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-01T00:20:00+00:00",
@@ -1995,17 +2005,6 @@
     "source_name": "CNET.COM"
   },
   {
-    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-    "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-    "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-    "categories": [
-      "Business & Startups"
-    ],
-    "pub_date": "2026-12-31T11:00:00+00:00",
-    "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
-    "source_name": "WIRED.COM"
-  },
-  {
     "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
     "description": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
@@ -2014,6 +2013,17 @@
     ],
     "pub_date": "2026-12-31T11:00:00+00:00",
     "image_url": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+    "source_name": "WIRED.COM"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+    "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+    "description": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+    "categories": [
+      "Business & Startups"
+    ],
+    "pub_date": "2026-12-31T11:00:00+00:00",
+    "image_url": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg",
     "source_name": "WIRED.COM"
   },
   {
@@ -2224,17 +2234,6 @@
     ],
     "pub_date": "2026-12-31T09:40:52+00:00",
     "image_url": "https://helios-i.mashable.com/imagery/articles/03P9WOmqUZnGpereVBF9JCu/hero-image.jpg",
-    "source_name": "MASHABLE.COM"
-  },
-  {
-    "link": "https://mashable.com/tech/ai-generated-author-kailum-graves-accused-award-winning-australian",
-    "title": "Award-winning author denies his stories are AI-generated",
-    "description": "Award-winning Australian author Kailum Graves has been accused of using AI to generate his work. He has denied the allegations.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T09:34:23+00:00",
-    "image_url": "https://helios-i.mashable.com/imagery/articles/05EZ4TvYuLBug6I2Jdn5Vnb/hero-image.png",
     "source_name": "MASHABLE.COM"
   }
 ]
