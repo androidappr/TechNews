@@ -1,10 +1,35 @@
 [
   {
+    "link": "https://thenextweb.com/news/a2a-hack-ai-customer-data-stolen-italy",
+    "title": "Italian energy firm A2A says hackers used AI to steal customer data",
+    "description": "Hackers used artificial intelligence to steal personal data from customers of A2A, one of Italy’s largest energy companies. A2A publicly confirmed the theft in a statement on Friday, eight days after it detected the attack. Its website, customer area, and app were still offline on Saturday. The company has not said how many people this",
+    "categories": [
+      "AI & Machine Learning",
+      "Breaking News",
+      "Cybersecurity & Privacy"
+    ],
+    "pub_date": "2027-01-02T12:54:39+00:00",
+    "image_url": "https://media.thenextweb.com/2027/01/electricity-meter-kwh-display-close-up.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
+    "link": "https://thenextweb.com/news/us-chip-law-takes-effect-without-trump-signature",
+    "title": "US chip law takes effect without Trump’s signature, with deadlines to 2028",
+    "description": "The US chip law that limits China’s access to American AI technology is now in force. President Donald Trump neither signed it nor vetoed it, so it took effect on its own on Saturday, Reuters reported. Some of its rules apply at once. Others have deadlines that run until January 2028. Trump had ten days",
+    "categories": [
+      "Breaking News",
+      "Gadgets & Hardware",
+      "Government & Policy"
+    ],
+    "pub_date": "2027-01-02T12:47:06+00:00",
+    "image_url": "https://media.thenextweb.com/2026/12/howard-lutnick-speaking-roundtable-usda-2026.avif",
+    "source_name": "THENEXTWEB.COM"
+  },
+  {
     "link": "https://www.techradar.com/entertainment/football/watch-liverpool-vs-coventry-free-premier-league-2026-27",
     "title": "How to watch Liverpool vs Coventry: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
     "description": "How you can watch Liverpool vs Coventry in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-02T12:40:00+00:00",
@@ -366,7 +391,6 @@
     "title": "How to watch Oklahoma vs. Wisconsin online for free",
     "description": "How to watch college football bowl games for free. Live stream Oklahoma vs. Wisconsin in 2027 without cable.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-02T07:00:00+00:00",
@@ -816,7 +840,7 @@
   {
     "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/",
     "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035",
-    "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands #1035 on Saturday, Jan. 2.",
+    "description": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1,035 on Saturday, Jan. 2.",
     "categories": [
       "Gaming"
     ],
@@ -827,7 +851,7 @@
   {
     "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/",
     "title": "Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301",
-    "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections #1301 on Saturday, Jan. 2, then all four answers.",
+    "description": "Need a Connections hint today? Get a hint for each color group in NYT Connections No. 1,301 on Saturday, Jan. 2, then all four answers.",
     "categories": [
       "Gaming"
     ],
@@ -2258,27 +2282,5 @@
     "pub_date": "2027-01-01T10:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/LPeB4hD8t62y7mPgkHJspQ-1920-80.jpg",
     "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.techradar.com/entertainment/sport/watch-pdc-world-darts-championship-2027-quarter-finals-free",
-    "title": "Watch World Darts Championship 2027 quarter-finals for FREE",
-    "description": "Here's how to watch the PDC World Darts Championship 2027 quarter-finals for free online from anywhere, on Day 18 of the tournament at Alexandra Palace.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T10:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/3hqgw83JGrrGn8eQHe4dLN-1920-80.jpg",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
-    "link": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
-    "title": "ChatGPT Mac app made your privacy switches look pretty useless for protecting local code",
-    "description": "Security firm Mooth found the ChatGPT desktop app for Mac sent local code changes to OpenAI with training and analytics off. OpenAI calls it a June bug and has started deleting the data",
-    "categories": [
-      "AI & Machine Learning"
-    ],
-    "pub_date": "2027-01-01T09:49:01+00:00",
-    "image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-19T053317.802.jpg?resize=440%2C292&ssl=1",
-    "source_name": "DIGITALTRENDS.COM"
   }
 ]
