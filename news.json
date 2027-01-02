@@ -1,5 +1,16 @@
 [
   {
+    "link": "https://www.techradar.com/pro/80-tpus-in-a-box-of-old-pixels-googles-recycled-phone-project-still-has-to-prove-it-can-use-them",
+    "title": "80 TPUs in a box of old Pixels: Google's recycled phone project still has to prove it can use them",
+    "description": "80 old Pixels, 640GB of RAM, one box, and a supplier who says Google requested it.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-02T00:30:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/be83179733a5f75b64a917e1fa430080-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
     "link": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-2-january-2027",
     "title": "NYT Connections hints and answers for Saturday, January 2 (game #1301)",
     "description": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
@@ -303,7 +314,6 @@
     "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
     "description": "Arcee AI:\nUS-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens  —  To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our training pipeline since we released the Trinity family.",
     "categories": [
-      "Breaking News",
       "Tech News"
     ],
     "pub_date": "2027-01-01T20:45:45+00:00",
@@ -329,7 +339,6 @@
     "description": "Four people took about 60 days to build one of the largest AI models that anyone can download, River AI says. The startup, founded by an xAI co-founder, puts the computing bill for training it at about $7.5 million. The model is called River-1-Base, and it came out on 31 December. It has 2.66 trillion",
     "categories": [
       "AI & Machine Learning",
-      "Breaking News",
       "Gadgets & Hardware"
     ],
     "pub_date": "2027-01-01T20:33:29+00:00",
@@ -387,17 +396,6 @@
     "source_name": "THENEXTWEB.COM"
   },
   {
-    "link": "https://www.techradar.com/entertainment/streaming/how-much-useless-simpsons-trivia-is-taking-up-space-in-your-brain-find-out-with-our-30-question-quiz",
-    "title": "Grew up watching The Simpsons? Only Springfield superfans can ace our 30-question quiz",
-    "description": "Put your decades of Simpsons knowledge to good use with 30 questions about Springfield, its residents and the people who brought them to life.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2027-01-01T20:00:00+00:00",
-    "image_url": "https://cdn.mos.cms.futurecdn.net/Rtu2wU9MX6sBszbitrPXAA-1920-80.png",
-    "source_name": "TECHRADAR.COM"
-  },
-  {
     "link": "https://www.techradar.com/tech/techradars-year-in-review-2026-ai-everywhere-spy-drama-the-retro-revival-and-the-game-that-changed-everything",
     "title": "TechRadar's Year in Review 2026: the trends, controversies, and launches that got you talking",
     "description": "The TechRadar team walk you through down the biggest trends, hottest controversies, and stories that got you talking.",
@@ -406,6 +404,17 @@
     ],
     "pub_date": "2027-01-01T20:00:00+00:00",
     "image_url": "https://cdn.mos.cms.futurecdn.net/8RchMTyd33yktyUVcswuHJ-1920-80.jpg",
+    "source_name": "TECHRADAR.COM"
+  },
+  {
+    "link": "https://www.techradar.com/entertainment/streaming/how-much-useless-simpsons-trivia-is-taking-up-space-in-your-brain-find-out-with-our-30-question-quiz",
+    "title": "Grew up watching The Simpsons? Only Springfield superfans can ace our 30-question quiz",
+    "description": "Put your decades of Simpsons knowledge to good use with 30 questions about Springfield, its residents and the people who brought them to life.",
+    "categories": [
+      "Tech News"
+    ],
+    "pub_date": "2027-01-01T20:00:00+00:00",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/Rtu2wU9MX6sBszbitrPXAA-1920-80.png",
     "source_name": "TECHRADAR.COM"
   },
   {
@@ -2269,16 +2278,5 @@
     "pub_date": "2026-12-31T21:25:30+00:00",
     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Screenshot-2026-12-31-at-18.23.49.jpg?quality=82&strip=all&w=1600",
     "source_name": "9TO5MAC.COM"
-  },
-  {
-    "link": "https://www.techmeme.com/261231/p21#a261231p21",
-    "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
-    "description": "Zac Hall / 9to5Mac:\nGrok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta  —  SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.  The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
-    "categories": [
-      "Tech News"
-    ],
-    "pub_date": "2026-12-31T21:20:01+00:00",
-    "image_url": "http://www.techmeme.com/261231/i21.jpg",
-    "source_name": "TECHMEME.COM"
   }
 ]
